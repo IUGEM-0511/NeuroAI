@@ -1,6 +1,35 @@
 # NeuroAI
 
-A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued left- versus right-hand motor imagery** and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
+A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
+
+## v0.6.0 — Five-state decoding, idle-aware gating and virtual control
+
+New five-state decoder: **idle, left hand, right hand, feet, tongue**, with 17 motor electrodes and fixed 1.5-second trailing windows every 0.5 seconds. Per-person models train on BNCI 2a Session T only; the common command gate is fixed using the last-run T validation set. E is a historical cross-session evaluation, not a fresh blind test.
+
+| Benchmark | Result |
+|---|---:|
+| 2a five-state mean participant balanced accuracy | **49.55%** |
+| Labeled idle candidate rate before dwell/cooldown | 15.08% |
+| Labeled idle command-event rate after dwell/cooldown | **2.19%** |
+| Active accepted-command accuracy | 66.47% |
+| Active windows issuing commands | 10.61% |
+| New 2b zero-shot left/right mean participant BA | **63.66%** |
+
+The separate three-channel transfer model is trained on 2a T, selected on source participants alone, and evaluated on all available 2b sessions (18 MAT files, 5,267 retained trials). The 2a monopolar and 2b bipolar montages differ. This does not externally validate the five-state model. Idle labels refer to pre-cue fixation, not unconstrained idle. Unscored transition/artifact windows generated 1,607 commands; this remains an important limitation.
+
+- [Complete protocol and benchmark](benchmarks/v0.6.0/README.md)
+- [Aggregate metrics](benchmarks/v0.6.0/metrics.json) · [Offline report](benchmarks/v0.6.0/report.html)
+- [Virtual command playground](demos/command_playground.html) (download/open locally; clearly labeled synthetic example)
+- [Consenting chunk-input interface](neuroai/command_stream.py)
+
+```bash
+python -m pip install numpy==2.3.5 scipy==1.17.0 scikit-learn==1.8.0
+python -m neuroai.command_benchmark --output reports/v0.6.0
+python -m neuroai.command_report --directory reports/v0.6.0
+python -m unittest discover -s tests -p 'test_command_v06.py' -v
+```
+
+Open `reports/v0.6.0/recorded_demo.html` locally for the real recorded EEG prediction replay. The public playground uses hand-authored synthetic outputs; raw recordings, subject-level results, personal models and signal-derived replay events remain local. No hardware is opened or controlled.
 
 ## v0.5.0 — Personalized calibration and recorded EEG replay
 
@@ -143,7 +172,8 @@ To exercise the original three-channel model on a custom subset of participants:
 - [x] v0.3: 109-participant EEGNet training and validation with untouched test participants
 - [x] v0.4: multi-model validation-only selection and independent dataset transfer benchmark
 - [x] v0.5: participant-specific calibration, confidence gating and continuous recorded EEG replay
-- [ ] Fresh prospective cohort, asynchronous idle-state detection and live non-invasive hardware integration
+- [x] v0.6: five-state decoding, conservative command gate, independent 2b transfer and virtual playground
+- [ ] Fresh unconstrained idle recordings, device-specific integration and reduced transition false triggers
 - [ ] Session calibration and improved artifact detection
 - [ ] Interactive local analysis and data import workflows
 - [ ] Optional non-invasive device integrations with explicit informed consent

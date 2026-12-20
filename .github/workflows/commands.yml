@@ -1,0 +1,30 @@
+name: Multi-command and independent transfer (manual)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 scikit-learn==1.8.0
+      - run: python -m neuroai.command_benchmark --output reports/v0.6.0
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+      - run: python -m unittest discover -s tests -p 'test_command_v06.py' -v
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+      - run: python -m neuroai.command_report --directory reports/v0.6.0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NeuroAI-v0.6-aggregate-results
+          path: |
+            reports/v0.6.0/metrics.json
+            reports/v0.6.0/report.html
+          retention-days: 30

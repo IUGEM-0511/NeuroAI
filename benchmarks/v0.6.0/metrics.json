@@ -1,0 +1,156 @@
+{
+  "version": "0.6.0",
+  "model": "Personalized shrinkage log-covariance + spectral logistic hierarchy; separate 3-channel binary transfer",
+  "protocol": "2a T per-person training, last run T validation for shared gate, E retrospective continuous grid; 2b entirely withheld; score only fully contained pre-cue/imagery windows.",
+  "labels": [
+    "idle",
+    "left",
+    "right",
+    "feet",
+    "tongue"
+  ],
+  "window_s": 1.5,
+  "step_s": 0.5,
+  "training_windows": 11914,
+  "binary_training_trials": 1163,
+  "gate": {
+    "active": 0.9,
+    "intent": 0.5,
+    "validation_idle_candidate_rate": 0.09803921568627451,
+    "validation_correct_active_candidate_rate": 0.29174664107485604
+  },
+  "dwell_windows": 2,
+  "cooldown_windows": 3,
+  "binary_source_validation": [
+    {
+      "mode": "spectral",
+      "C": 0.03,
+      "mean_subject_balanced_accuracy": 0.5766918084575083
+    },
+    {
+      "mode": "spectral",
+      "C": 0.1,
+      "mean_subject_balanced_accuracy": 0.5783095129054013
+    },
+    {
+      "mode": "spectral",
+      "C": 1.0,
+      "mean_subject_balanced_accuracy": 0.5789289144681992
+    },
+    {
+      "mode": "covariance",
+      "C": 0.03,
+      "mean_subject_balanced_accuracy": 0.6992125259514728
+    },
+    {
+      "mode": "covariance",
+      "C": 0.1,
+      "mean_subject_balanced_accuracy": 0.7035052283573826
+    },
+    {
+      "mode": "covariance",
+      "C": 1.0,
+      "mean_subject_balanced_accuracy": 0.7059174098740417
+    }
+  ],
+  "binary_selection": {
+    "mode": "covariance",
+    "C": 1.0,
+    "mean_subject_balanced_accuracy": 0.7059174098740417
+  },
+  "bnci2a": {
+    "five_state": {
+      "mean_subject_balanced_accuracy": 0.49550721818677057,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.49950544015825915,
+      "pooled_balanced_accuracy": 0.4982514292057753,
+      "confusion_matrix": [
+        [
+          1595,
+          160,
+          266,
+          217,
+          276
+        ],
+        [
+          475,
+          1042,
+          324,
+          264,
+          309
+        ],
+        [
+          525,
+          227,
+          1109,
+          272,
+          267
+        ],
+        [
+          542,
+          104,
+          206,
+          1197,
+          391
+        ],
+        [
+          568,
+          143,
+          190,
+          346,
+          1117
+        ]
+      ],
+      "class_recall": [
+        0.6344470962609388,
+        0.43164871582435793,
+        0.46208333333333335,
+        0.4905737704918033,
+        0.47250423011844334
+      ]
+    },
+    "continuous_windows": 41634,
+    "quality_rejected": 0,
+    "labeled_idle_windows": 2514,
+    "labeled_active_windows": 9618,
+    "unscored_transition_or_artifact_windows": 29502,
+    "idle_candidates": 379,
+    "idle_command_events": 55,
+    "idle_candidate_rate": 0.1507557677008751,
+    "idle_command_window_rate": 0.021877486077963405,
+    "active_command_events": 1020,
+    "active_correct_commands": 678,
+    "active_window_command_rate": 0.10605115408608859,
+    "active_issued_accuracy": 0.6647058823529411,
+    "unscored_command_events": 1607,
+    "all_command_events": 2682
+  },
+  "bnci2b": {
+    "metrics": {
+      "mean_subject_balanced_accuracy": 0.636639065500383,
+      "participant_count": 9,
+      "n_windows": 5267,
+      "pooled_accuracy": 0.6390734763622555,
+      "pooled_balanced_accuracy": 0.6390840653351251,
+      "confusion_matrix": [
+        [
+          1731,
+          901
+        ],
+        [
+          1000,
+          1635
+        ]
+      ],
+      "class_recall": [
+        0.6576747720364742,
+        0.6204933586337761
+      ]
+    },
+    "annotated_trials": 6520,
+    "excluded_trials": 1253,
+    "files": 18,
+    "note": "Three shared electrode names; 2a monopolar vs 2b bipolar montage, two hand classes only. No 2b model fitting or calibration."
+  }
+}
