@@ -32,6 +32,13 @@ class ReliableStream:
     def stop(self):
         self.stopped=True;self.gate.reset();self.buffer=np.empty((len(CHANNELS),0),np.float32)
 
+    def _predict_step(self,ep):
+        p,a,i=predict_reliable(describe(ep),self.model,self.weight)
+        return self.gate.step(float(a[0]),i[0]),p[0].tolist()
+
+    def _invalid_step(self):
+        return self.gate.step(0,np.zeros(4),False)
+
     def push(self,chunk,*,start_index):
         if self.stopped:return []
         try:x=np.array(chunk,dtype=np.float32,copy=True)
@@ -45,10 +52,9 @@ class ReliableStream:
             end=self.next_end-base;ep=data[:,end-WINDOW:end][None]
             valid=bool(quality(ep)[0]);t0=time.perf_counter()
             if valid:
-                p,a,i=predict_reliable(describe(ep),self.model,self.weight)
-                code=self.gate.step(float(a[0]),i[0]);scores=p[0].tolist()
+                code,scores=self._predict_step(ep)
             else:
-                code=self.gate.step(0,np.zeros(4),False);scores=None
+                code=self._invalid_step();scores=None
             out.append({"end_sample":self.next_end,"t":self.next_end/RATE,"command":code,
                         "label":LABELS[code],"scores":scores,"valid":valid,
                         "processing_ms":(time.perf_counter()-t0)*1000})

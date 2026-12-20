@@ -1,0 +1,247 @@
+{
+  "version": "0.8.0",
+  "protocol": "T first four task runs fit, final two validation; T eyes-open baseline first 75% fit, held-back quarter validation. Freeze choices, refit all T. E previously reported, no E-based model choices. Fixed new rest cohort if enabled; rest replay exposures are model-minutes, not independent participant-minutes.",
+  "training_windows": 39228,
+  "lab_rest_windows": 1826,
+  "participants": 9,
+  "lab_rest_participants": 8,
+  "intent_weight": 0.5,
+  "classification_risk_weight": 0.0,
+  "intent_validation": {
+    "0.0": 0.5137628045227415,
+    "0.25": 0.5238937603149454,
+    "0.5": 0.5373044063916164,
+    "0.75": 0.5345341874965681,
+    "1.0": 0.5239498429843075
+  },
+  "classification_validation": {
+    "0.0": 0.47954817516944587,
+    "0.25": 0.47159164410917714,
+    "0.5": 0.4450514268343255,
+    "0.75": 0.41136013952531464,
+    "1.0": 0.3880291060896893
+  },
+  "global_policy": {
+    "risk_weight": 0.5,
+    "smooth": 0.6,
+    "active": 0.7,
+    "intent": 0.5,
+    "margin": 0.05,
+    "dwell": 2,
+    "release": 0.3,
+    "release_windows": 2,
+    "cooldown": 3
+  },
+  "global_policy_validation": {
+    "idle_event_rate": 0.00243605359317905,
+    "transition_event_rate": 0.01623966108533387,
+    "rest_event_rate": 0.0044742729306487695,
+    "correct_active_event_rate": 0.053133948456888326,
+    "active_issued_rate": 0.0744511613108495,
+    "active_issued_accuracy": 0.7136752136752137,
+    "constraints_met": true
+  },
+  "selected_policy_validation": {
+    "idle_event_rate": 0.00243605359317905,
+    "transition_event_rate": 0.01623966108533387,
+    "rest_event_rate": 0.0044742729306487695,
+    "correct_active_event_rate": 0.053133948456888326,
+    "active_issued_rate": 0.0744511613108495,
+    "active_issued_accuracy": 0.7136752136752137,
+    "constraints_met": true
+  },
+  "policy_grid_candidates": 576,
+  "personalized_policy_count": 0,
+  "bnci2a": {
+    "v07": {
+      "five_state": {
+        "mean_subject_balanced_accuracy": 0.3928709253137071,
+        "participant_count": 9,
+        "n_windows": 12132,
+        "pooled_accuracy": 0.3997692054071876,
+        "pooled_balanced_accuracy": 0.3958357690480869,
+        "confusion_matrix": [
+          [
+            2103,
+            75,
+            109,
+            97,
+            130
+          ],
+          [
+            1286,
+            682,
+            157,
+            147,
+            142
+          ],
+          [
+            1378,
+            116,
+            673,
+            121,
+            112
+          ],
+          [
+            1356,
+            66,
+            114,
+            691,
+            213
+          ],
+          [
+            1313,
+            74,
+            96,
+            180,
+            701
+          ]
+        ],
+        "class_recall": [
+          0.8365155131264916,
+          0.28251864125932064,
+          0.28041666666666665,
+          0.2831967213114754,
+          0.29653130287648055
+        ]
+      },
+      "continuous_windows": 41634,
+      "quality_rejected": 0,
+      "labeled_idle_windows": 2514,
+      "labeled_active_windows": 9618,
+      "unscored_transition_or_artifact_windows": 29502,
+      "idle_command_events": 20,
+      "idle_command_window_rate": 0.007955449482895784,
+      "active_command_events": 491,
+      "active_correct_commands": 369,
+      "active_window_command_rate": 0.05105011436889166,
+      "active_issued_accuracy": 0.7515274949083504,
+      "unscored_command_events": 411,
+      "unscored_command_rate": 0.01393125889770185,
+      "all_command_events": 922,
+      "eligible_trials": 2368,
+      "trials_with_any_active_command": 491,
+      "trials_with_correct_active_command": 369,
+      "correct_trial_coverage": 0.15582770270270271,
+      "median_first_correct_delay_s": 2.292
+    },
+    "v08": {
+      "five_state": {
+        "mean_subject_balanced_accuracy": 0.5042039351068605,
+        "participant_count": 9,
+        "n_windows": 12132,
+        "pooled_accuracy": 0.508077810748434,
+        "pooled_balanced_accuracy": 0.5067215610440655,
+        "confusion_matrix": [
+          [
+            1618,
+            185,
+            279,
+            214,
+            218
+          ],
+          [
+            496,
+            1101,
+            307,
+            275,
+            235
+          ],
+          [
+            540,
+            246,
+            1143,
+            267,
+            204
+          ],
+          [
+            555,
+            138,
+            219,
+            1222,
+            306
+          ],
+          [
+            589,
+            169,
+            192,
+            334,
+            1080
+          ]
+        ],
+        "class_recall": [
+          0.6435958631662689,
+          0.45608947804473904,
+          0.47625,
+          0.5008196721311475,
+          0.45685279187817257
+        ]
+      },
+      "continuous_windows": 41634,
+      "quality_rejected": 0,
+      "labeled_idle_windows": 2514,
+      "labeled_active_windows": 9618,
+      "unscored_transition_or_artifact_windows": 29502,
+      "idle_command_events": 11,
+      "idle_command_window_rate": 0.004375497215592681,
+      "active_command_events": 582,
+      "active_correct_commands": 470,
+      "active_window_command_rate": 0.06051154086088584,
+      "active_issued_accuracy": 0.8075601374570447,
+      "unscored_command_events": 445,
+      "unscored_command_rate": 0.015083723137414412,
+      "all_command_events": 1038,
+      "eligible_trials": 2368,
+      "trials_with_any_active_command": 582,
+      "trials_with_correct_active_command": 470,
+      "correct_trial_coverage": 0.19847972972972974,
+      "median_first_correct_delay_s": 2.4400000000000004
+    }
+  },
+  "rest": {
+    "matched_80_109": {
+      "eyes_open": {
+        "recordings": 30,
+        "windows": 32382,
+        "valid": 32265,
+        "model_minutes": 269.85,
+        "v07_events": 638,
+        "v08_events": 374,
+        "v07_events_per_model_minute": 2.3642764498795623,
+        "v08_events_per_model_minute": 1.3859551602742264
+      },
+      "eyes_closed": {
+        "recordings": 30,
+        "windows": 32382,
+        "valid": 32184,
+        "model_minutes": 269.85,
+        "v07_events": 636,
+        "v08_events": 348,
+        "v07_events_per_model_minute": 2.35686492495831,
+        "v08_events_per_model_minute": 1.2896053362979432
+      }
+    },
+    "new_70_79": {
+      "eyes_open": {
+        "recordings": 10,
+        "windows": 10800,
+        "valid": 10782,
+        "model_minutes": 90.0,
+        "v07_events": 193,
+        "v08_events": 115,
+        "v07_events_per_model_minute": 2.1444444444444444,
+        "v08_events_per_model_minute": 1.2777777777777777
+      },
+      "eyes_closed": {
+        "recordings": 10,
+        "windows": 10800,
+        "valid": 10800,
+        "model_minutes": 90.0,
+        "v07_events": 196,
+        "v08_events": 109,
+        "v07_events_per_model_minute": 2.1777777777777776,
+        "v08_events_per_model_minute": 1.211111111111111
+      }
+    }
+  }
+}

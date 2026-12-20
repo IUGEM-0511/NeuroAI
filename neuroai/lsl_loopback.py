@@ -12,22 +12,36 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--profile",help="Optional local research profile; only synthetic samples are sent.")
     p.add_argument("--subject",type=int,default=1)
+    p.add_argument("--adaptive",action="store_true",help="Test the v0.8 decoder.")
     a=p.parse_args()
     import pylsl
     rng=np.random.default_rng(75)
-    if a.profile:
+    if a.adaptive:
+        from .adaptive_model import fit_adaptive
+        from .adaptive_stream import AdaptiveStream,load_adaptive_profile
+        if a.profile:
+            args=load_adaptive_profile(a.profile,a.subject)
+        else:
+            x=rng.normal(size=(42,len(CHANNELS),WINDOW)).astype(np.float32)
+            model=fit_adaptive(describe(x),np.tile(np.arange(-2,5),6))
+            policy={"active":.8,"intent":.5,"margin":.05,"dwell":2,"release":.35,
+                    "release_windows":2,"cooldown":3,"risk_weight":.75,"smooth":.6}
+            args=(model,.75,.5,policy)
+        decoder=AdaptiveStream(*args,consent=True)
+    elif a.profile:
         model,w,policy=load_reliable_profile(a.profile,a.subject)
+        decoder=ReliableStream(model,w,policy,consent=True)
     else:
         x=rng.normal(size=(30,len(CHANNELS),WINDOW)).astype(np.float32)
         model=fit_reliable(describe(x),np.tile(np.arange(5),6));w=.5
         policy={"active":.8,"intent":.5,"margin":.05,"dwell":2,"release":.35,"release_windows":2,"cooldown":3}
+        decoder=ReliableStream(model,w,policy,consent=True)
     source="neuroai-synthetic-loopback-"+str(uuid.uuid4())
     info=pylsl.StreamInfo("NeuroAI synthetic test","EEG",len(CHANNELS),250,"float32",source)
     channels=info.desc().append_child("channels")
     for c in CHANNELS:
         q=channels.append_child("channel");q.append_child_value("label",c);q.append_child_value("unit","uV")
     outlet=pylsl.StreamOutlet(info)
-    decoder=ReliableStream(model,w,policy,consent=True)
     reader=connect_lsl(source,decoder,consent=True)
     try:
         if not outlet.wait_for_consumers(3):raise RuntimeError("Synthetic consumer unavailable.")

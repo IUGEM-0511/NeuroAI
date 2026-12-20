@@ -2,6 +2,38 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v0.8.0 — Personalized decoding and causal confidence smoothing
+
+v0.8 separates fixation-vs-imagery probability scores from broader nonactionable rejection and maintains a distinct, causal release-to-rearm command policy. Nine individual models are trained only on BNCI 2a T. Last two task runs and held-back T laboratory rest select the fusion and 576 candidate policies. Restricted per-person threshold changes were evaluated but none were accepted; the common policy remained selected, and all personalized models were refit on T before E replay.
+
+| Metric | v0.7 | v0.8 |
+|---|---:|---:|
+| Five-state mean participant BA | 39.29% | 50.42% |
+| Pre-cue idle command events | 20 (0.80%) | 11 (0.44%) |
+| Unscored transition/artifact commands | 411 | 445 |
+| Active command-window rate | 5.11% | 6.05% |
+| Accuracy among active issued commands | 75.15% | 80.76% |
+| Correct active events | 369 | 470 |
+| Trials with a correct command | 15.58% | 19.85% |
+| Median first correct delay (conditional) | 2.292 s | 2.440 s |
+| Matched external rest events/model-minute | 2.361 | 1.338 |
+| New external rest events/model-minute | 2.161 | 1.244 |
+
+The paired E stream uses 41,634 windows and 2,368 eligible artifact-screened trials. New correct-command trial coverage: **19.85%**. Matched external rest events fall from 1,274 to 722 (43.33%); 20 previously unused baseline recordings from EEGMMIDB runs 1–2 (people 70–79) fall from 389 to 224 (42.42%). Rest model-minutes are recording-by-profile replay exposures, not unique participant-minutes. Accepted-command accuracy is conditional, median delay is conditional on a correct command, and unscored transitions/artifacts are not all known false commands. Delay and unscored commands increased; do not interpret the results as safety validation.
+
+- [Experiment and reproduction](benchmarks/v0.8.0/README.md)
+- [Aggregate metrics](benchmarks/v0.8.0/metrics.json) · [Offline report](benchmarks/v0.8.0/report.html)
+- [Adaptive decoder](neuroai/adaptive_stream.py) · [Causal gate](neuroai/adaptive_model.py)
+
+```bash
+python -m pip install -r requirements-benchmark.txt
+python -m neuroai.adaptive_benchmark --fresh-rest --workers 2
+python -m neuroai.adaptive_report --directory reports/v0.8.0
+python -m unittest discover -s tests -p 'test_adaptive_v08.py' -v
+```
+
+Optional SDK test: `python -m pip install -r requirements-lsl.txt`, then `python -m neuroai.lsl_loopback --adaptive`. Synthetic loopback passed locally; no physical EEG hardware or actuator tested.
+
 ## v0.7.0 — Release-to-rearm reliability and recorded resting EEG
 
 The command model now learns from stable active, pre-cue, nonactionable/transition proxies and documented T-session laboratory eyes-open baseline blocks (where the complete sequence is present). A filter-bank spatial-pattern classifier is fused with the covariance classifier, selected only on last-run T validation. A margin, dwell, cooldown and release-to-rearm policy suppress repeated events until a low-activity period.
