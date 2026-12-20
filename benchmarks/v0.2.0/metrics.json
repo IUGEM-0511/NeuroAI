@@ -1,0 +1,1247 @@
+{
+  "version": "0.2.0",
+  "dataset": "https://physionet.org/content/eegmmidb/1.0.0/",
+  "dataset_version": "1.0.0",
+  "source": "REAL HUMAN EEG (public PhysioNet EEGMMIDB)",
+  "sampling_hz": 160.0,
+  "channels": [
+    "FC3",
+    "FCz",
+    "FC4",
+    "C3",
+    "Cz",
+    "C4",
+    "CP3",
+    "CPz",
+    "CP4"
+  ],
+  "runs": [
+    4,
+    8,
+    12
+  ],
+  "epoch_seconds": [
+    0.5,
+    2.5
+  ],
+  "gross_artifact_peak_to_peak_uv": 500.0,
+  "seed": 42,
+  "development_subjects": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015"
+  ],
+  "holdout_subjects": [
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020"
+  ],
+  "n_subjects": 20,
+  "n_recordings": 60,
+  "n_annotated_trials": 900,
+  "n_usable_trials": 822,
+  "n_rejected_trials": 78,
+  "label_counts": {
+    "left": 417,
+    "right": 405
+  },
+  "participant_counts": [
+    {
+      "subject": "S001",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 23,
+      "right": 22
+    },
+    {
+      "subject": "S002",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 23,
+      "right": 22
+    },
+    {
+      "subject": "S003",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 23,
+      "right": 22
+    },
+    {
+      "subject": "S004",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 23,
+      "right": 22
+    },
+    {
+      "subject": "S005",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 21,
+      "right": 24
+    },
+    {
+      "subject": "S006",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 24,
+      "right": 21
+    },
+    {
+      "subject": "S007",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 23,
+      "right": 22
+    },
+    {
+      "subject": "S008",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 22,
+      "right": 23
+    },
+    {
+      "subject": "S009",
+      "annotated_trials": 45,
+      "usable_trials": 21,
+      "rejected_trials": 24,
+      "left": 11,
+      "right": 10
+    },
+    {
+      "subject": "S010",
+      "annotated_trials": 45,
+      "usable_trials": 26,
+      "rejected_trials": 19,
+      "left": 15,
+      "right": 11
+    },
+    {
+      "subject": "S011",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 23,
+      "right": 22
+    },
+    {
+      "subject": "S012",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 21,
+      "right": 24
+    },
+    {
+      "subject": "S013",
+      "annotated_trials": 45,
+      "usable_trials": 43,
+      "rejected_trials": 2,
+      "left": 22,
+      "right": 21
+    },
+    {
+      "subject": "S014",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 22,
+      "right": 23
+    },
+    {
+      "subject": "S015",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 23,
+      "right": 22
+    },
+    {
+      "subject": "S016",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 22,
+      "right": 23
+    },
+    {
+      "subject": "S017",
+      "annotated_trials": 45,
+      "usable_trials": 12,
+      "rejected_trials": 33,
+      "left": 8,
+      "right": 4
+    },
+    {
+      "subject": "S018",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 22,
+      "right": 23
+    },
+    {
+      "subject": "S019",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 23,
+      "right": 22
+    },
+    {
+      "subject": "S020",
+      "annotated_trials": 45,
+      "usable_trials": 45,
+      "rejected_trials": 0,
+      "left": 23,
+      "right": 22
+    }
+  ],
+  "recordings": [
+    {
+      "recording": "S001/S001R04.edf",
+      "sha256": "3d161f88e1c00632585287d2ce584c2bc0f08862438eb255ea8723e00fac693d",
+      "bytes": 2596896
+    },
+    {
+      "recording": "S001/S001R08.edf",
+      "sha256": "358fb5189220725141968ae285fbe9e3f36210b834ffba71d940af308e3aca68",
+      "bytes": 2596896
+    },
+    {
+      "recording": "S001/S001R12.edf",
+      "sha256": "2b281c9b687b4c4176e83251d74743721f2d6ebd76656a972a3b9c44d9d88cd5",
+      "bytes": 2596896
+    },
+    {
+      "recording": "S002/S002R04.edf",
+      "sha256": "fcd37831378c411d50c223d97ffbc00949be2271d093f1d8e56bbe7c02bd1539",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S002/S002R08.edf",
+      "sha256": "02d64941f6bcd1635bc7dd187a9553331b73933e9771f4e7c59249dfc5632c5a",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S002/S002R12.edf",
+      "sha256": "a3d166b23375942a5ccf352924f7766f0ca9cfd1bac7951175e710d978f5239f",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S003/S003R04.edf",
+      "sha256": "7d0732eea963488a53153835524e55c2b68220b0a0c7c5be99e535a9f5367e7f",
+      "bytes": 2596896
+    },
+    {
+      "recording": "S003/S003R08.edf",
+      "sha256": "0f50978bb972e693b8c758a9223a2d9fa35c7f117226391090bcc32a83ce765d",
+      "bytes": 2596896
+    },
+    {
+      "recording": "S003/S003R12.edf",
+      "sha256": "bbf7137bfa7905724741e95359fa090439d4422c07bdba16c792acb09ebd6421",
+      "bytes": 2596896
+    },
+    {
+      "recording": "S004/S004R04.edf",
+      "sha256": "c9ddf0294961f0b877192a2479802b9c6c88403682a17b5ad679fd6485aa6f59",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S004/S004R08.edf",
+      "sha256": "1ab5909b183413283a7ea76e35311a68a4688558f0044b9faab3987291cbdb92",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S004/S004R12.edf",
+      "sha256": "c44b7be0464d86be4d460ec66432869b7b3e8dcaa2067af02d6e772abf5c11de",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S005/S005R04.edf",
+      "sha256": "956d0857b17b040955fee9b2384f818f85bfb02248c387d9aa7930c42934ca0c",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S005/S005R08.edf",
+      "sha256": "eeed6c328ee256dd2c20d1808e05819bed4ce56b8de1c57914ded00565b6b7bc",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S005/S005R12.edf",
+      "sha256": "dfaf07c8ecc583b07363485596258e66a75fb33169496c62918c6dd0803814ce",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S006/S006R04.edf",
+      "sha256": "4bd532bb728e1f2ed2afc0a5c162830a07465b6a4a58e105d1316c6ff1921f3b",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S006/S006R08.edf",
+      "sha256": "006e55ec16590f5f5b9230ac53a2f8fd0660960fa7b4b512ff61f8f7e2f8714e",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S006/S006R12.edf",
+      "sha256": "296b5cb14549098dc55ee047cc9ff63faccf480e432b94797ff73cc7209b7353",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S007/S007R04.edf",
+      "sha256": "3b31e50c4a5ebbb25459b1ebdf802b7ca86010857637580aacd53067350553a6",
+      "bytes": 2596896
+    },
+    {
+      "recording": "S007/S007R08.edf",
+      "sha256": "fa8cfc38727e908be4626cf82b19533f7a761f102319696e53e4ee2d61b1092b",
+      "bytes": 2596896
+    },
+    {
+      "recording": "S007/S007R12.edf",
+      "sha256": "70cd3287d6b4821661521954206f86dde9f5e62904edd76cc0cf1d03fe112df3",
+      "bytes": 2596896
+    },
+    {
+      "recording": "S008/S008R04.edf",
+      "sha256": "034a26131e1425e6374a459e5887b1f831f7bfdb101a3658d2cd07620cf2c06b",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S008/S008R08.edf",
+      "sha256": "534c25b65a4fa68afe29a5c0272a686ac474e638c86521b177660d888401f374",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S008/S008R12.edf",
+      "sha256": "ddced4ba4dc801313554039823fa1826d0dd52648f87a5ee5ada8e9cdd0678c8",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S009/S009R04.edf",
+      "sha256": "705f53460954e465e7a6ef45bd1f64e675548c08e9238dfb1f448713f9e559f8",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S009/S009R08.edf",
+      "sha256": "a8121c688ffca3db1d3b1f61dd53d6636ac91763cd2269b39636c65dfc6e4fe2",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S009/S009R12.edf",
+      "sha256": "0c3f9700d6bfd8a8dd797803d61b80852688709011e5863f4e13e9ec3948191f",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S010/S010R04.edf",
+      "sha256": "8e68b22936cbcb7f84ed8ff037cb4a99f01064589d181c8056dbef06c1c7159b",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S010/S010R08.edf",
+      "sha256": "b468e77d0c8a73377b4510220c6be95bdefd572f6ed5c4b5f539c9dc0bdef485",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S010/S010R12.edf",
+      "sha256": "0983609a12e6fd9b3ae99fd6968938ec5a3b012948894602233a65b720ac3975",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S011/S011R04.edf",
+      "sha256": "072b75496dd935be460bc8ac9c3bf2d1fdcdb62f32ffb552955319abcb24cfe9",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S011/S011R08.edf",
+      "sha256": "70b05e696e9faff6566cabda58b9144e1cd8ca3b16e04178309b22ef7bb612b7",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S011/S011R12.edf",
+      "sha256": "9034d085bc01c1c738d80a48fdc43059f88c13d587b5de1c59d4a85ecd194ccb",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S012/S012R04.edf",
+      "sha256": "974d6c7558c8d8ee48449bf9a1f40cda596febb6365e69e8e65c2d952644017e",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S012/S012R08.edf",
+      "sha256": "5d7d13ad211f615a21db64c3a4dbc8ff4ef10dc3f777b8e6441d8942e8d40336",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S012/S012R12.edf",
+      "sha256": "2b76c97a6cbc894a85a4f54385997b6aa07d3e9ec040ec1adf61a310b26f5caa",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S013/S013R04.edf",
+      "sha256": "796eb8df7d12b32e6ebbfb6756e527217c7b59a282735eb782dd50f5f16c39c8",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S013/S013R08.edf",
+      "sha256": "dac533ea38aaa6c7505565059a5a8e19825702e68f5d27f47edd11cff0035736",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S013/S013R12.edf",
+      "sha256": "5a4d97f54f5769fb61a64854d46108b2554f1013f0e664810746911f69ea241d",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S014/S014R04.edf",
+      "sha256": "7e443b4a4bb000506137ffd79eae9fd915a282f4c6c5aac71ad8b8612072227d",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S014/S014R08.edf",
+      "sha256": "a63bc896da7b0fa302c3c3b0ad53a4c54f1a35fd1f66bebb2cedc81cbabc9320",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S014/S014R12.edf",
+      "sha256": "e6ef184a364734f2cc0fce314c93ffa545660a89567475f56ddd979a2d0fbc39",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S015/S015R04.edf",
+      "sha256": "1721d4a066e0c28221877d0f9e7da2402bdd924a532f5f19261c429def061273",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S015/S015R08.edf",
+      "sha256": "70e4dcfa5bb501007b4a502fb1ac6975128fb316de67eb825f8eee00cba9377f",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S015/S015R12.edf",
+      "sha256": "a5e56adba75340447849c46eb049b39799ee98d68133357741c6980f8f60c54a",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S016/S016R04.edf",
+      "sha256": "501fdb3cc2fb504d2948e7ce665c81e828612cf1af80a0b964b34a13803a4d6b",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S016/S016R08.edf",
+      "sha256": "c7d59291f3d037e25c672da1bf0c202f63b7913a0f72401cb73f27deddb5ac24",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S016/S016R12.edf",
+      "sha256": "f4e5942da16ca0992db7884a42d0b2a16bad648fc4bbd483f2954a93ca48a931",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S017/S017R04.edf",
+      "sha256": "9d13376473bae5b868c07fefde7d4ec465573b393a4831b0142a26812e5b6bf7",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S017/S017R08.edf",
+      "sha256": "902e30ad95dd3786fa3d3e0532743edf049850536cf773974fb9fbe3f4475da5",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S017/S017R12.edf",
+      "sha256": "ffb8ee6f01d5b12337052ee1eb9e1caccade52937b6999d34925e90634d5b82e",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S018/S018R04.edf",
+      "sha256": "0b726bfd4ce56c9fa7417f84f52759c40eb7cd326f06a25374034c199f5fd8bf",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S018/S018R08.edf",
+      "sha256": "b417c65a63c4b70f7eedc81ad11f8b5c067be5143d343a250d9397050ec5e27e",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S018/S018R12.edf",
+      "sha256": "50b4e74957541c9f1f2161ec3665b58b247727b50ed9284f1d173b9b77d1feef",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S019/S019R04.edf",
+      "sha256": "97eda5477ba1fa369a3718b332a0d5ce6a71e37b5153d6472d65b430103a3d06",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S019/S019R08.edf",
+      "sha256": "ae16abeb147d185bf9bd6e1ceff37d95f73fa2b3d03561225a35447d72cc8020",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S019/S019R12.edf",
+      "sha256": "a3c4942a316f2cc431aaa358288b3c8f55fffa7b832ebca26705f68f007983ea",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S020/S020R04.edf",
+      "sha256": "3ff2fd30d246987573897d429b8a6c51cca3f1ea4cfcf8815c49e1f6f6512013",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S020/S020R08.edf",
+      "sha256": "05314b692cd4c103071ed616e36f7dec96116f2b5251e0912a35d65782ae9205",
+      "bytes": 2555616
+    },
+    {
+      "recording": "S020/S020R12.edf",
+      "sha256": "63ef2b1452fe4a93a84c501f10fc35a234d87eece20f0b563b373229b9b8ae7d",
+      "bytes": 2555616
+    }
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "mne": "1.13.2",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0"
+  },
+  "selection_rule": "Highest mean participant balanced accuracy on 15-person development LOSO; null excluded. No holdout selection or tuning.",
+  "development": {
+    "majority": {
+      "accuracy": 0.5063492063492063,
+      "pooled_balanced_accuracy": 0.5,
+      "mean_subject_balanced_accuracy": 0.5,
+      "std_subject_balanced_accuracy": 0.0,
+      "confusion_matrix": [
+        [
+          319,
+          0
+        ],
+        [
+          311,
+          0
+        ]
+      ],
+      "n_trials": 630,
+      "n_subjects": 15,
+      "per_subject": [
+        {
+          "subject": "S001",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S002",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S003",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S004",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S005",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4666666666666667
+        },
+        {
+          "subject": "S006",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5333333333333333
+        },
+        {
+          "subject": "S007",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S008",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4888888888888889
+        },
+        {
+          "subject": "S009",
+          "trials": 21,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5238095238095238
+        },
+        {
+          "subject": "S010",
+          "trials": 26,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5769230769230769
+        },
+        {
+          "subject": "S011",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S012",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4666666666666667
+        },
+        {
+          "subject": "S013",
+          "trials": 43,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5116279069767442
+        },
+        {
+          "subject": "S014",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4888888888888889
+        },
+        {
+          "subject": "S015",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5111111111111111
+        }
+      ],
+      "convergence_warnings": 0
+    },
+    "bandpower_lr_3ch": {
+      "accuracy": 0.5936507936507937,
+      "pooled_balanced_accuracy": 0.5935852594018688,
+      "mean_subject_balanced_accuracy": 0.5804925026664158,
+      "std_subject_balanced_accuracy": 0.11910355740314213,
+      "confusion_matrix": [
+        [
+          191,
+          128
+        ],
+        [
+          128,
+          183
+        ]
+      ],
+      "n_trials": 630,
+      "n_subjects": 15,
+      "per_subject": [
+        {
+          "subject": "S001",
+          "trials": 45,
+          "balanced_accuracy": 0.6630434782608696,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S002",
+          "trials": 45,
+          "balanced_accuracy": 0.6887351778656126,
+          "accuracy": 0.6888888888888889
+        },
+        {
+          "subject": "S003",
+          "trials": 45,
+          "balanced_accuracy": 0.4258893280632411,
+          "accuracy": 0.4222222222222222
+        },
+        {
+          "subject": "S004",
+          "trials": 45,
+          "balanced_accuracy": 0.6047430830039526,
+          "accuracy": 0.6
+        },
+        {
+          "subject": "S005",
+          "trials": 45,
+          "balanced_accuracy": 0.5089285714285714,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S006",
+          "trials": 45,
+          "balanced_accuracy": 0.4642857142857143,
+          "accuracy": 0.4888888888888889
+        },
+        {
+          "subject": "S007",
+          "trials": 45,
+          "balanced_accuracy": 0.825098814229249,
+          "accuracy": 0.8222222222222222
+        },
+        {
+          "subject": "S008",
+          "trials": 45,
+          "balanced_accuracy": 0.6383399209486166,
+          "accuracy": 0.6444444444444445
+        },
+        {
+          "subject": "S009",
+          "trials": 21,
+          "balanced_accuracy": 0.39545454545454545,
+          "accuracy": 0.38095238095238093
+        },
+        {
+          "subject": "S010",
+          "trials": 26,
+          "balanced_accuracy": 0.4484848484848485,
+          "accuracy": 0.46153846153846156
+        },
+        {
+          "subject": "S011",
+          "trials": 45,
+          "balanced_accuracy": 0.6432806324110671,
+          "accuracy": 0.6444444444444445
+        },
+        {
+          "subject": "S012",
+          "trials": 45,
+          "balanced_accuracy": 0.5863095238095238,
+          "accuracy": 0.5777777777777777
+        },
+        {
+          "subject": "S013",
+          "trials": 43,
+          "balanced_accuracy": 0.6201298701298701,
+          "accuracy": 0.627906976744186
+        },
+        {
+          "subject": "S014",
+          "trials": 45,
+          "balanced_accuracy": 0.5079051383399209,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S015",
+          "trials": 45,
+          "balanced_accuracy": 0.6867588932806324,
+          "accuracy": 0.6888888888888889
+        }
+      ],
+      "convergence_warnings": 0
+    },
+    "spectral_lr_9ch": {
+      "accuracy": 0.5523809523809524,
+      "pooled_balanced_accuracy": 0.5522281244645143,
+      "mean_subject_balanced_accuracy": 0.5379848171152519,
+      "std_subject_balanced_accuracy": 0.11166345100713707,
+      "confusion_matrix": [
+        [
+          180,
+          139
+        ],
+        [
+          143,
+          168
+        ]
+      ],
+      "n_trials": 630,
+      "n_subjects": 15,
+      "per_subject": [
+        {
+          "subject": "S001",
+          "trials": 45,
+          "balanced_accuracy": 0.6640316205533596,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S002",
+          "trials": 45,
+          "balanced_accuracy": 0.6432806324110671,
+          "accuracy": 0.6444444444444445
+        },
+        {
+          "subject": "S003",
+          "trials": 45,
+          "balanced_accuracy": 0.4624505928853755,
+          "accuracy": 0.4666666666666667
+        },
+        {
+          "subject": "S004",
+          "trials": 45,
+          "balanced_accuracy": 0.5810276679841897,
+          "accuracy": 0.5777777777777777
+        },
+        {
+          "subject": "S005",
+          "trials": 45,
+          "balanced_accuracy": 0.4732142857142857,
+          "accuracy": 0.4888888888888889
+        },
+        {
+          "subject": "S006",
+          "trials": 45,
+          "balanced_accuracy": 0.44345238095238093,
+          "accuracy": 0.4666666666666667
+        },
+        {
+          "subject": "S007",
+          "trials": 45,
+          "balanced_accuracy": 0.7371541501976284,
+          "accuracy": 0.7333333333333333
+        },
+        {
+          "subject": "S008",
+          "trials": 45,
+          "balanced_accuracy": 0.4169960474308301,
+          "accuracy": 0.4222222222222222
+        },
+        {
+          "subject": "S009",
+          "trials": 21,
+          "balanced_accuracy": 0.4,
+          "accuracy": 0.38095238095238093
+        },
+        {
+          "subject": "S010",
+          "trials": 26,
+          "balanced_accuracy": 0.3787878787878788,
+          "accuracy": 0.4230769230769231
+        },
+        {
+          "subject": "S011",
+          "trials": 45,
+          "balanced_accuracy": 0.6215415019762847,
+          "accuracy": 0.6222222222222222
+        },
+        {
+          "subject": "S012",
+          "trials": 45,
+          "balanced_accuracy": 0.6547619047619048,
+          "accuracy": 0.6444444444444445
+        },
+        {
+          "subject": "S013",
+          "trials": 43,
+          "balanced_accuracy": 0.5476190476190477,
+          "accuracy": 0.5581395348837209
+        },
+        {
+          "subject": "S014",
+          "trials": 45,
+          "balanced_accuracy": 0.4634387351778656,
+          "accuracy": 0.4666666666666667
+        },
+        {
+          "subject": "S015",
+          "trials": 45,
+          "balanced_accuracy": 0.5820158102766798,
+          "accuracy": 0.5777777777777777
+        }
+      ],
+      "convergence_warnings": 0
+    },
+    "csp_lda_9ch": {
+      "accuracy": 0.6142857142857143,
+      "pooled_balanced_accuracy": 0.61416302956385,
+      "mean_subject_balanced_accuracy": 0.6063484221092919,
+      "std_subject_balanced_accuracy": 0.12253745966102612,
+      "confusion_matrix": [
+        [
+          199,
+          120
+        ],
+        [
+          123,
+          188
+        ]
+      ],
+      "n_trials": 630,
+      "n_subjects": 15,
+      "per_subject": [
+        {
+          "subject": "S001",
+          "trials": 45,
+          "balanced_accuracy": 0.5958498023715415,
+          "accuracy": 0.6
+        },
+        {
+          "subject": "S002",
+          "trials": 45,
+          "balanced_accuracy": 0.6630434782608696,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S003",
+          "trials": 45,
+          "balanced_accuracy": 0.39920948616600793,
+          "accuracy": 0.4
+        },
+        {
+          "subject": "S004",
+          "trials": 45,
+          "balanced_accuracy": 0.5869565217391304,
+          "accuracy": 0.5777777777777777
+        },
+        {
+          "subject": "S005",
+          "trials": 45,
+          "balanced_accuracy": 0.4821428571428571,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S006",
+          "trials": 45,
+          "balanced_accuracy": 0.4732142857142857,
+          "accuracy": 0.4888888888888889
+        },
+        {
+          "subject": "S007",
+          "trials": 45,
+          "balanced_accuracy": 0.8211462450592886,
+          "accuracy": 0.8222222222222222
+        },
+        {
+          "subject": "S008",
+          "trials": 45,
+          "balanced_accuracy": 0.5612648221343874,
+          "accuracy": 0.5555555555555556
+        },
+        {
+          "subject": "S009",
+          "trials": 21,
+          "balanced_accuracy": 0.4409090909090909,
+          "accuracy": 0.42857142857142855
+        },
+        {
+          "subject": "S010",
+          "trials": 26,
+          "balanced_accuracy": 0.6272727272727273,
+          "accuracy": 0.6538461538461539
+        },
+        {
+          "subject": "S011",
+          "trials": 45,
+          "balanced_accuracy": 0.642292490118577,
+          "accuracy": 0.6444444444444445
+        },
+        {
+          "subject": "S012",
+          "trials": 45,
+          "balanced_accuracy": 0.7797619047619048,
+          "accuracy": 0.7777777777777778
+        },
+        {
+          "subject": "S013",
+          "trials": 43,
+          "balanced_accuracy": 0.7435064935064934,
+          "accuracy": 0.7441860465116279
+        },
+        {
+          "subject": "S014",
+          "trials": 45,
+          "balanced_accuracy": 0.6719367588932806,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S015",
+          "trials": 45,
+          "balanced_accuracy": 0.6067193675889329,
+          "accuracy": 0.6
+        }
+      ],
+      "convergence_warnings": 0
+    },
+    "spectral_mlp_9ch": {
+      "accuracy": 0.5095238095238095,
+      "pooled_balanced_accuracy": 0.510392202320354,
+      "mean_subject_balanced_accuracy": 0.5063120333772507,
+      "std_subject_balanced_accuracy": 0.0660717208811791,
+      "confusion_matrix": [
+        [
+          141,
+          178
+        ],
+        [
+          131,
+          180
+        ]
+      ],
+      "n_trials": 630,
+      "n_subjects": 15,
+      "per_subject": [
+        {
+          "subject": "S001",
+          "trials": 45,
+          "balanced_accuracy": 0.5098814229249011,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S002",
+          "trials": 45,
+          "balanced_accuracy": 0.5148221343873518,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S003",
+          "trials": 45,
+          "balanced_accuracy": 0.35671936758893286,
+          "accuracy": 0.35555555555555557
+        },
+        {
+          "subject": "S004",
+          "trials": 45,
+          "balanced_accuracy": 0.558300395256917,
+          "accuracy": 0.5555555555555556
+        },
+        {
+          "subject": "S005",
+          "trials": 45,
+          "balanced_accuracy": 0.5059523809523809,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S006",
+          "trials": 45,
+          "balanced_accuracy": 0.5446428571428572,
+          "accuracy": 0.5555555555555556
+        },
+        {
+          "subject": "S007",
+          "trials": 45,
+          "balanced_accuracy": 0.6462450592885376,
+          "accuracy": 0.6444444444444445
+        },
+        {
+          "subject": "S008",
+          "trials": 45,
+          "balanced_accuracy": 0.5523715415019763,
+          "accuracy": 0.5555555555555556
+        },
+        {
+          "subject": "S009",
+          "trials": 21,
+          "balanced_accuracy": 0.4454545454545455,
+          "accuracy": 0.42857142857142855
+        },
+        {
+          "subject": "S010",
+          "trials": 26,
+          "balanced_accuracy": 0.45151515151515154,
+          "accuracy": 0.4230769230769231
+        },
+        {
+          "subject": "S011",
+          "trials": 45,
+          "balanced_accuracy": 0.5128458498023716,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S012",
+          "trials": 45,
+          "balanced_accuracy": 0.5535714285714286,
+          "accuracy": 0.5555555555555556
+        },
+        {
+          "subject": "S013",
+          "trials": 43,
+          "balanced_accuracy": 0.48484848484848486,
+          "accuracy": 0.4883720930232558
+        },
+        {
+          "subject": "S014",
+          "trials": 45,
+          "balanced_accuracy": 0.5088932806324111,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S015",
+          "trials": 45,
+          "balanced_accuracy": 0.4486166007905138,
+          "accuracy": 0.4444444444444444
+        }
+      ],
+      "convergence_warnings": 13
+    }
+  },
+  "selected_model": "csp_lda_9ch",
+  "holdout": {
+    "majority": {
+      "accuracy": 0.5104166666666666,
+      "pooled_balanced_accuracy": 0.5,
+      "mean_subject_balanced_accuracy": 0.5,
+      "std_subject_balanced_accuracy": 0.0,
+      "confusion_matrix": [
+        [
+          98,
+          0
+        ],
+        [
+          94,
+          0
+        ]
+      ],
+      "n_trials": 192,
+      "n_subjects": 5,
+      "per_subject": [
+        {
+          "subject": "S016",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4888888888888889
+        },
+        {
+          "subject": "S017",
+          "trials": 12,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S018",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4888888888888889
+        },
+        {
+          "subject": "S019",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S020",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5111111111111111
+        }
+      ],
+      "convergence_warnings": 0
+    },
+    "bandpower_lr_3ch": {
+      "accuracy": 0.5677083333333334,
+      "pooled_balanced_accuracy": 0.5665436387320886,
+      "mean_subject_balanced_accuracy": 0.5464426877470355,
+      "std_subject_balanced_accuracy": 0.05181861898073871,
+      "confusion_matrix": [
+        [
+          61,
+          37
+        ],
+        [
+          46,
+          48
+        ]
+      ],
+      "n_trials": 192,
+      "n_subjects": 5,
+      "per_subject": [
+        {
+          "subject": "S016",
+          "trials": 45,
+          "balanced_accuracy": 0.5760869565217391,
+          "accuracy": 0.5777777777777777
+        },
+        {
+          "subject": "S017",
+          "trials": 12,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S018",
+          "trials": 45,
+          "balanced_accuracy": 0.5079051383399209,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S019",
+          "trials": 45,
+          "balanced_accuracy": 0.6225296442687747,
+          "accuracy": 0.6222222222222222
+        },
+        {
+          "subject": "S020",
+          "trials": 45,
+          "balanced_accuracy": 0.525691699604743,
+          "accuracy": 0.5333333333333333
+        }
+      ],
+      "convergence_warnings": 0
+    },
+    "csp_lda_9ch": {
+      "accuracy": 0.5885416666666666,
+      "pooled_balanced_accuracy": 0.5876031263569257,
+      "mean_subject_balanced_accuracy": 0.5671936758893281,
+      "std_subject_balanced_accuracy": 0.11435159005129987,
+      "confusion_matrix": [
+        [
+          62,
+          36
+        ],
+        [
+          43,
+          51
+        ]
+      ],
+      "n_trials": 192,
+      "n_subjects": 5,
+      "per_subject": [
+        {
+          "subject": "S016",
+          "trials": 45,
+          "balanced_accuracy": 0.6679841897233202,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S017",
+          "trials": 12,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S018",
+          "trials": 45,
+          "balanced_accuracy": 0.42292490118577075,
+          "accuracy": 0.4222222222222222
+        },
+        {
+          "subject": "S019",
+          "trials": 45,
+          "balanced_accuracy": 0.6956521739130435,
+          "accuracy": 0.6888888888888889
+        },
+        {
+          "subject": "S020",
+          "trials": 45,
+          "balanced_accuracy": 0.5494071146245059,
+          "accuracy": 0.5555555555555556
+        }
+      ],
+      "convergence_warnings": 0
+    }
+  }
+}

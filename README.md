@@ -1,63 +1,83 @@
 # NeuroAI
 
-A transparent, local-first Python starter for EEG-based brain–computer interface (BCI) research. Version 0.1.0 focuses on classifying **imagined left- versus right-hand movement** and generating reproducible visual reports without purchasing a headset or using a paid AI API.
+A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued left- versus right-hand motor imagery** and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
-## What works today
+## v0.2.0 — Real human EEG validation
 
-- Synthetic dataset for immediate offline learning and pipeline testing (not real EEG).
-- Optional download of public PhysioNet EEG Motor Movement/Imagery recordings via MNE.
-- Six interpretable log band-power features (mu and beta bands at C3, Cz and C4).
-- Train-only feature standardization and logistic regression, with leave-one-group-out cross-validation to reduce leakage across recordings or participants.
-- Local HTML report with waveforms, frequency spectrum, confusion matrix and per-fold results plus machine-readable JSON.
-- Unit tests, including report generation, with a CI workflow.
+We trained and evaluated models on the public **PhysioNet EEGMMIDB** dataset (20 participants, 60 EDF recordings, 822 usable trials from 900 annotated trials). The development set (15 participants) used leave-one-participant-out validation; five different participants were reserved for final testing.
 
-## Quick start
+| Candidate | Development balanced accuracy (mean per participant) |
+|---|---:|
+| Majority reference | 50.00% |
+| Original 3-channel logistic regression | 58.05% |
+| 9-channel spectral logistic regression | 53.80% |
+| **9-channel CSP + LDA (selected)** | **60.63%** |
+| 9-channel spectral neural network (MLP) | 50.63% |
 
-Python 3.10–3.12 recommended. From this repository:
+The selected model achieved **56.72% mean participant balanced accuracy** and **58.85% pooled accuracy** on the unseen five-person holdout (113 correct predictions out of 192). This is a modest exploratory result, not evidence of clinical utility or reliable real-time control. The original baseline achieved 54.64% holdout mean participant balanced accuracy. The MLP did not converge in 13/15 development folds.
 
-```bash
-python -m venv .venv
-# macOS/Linux: source .venv/bin/activate
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python -m neuroai
+- [Detailed experiment and results](benchmarks/v0.2.0/README.md)
+- [Machine-readable metrics and source file checksums](benchmarks/v0.2.0/metrics.json)
+- [Offline HTML benchmark report](benchmarks/v0.2.0/report.html) (download and open locally)
+- [Portable trained numerical model](benchmarks/v0.2.0/model_parameters.json) — JSON coefficients, not a pickle file
+
+## Reproduce the real-data benchmark
+
+Python 3.12 recommended; the validated package versions are pinned.
+
+    python -m venv .venv
+    # macOS/Linux: source .venv/bin/activate
+    # Windows PowerShell: .venv\Scripts\Activate.ps1
+    python -m pip install -r requirements-benchmark.txt
+    python -m neuroai.benchmark --cache data --output reports/v0.2.0
+
+The first run downloads about 154 MB of public EEG data (subsequent runs reuse the cache). Open reports/v0.2.0/report.html. The command also saves metrics.json, model_parameters.json (when CSP + LDA is selected) and a local model.joblib. Do not load joblib files from untrusted sources. Raw recordings and serialized binaries remain local. The manual **Real EEG benchmark** workflow in GitHub Actions provides another way to reproduce aggregate results.
+
+### Use the trained JSON model
+
+For numerical research inference, use the published JSON and the included `predict_csp` function. Inputs must be pre-aligned, quality-screened 0.5–2.5 s post-cue epochs in µV, at 160 Hz and with the exact channel order in the JSON (shape: trials × 9 × 321). It is not a general thought reader.
+
+```python
+import json
+from neuroai.inference import predict_csp
+
+with open("benchmarks/v0.2.0/model_parameters.json") as f:
+    parameters = json.load(f)
+# epochs_uv: your own correctly prepared numerical array
+# labels = predict_csp(epochs_uv, parameters)  # 0=left, 1=right
 ```
 
-Open `reports/report.html` in your browser. The application does not require internet access once its dependencies are installed. Any synthetic score is a software sanity check, **not** evidence of human BCI performance.
+## Offline demo and original baseline
 
-### Evaluate real public EEG
+The lightweight synthetic demo requires no public-data download after installing the dependencies. **Synthetic results are not evidence of real EEG performance.**
 
-```bash
-python -m pip install -r requirements-eeg.txt
-python -m neuroai --source physionet --subjects 1 2 3 --cache data --output reports/physionet
-```
+    python -m pip install -r requirements.txt
+    python -m neuroai
+    python -m unittest discover -s tests -v
 
-The first real-data run downloads EDF recordings from PhysioNet. The loader uses runs 4, 8 and 12 (imagined unilateral fist movement), labels T1 as left and T2 as right, and extracts 0.5–2.5 seconds after each cue. For multiple participants, entire participants are held out. For one participant, entire runs are held out. Reports and datasets are ignored by Git: do not commit neural recordings, credentials or patient data. This version has no artifact rejection or subject-selection automation; treat noisy epochs and small samples cautiously. No benchmark score for human recordings is claimed until verified empirically.
+To exercise the original three-channel model on a custom subset of participants:
 
-### Tests
-
-```bash
-python -m unittest discover -s tests -v
-```
+    python -m pip install -r requirements-eeg.txt
+    python -m neuroai --source physionet --subjects 1 2 3 --cache data --output reports/physionet
 
 ## Roadmap
 
-- [x] Offline synthetic demo and grouped baseline
-- [x] Public EEG data loader and report generator
-- [ ] Verify public-data execution and publish reproducible benchmark results
-- [ ] Add artifact detection, CSP baseline and participant-level confidence intervals
-- [ ] Interactive local analysis and import/export workflows
-- [ ] Optional non-invasive EEG device integrations, with explicit consent
+- [x] v0.1: offline synthetic demo, grouped baseline and HTML report
+- [x] v0.2: actual public EEG, fixed quality screening, CSP + LDA, candidate benchmark and independent participant holdout
+- [ ] Larger participant cohort and external validation with a separately reserved test set
+- [ ] Session calibration and improved artifact detection
+- [ ] Interactive local analysis and data import workflows
+- [ ] Optional non-invasive device integrations with explicit informed consent
 
-## Data citation
+## Dataset and citations
 
 - [PhysioNet EEG Motor Movement/Imagery Dataset](https://physionet.org/content/eegmmidb/1.0.0/)
-- [MNE-Python EEGBCI dataset documentation](https://mne.tools/stable/generated/mne.datasets.eegbci.load_data.html)
+- [MNE-Python EEGBCI documentation](https://mne.tools/stable/generated/mne.datasets.eegbci.load_data.html)
 - Schalk et al., *BCI2000: A General-Purpose Brain-Computer Interface (BCI) System*, IEEE Transactions on Biomedical Engineering 51(6), 2004. DOI: 10.1109/TBME.2004.827072.
 - Goldberger et al., *PhysioBank, PhysioToolkit, and PhysioNet*, Circulation 101(23), 2000. DOI: 10.1161/01.CIR.101.23.e215.
 
-Check the original dataset terms before redistribution or commercial use. This repository does not bundle any human recordings.
+Check dataset terms before redistribution or commercial use. We include only code, aggregate evaluation results and source file hashes, not human neural recordings.
 
 ## Scope and ethics
 
-For education and research only, not clinical diagnosis, treatment, stimulation, surveillance, or generic thought reading. Human neural recordings are sensitive; obtain explicit consent for collection and processing, and avoid unnecessary data sharing. Synthetic scores cannot establish clinical utility or real-world robustness. This demonstration does not control external hardware.
+Research and education only; not a medical device, clinical diagnosis, brain stimulation, surveillance, or general thought reading. Human neural data are sensitive. Obtain explicit consent for collection and processing, minimize data sharing, and do not use the system for consequential decisions. No hardware control is implemented.
