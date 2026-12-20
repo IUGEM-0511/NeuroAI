@@ -1,0 +1,655 @@
+{
+  "version": "0.5.0",
+  "protocol": "Retrospective session T calibration / separate session E evaluation; same participants, no E labels or E EEG used in fitting/selection; both sessions were reported zero-shot in v0.4.0.",
+  "selection": "Per-participant out-of-fold balanced accuracy on calibration T (run-grouped where feasible, otherwise stratified trial-level); fixed candidate set and hyperparameters; ties prefer earlier candidate order.",
+  "source": "BNCI 2014-001 (BCI Competition IV 2a), v0.4 frozen PhysioNet transfer backbone",
+  "portable_predictions_verified": 4732,
+  "zero_shot_selective": [
+    {
+      "threshold": 0.6,
+      "coverage": 0.463229078613694,
+      "accepted": 548,
+      "accuracy": 0.8613138686131386
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.16737109044801352,
+      "accepted": 198,
+      "accuracy": 0.9494949494949495
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.034657650042265425,
+      "accepted": 41,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.0008453085376162299,
+      "accepted": 1,
+      "accuracy": 1.0
+    }
+  ],
+  "privacy": "Aggregate only: no participant-level metrics, file identities, individual selection details or personal model weights.",
+  "session_totals": {
+    "T": {
+      "annotated": 1296,
+      "excluded_artifact": 133,
+      "excluded_quality": 0,
+      "retained": 1163,
+      "participants": 9
+    },
+    "E": {
+      "annotated": 1296,
+      "excluded_artifact": 113,
+      "excluded_quality": 0,
+      "retained": 1183,
+      "participants": 9
+    }
+  },
+  "zero_shot": {
+    "mean_subject_balanced_accuracy": 0.7284952689387278,
+    "std_subject_balanced_accuracy": 0.15829901913107755,
+    "pooled_accuracy": 0.7311918850380389,
+    "pooled_balanced_accuracy": 0.7311687198102153,
+    "n_trials": 1183,
+    "n_subjects_with_epochs": 9,
+    "n_subjects_scored": 9,
+    "confusion_matrix": [
+      [
+        439,
+        154
+      ],
+      [
+        164,
+        426
+      ]
+    ]
+  },
+  "paired_bootstrap_interval": [
+    0.0027500903152152486,
+    0.14594946833929207
+  ],
+  "budgets": {
+    "8_per_class": {
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.7001499166811116,
+        "std_subject_balanced_accuracy": 0.16484106248840613,
+        "pooled_accuracy": 0.6999154691462384,
+        "pooled_balanced_accuracy": 0.7002072198245062,
+        "n_trials": 1183,
+        "n_subjects_with_epochs": 9,
+        "n_subjects_scored": 9,
+        "confusion_matrix": [
+          [
+            347,
+            246
+          ],
+          [
+            109,
+            481
+          ]
+        ]
+      },
+      "calibration_trials": 144,
+      "selective": [
+        {
+          "threshold": 0.6,
+          "coverage": 0.5274725274725275,
+          "accepted": 624,
+          "accuracy": 0.8012820512820513
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.24429416737109044,
+          "accepted": 289,
+          "accuracy": 0.8823529411764706
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.0760777683854607,
+          "accepted": 90,
+          "accuracy": 0.9555555555555556
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.011834319526627219,
+          "accepted": 14,
+          "accuracy": 1.0
+        }
+      ],
+      "candidate_diagnostics": {
+        "frozen": {
+          "mean_subject_balanced_accuracy": 0.7284952689387278,
+          "std_subject_balanced_accuracy": 0.15829901913107755,
+          "pooled_accuracy": 0.7311918850380389,
+          "pooled_balanced_accuracy": 0.7311687198102153,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              439,
+              154
+            ],
+            [
+              164,
+              426
+            ]
+          ]
+        },
+        "neural": {
+          "mean_subject_balanced_accuracy": 0.6525640435540832,
+          "std_subject_balanced_accuracy": 0.13910098957097078,
+          "pooled_accuracy": 0.6517328825021133,
+          "pooled_balanced_accuracy": 0.6520007431331638,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              324,
+              269
+            ],
+            [
+              143,
+              447
+            ]
+          ]
+        },
+        "csp": {
+          "mean_subject_balanced_accuracy": 0.6807184267275186,
+          "std_subject_balanced_accuracy": 0.15049041023809567,
+          "pooled_accuracy": 0.6804733727810651,
+          "pooled_balanced_accuracy": 0.680792865921628,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              329,
+              264
+            ],
+            [
+              114,
+              476
+            ]
+          ]
+        },
+        "tangent": {
+          "mean_subject_balanced_accuracy": 0.6990556975981248,
+          "std_subject_balanced_accuracy": 0.1595707930035606,
+          "pooled_accuracy": 0.6999154691462384,
+          "pooled_balanced_accuracy": 0.7002029325177923,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              348,
+              245
+            ],
+            [
+              110,
+              480
+            ]
+          ]
+        },
+        "hybrid": {
+          "mean_subject_balanced_accuracy": 0.7059042235117037,
+          "std_subject_balanced_accuracy": 0.15620512784466015,
+          "pooled_accuracy": 0.7041420118343196,
+          "pooled_balanced_accuracy": 0.7045002429473805,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              334,
+              259
+            ],
+            [
+              91,
+              499
+            ]
+          ]
+        }
+      }
+    },
+    "16_per_class": {
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.7662151169817338,
+        "std_subject_balanced_accuracy": 0.14196345985081227,
+        "pooled_accuracy": 0.7658495350803043,
+        "pooled_balanced_accuracy": 0.7660816874839227,
+        "n_trials": 1183,
+        "n_subjects_with_epochs": 9,
+        "n_subjects_scored": 9,
+        "confusion_matrix": [
+          [
+            400,
+            193
+          ],
+          [
+            84,
+            506
+          ]
+        ]
+      },
+      "calibration_trials": 288,
+      "selective": [
+        {
+          "threshold": 0.6,
+          "coverage": 0.6466610312764159,
+          "accepted": 765,
+          "accuracy": 0.8444444444444444
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.3727810650887574,
+          "accepted": 441,
+          "accuracy": 0.8979591836734694
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.1944209636517329,
+          "accepted": 230,
+          "accuracy": 0.9130434782608695
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.04818258664412511,
+          "accepted": 57,
+          "accuracy": 0.9473684210526315
+        }
+      ],
+      "candidate_diagnostics": {
+        "frozen": {
+          "mean_subject_balanced_accuracy": 0.7284952689387278,
+          "std_subject_balanced_accuracy": 0.15829901913107755,
+          "pooled_accuracy": 0.7311918850380389,
+          "pooled_balanced_accuracy": 0.7311687198102153,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              439,
+              154
+            ],
+            [
+              164,
+              426
+            ]
+          ]
+        },
+        "neural": {
+          "mean_subject_balanced_accuracy": 0.7003141695263024,
+          "std_subject_balanced_accuracy": 0.15924623132648386,
+          "pooled_accuracy": 0.6999154691462384,
+          "pooled_balanced_accuracy": 0.7001000371566581,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              372,
+              221
+            ],
+            [
+              134,
+              456
+            ]
+          ]
+        },
+        "csp": {
+          "mean_subject_balanced_accuracy": 0.7195631092167564,
+          "std_subject_balanced_accuracy": 0.15818063260743184,
+          "pooled_accuracy": 0.7185122569737954,
+          "pooled_balanced_accuracy": 0.7187183811129849,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              378,
+              215
+            ],
+            [
+              118,
+              472
+            ]
+          ]
+        },
+        "tangent": {
+          "mean_subject_balanced_accuracy": 0.7357739178825596,
+          "std_subject_balanced_accuracy": 0.16265495758655216,
+          "pooled_accuracy": 0.7362637362637363,
+          "pooled_balanced_accuracy": 0.736480692828765,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              386,
+              207
+            ],
+            [
+              105,
+              485
+            ]
+          ]
+        },
+        "hybrid": {
+          "mean_subject_balanced_accuracy": 0.7510680972499916,
+          "std_subject_balanced_accuracy": 0.15662008171900957,
+          "pooled_accuracy": 0.7497886728655959,
+          "pooled_balanced_accuracy": 0.7500142910223797,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              392,
+              201
+            ],
+            [
+              95,
+              495
+            ]
+          ]
+        }
+      }
+    },
+    "32_per_class": {
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.7585962368936161,
+        "std_subject_balanced_accuracy": 0.15801776793836533,
+        "pooled_accuracy": 0.7582417582417582,
+        "pooled_balanced_accuracy": 0.7585789007345586,
+        "n_trials": 1183,
+        "n_subjects_with_epochs": 9,
+        "n_subjects_scored": 9,
+        "confusion_matrix": [
+          [
+            371,
+            222
+          ],
+          [
+            64,
+            526
+          ]
+        ]
+      },
+      "calibration_trials": 576,
+      "selective": [
+        {
+          "threshold": 0.6,
+          "coverage": 0.687235841081995,
+          "accepted": 813,
+          "accuracy": 0.8339483394833949
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.45815722738799664,
+          "accepted": 542,
+          "accuracy": 0.8929889298892989
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.28148774302620455,
+          "accepted": 333,
+          "accuracy": 0.9579579579579579
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.11496196111580727,
+          "accepted": 136,
+          "accuracy": 0.9926470588235294
+        }
+      ],
+      "candidate_diagnostics": {
+        "frozen": {
+          "mean_subject_balanced_accuracy": 0.7284952689387278,
+          "std_subject_balanced_accuracy": 0.15829901913107755,
+          "pooled_accuracy": 0.7311918850380389,
+          "pooled_balanced_accuracy": 0.7311687198102153,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              439,
+              154
+            ],
+            [
+              164,
+              426
+            ]
+          ]
+        },
+        "neural": {
+          "mean_subject_balanced_accuracy": 0.72336436109144,
+          "std_subject_balanced_accuracy": 0.15028865034568306,
+          "pooled_accuracy": 0.7235841081994928,
+          "pooled_balanced_accuracy": 0.7237731157286993,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              385,
+              208
+            ],
+            [
+              119,
+              471
+            ]
+          ]
+        },
+        "csp": {
+          "mean_subject_balanced_accuracy": 0.7538073382940799,
+          "std_subject_balanced_accuracy": 0.15634433008311052,
+          "pooled_accuracy": 0.7523245984784447,
+          "pooled_balanced_accuracy": 0.7526767084917255,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              364,
+              229
+            ],
+            [
+              64,
+              526
+            ]
+          ]
+        },
+        "tangent": {
+          "mean_subject_balanced_accuracy": 0.7723332395882959,
+          "std_subject_balanced_accuracy": 0.15414488538070167,
+          "pooled_accuracy": 0.7743026204564666,
+          "pooled_balanced_accuracy": 0.7745519764483951,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              401,
+              192
+            ],
+            [
+              75,
+              515
+            ]
+          ]
+        },
+        "hybrid": {
+          "mean_subject_balanced_accuracy": 0.7801946825778688,
+          "std_subject_balanced_accuracy": 0.15377255196214515,
+          "pooled_accuracy": 0.779374471682164,
+          "pooled_balanced_accuracy": 0.7796838825849601,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              390,
+              203
+            ],
+            [
+              58,
+              532
+            ]
+          ]
+        }
+      }
+    },
+    "full": {
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.8033586367673305,
+        "std_subject_balanced_accuracy": 0.14132801503620532,
+        "pooled_accuracy": 0.8038884192730347,
+        "pooled_balanced_accuracy": 0.8039386057678566,
+        "n_trials": 1183,
+        "n_subjects_with_epochs": 9,
+        "n_subjects_scored": 9,
+        "confusion_matrix": [
+          [
+            465,
+            128
+          ],
+          [
+            104,
+            486
+          ]
+        ]
+      },
+      "calibration_trials": 1163,
+      "selective": [
+        {
+          "threshold": 0.6,
+          "coverage": 0.7548605240912933,
+          "accepted": 893,
+          "accuracy": 0.8801791713325868
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.5283178360101437,
+          "accepted": 625,
+          "accuracy": 0.9376
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.3499577345731192,
+          "accepted": 414,
+          "accuracy": 0.9758454106280193
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.19019442096365174,
+          "accepted": 225,
+          "accuracy": 0.9822222222222222
+        }
+      ],
+      "candidate_diagnostics": {
+        "frozen": {
+          "mean_subject_balanced_accuracy": 0.7284952689387278,
+          "std_subject_balanced_accuracy": 0.15829901913107755,
+          "pooled_accuracy": 0.7311918850380389,
+          "pooled_balanced_accuracy": 0.7311687198102153,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              439,
+              154
+            ],
+            [
+              164,
+              426
+            ]
+          ]
+        },
+        "neural": {
+          "mean_subject_balanced_accuracy": 0.7644572037593339,
+          "std_subject_balanced_accuracy": 0.14814889442554177,
+          "pooled_accuracy": 0.7658495350803043,
+          "pooled_balanced_accuracy": 0.7659916540429302,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              421,
+              172
+            ],
+            [
+              105,
+              485
+            ]
+          ]
+        },
+        "csp": {
+          "mean_subject_balanced_accuracy": 0.796001681228522,
+          "std_subject_balanced_accuracy": 0.1394682714065647,
+          "pooled_accuracy": 0.7962806424344886,
+          "pooled_balanced_accuracy": 0.7964058078714951,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              443,
+              150
+            ],
+            [
+              91,
+              499
+            ]
+          ]
+        },
+        "tangent": {
+          "mean_subject_balanced_accuracy": 0.7950998845065747,
+          "std_subject_balanced_accuracy": 0.14746670837492565,
+          "pooled_accuracy": 0.7954353338968724,
+          "pooled_balanced_accuracy": 0.7955412010175208,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              447,
+              146
+            ],
+            [
+              96,
+              494
+            ]
+          ]
+        },
+        "hybrid": {
+          "mean_subject_balanced_accuracy": 0.8194458451217096,
+          "std_subject_balanced_accuracy": 0.12685488629665942,
+          "pooled_accuracy": 0.8207945900253593,
+          "pooled_balanced_accuracy": 0.8209134821505131,
+          "n_trials": 1183,
+          "n_subjects_with_epochs": 9,
+          "n_subjects_scored": 9,
+          "confusion_matrix": [
+            [
+              459,
+              134
+            ],
+            [
+              78,
+              512
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

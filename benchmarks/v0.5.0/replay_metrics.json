@@ -1,0 +1,97 @@
+{
+  "version": "0.5.0",
+  "protocol": "Recorded BNCI E-session chronological cue-gated replay; 250 Hz trailing 3 s windows; endpoints 5.0, 5.5, 6.0 s from trial onset; no future samples, labels only for scoring; uses full-session T profiles.",
+  "limitations": "Offline replay, not live hardware; known hand-trial schedule and artifact flags; no evaluation of spontaneous commands or idle false positives; zero-phase filtering limited to completed trailing window.",
+  "single_window_cpu_ms": {
+    "n": 20,
+    "median": 10.540285500042046,
+    "p95": 15.42359445005559
+  },
+  "canonical_batch_comparison": "Verified matching confusion matrix and evaluation trial count.",
+  "windows": {
+    "5.0": {
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.7920069778174436,
+        "std_subject_balanced_accuracy": 0.12808478176815932,
+        "pooled_accuracy": 0.7937447168216399,
+        "pooled_balanced_accuracy": 0.7937605396290051,
+        "n_trials": 1183,
+        "n_subjects_with_epochs": 9,
+        "n_subjects_scored": 9,
+        "confusion_matrix": [
+          [
+            467,
+            126
+          ],
+          [
+            118,
+            472
+          ]
+        ]
+      },
+      "scheduled": 1296,
+      "rejected": 113,
+      "threshold_0_8": {
+        "accepted": 384,
+        "coverage_of_ready": 0.3245984784446323,
+        "accuracy": 0.9583333333333334
+      }
+    },
+    "5.5": {
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.8033586367673305,
+        "std_subject_balanced_accuracy": 0.14132801503620532,
+        "pooled_accuracy": 0.8038884192730347,
+        "pooled_balanced_accuracy": 0.8039386057678566,
+        "n_trials": 1183,
+        "n_subjects_with_epochs": 9,
+        "n_subjects_scored": 9,
+        "confusion_matrix": [
+          [
+            465,
+            128
+          ],
+          [
+            104,
+            486
+          ]
+        ]
+      },
+      "scheduled": 1296,
+      "rejected": 113,
+      "threshold_0_8": {
+        "accepted": 414,
+        "coverage_of_ready": 0.3499577345731192,
+        "accuracy": 0.9758454106280193
+      }
+    },
+    "6.0": {
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.7713050449784431,
+        "std_subject_balanced_accuracy": 0.1422487040958821,
+        "pooled_accuracy": 0.7734573119188504,
+        "pooled_balanced_accuracy": 0.7735330265527196,
+        "n_trials": 1183,
+        "n_subjects_with_epochs": 9,
+        "n_subjects_scored": 9,
+        "confusion_matrix": [
+          [
+            441,
+            152
+          ],
+          [
+            116,
+            474
+          ]
+        ]
+      },
+      "scheduled": 1296,
+      "rejected": 113,
+      "threshold_0_8": {
+        "accepted": 381,
+        "coverage_of_ready": 0.3220625528317836,
+        "accuracy": 0.958005249343832
+      }
+    }
+  }
+}

@@ -2,6 +2,34 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued left- versus right-hand motor imagery** and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v0.5.0 — Personalized calibration and recorded EEG replay
+
+**80.34% mean participant balanced accuracy**, compared with 72.85% zero-shot (+7.49 pp), on the matched BNCI 2014-001 Session E cohort (9 participants, 1,183 trials). Every new participant-specific model and candidate choice uses only labeled Session T data (1,163 trials); the prior v0.4 transfer network remains frozen. Session E was already evaluated zero-shot in v0.4, so this is a historical cross-session regression, not a fresh blind test.
+
+| Calibration budget per participant | Session E mean BA |
+|---|---:|
+| None (frozen v0.4 transfer) | 72.85% |
+| 8 trials per class | 70.01% |
+| 16 trials per class | 76.62% |
+| 32 trials per class | 75.86% |
+| All eligible Session T trials | **80.34%** |
+
+A fixed 80% output-score gate accepted **35.00%** of evaluation trials (414/1,183), with **97.58%** accuracy *among accepted predictions*. This is not overall accuracy or calibrated probability. The offline, cue-gated rolling-window replay processes recorded EEG without accessing samples beyond the prediction time. The interactive local HTML dashboard displays real EEG traces, predictions, confidence gate, and playback controls. It does not connect to hardware.
+
+- [Complete protocol and benchmark](benchmarks/v0.5.0/README.md)
+- [Aggregate calibration metrics](benchmarks/v0.5.0/metrics.json) · [Replay metrics](benchmarks/v0.5.0/replay_metrics.json)
+- [Aggregate HTML report](benchmarks/v0.5.0/report.html)
+
+```bash
+python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements-eegnet.txt
+python -m neuroai.calibration_benchmark --output reports/v0.5.0
+python -m neuroai.replay --output reports/v0.5.0
+python -m neuroai.aggregate_release --input reports/v0.5.0 --output reports/v0.5.0/public
+```
+
+Open `reports/v0.5.0/replay_dashboard.html` locally (no server or paid service). The participant-specific fitted profiles and recording-derived dashboard stay local, out of Git and Actions artifacts. The frozen transfer weights are already committed in v0.4.0.
+
 ## v0.4.0 — Multi-model decoding and independent external validation
 
 Four EEG model candidates, including frozen v0.3 EEGNet, two compact FBCNet-inspired configurations, and a compact ShallowConvNet-inspired network, are evaluated on the same 109-person PhysioNet protocol. A probability-fusion grid and model checkpoints are selected **only on the 15-person validation set**.
@@ -114,7 +142,8 @@ To exercise the original three-channel model on a custom subset of participants:
 - [x] v0.2: actual public EEG, fixed quality screening, CSP + LDA, candidate benchmark and independent participant holdout
 - [x] v0.3: 109-participant EEGNet training and validation with untouched test participants
 - [x] v0.4: multi-model validation-only selection and independent dataset transfer benchmark
-- [ ] Better cross-dataset adaptation and prospective held-out validation
+- [x] v0.5: participant-specific calibration, confidence gating and continuous recorded EEG replay
+- [ ] Fresh prospective cohort, asynchronous idle-state detection and live non-invasive hardware integration
 - [ ] Session calibration and improved artifact detection
 - [ ] Interactive local analysis and data import workflows
 - [ ] Optional non-invasive device integrations with explicit informed consent
