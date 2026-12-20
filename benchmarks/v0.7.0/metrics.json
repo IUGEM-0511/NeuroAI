@@ -1,0 +1,128 @@
+{
+  "version": "0.7.0",
+  "protocol": "BNCI 2a T-only personalized model, last T run and held-back eyes-open segment validation. E historical stream regression. PhysioNet EEGMMIDB baseline runs 1/2, 30 selected people, never used for v0.7 training or selection.",
+  "training_windows": 39228,
+  "training_lab_rest_windows": 1826,
+  "lab_rest_participant_count": 8,
+  "intent_covariance_weight": 0.75,
+  "intent_validation_balanced_accuracy": {
+    "0.0": 0.5319833977802584,
+    "0.25": 0.5421015232627858,
+    "0.5": 0.5609026761670892,
+    "0.75": 0.5663219921315252,
+    "1.0": 0.5605083456246133
+  },
+  "policy": {
+    "active": 0.8,
+    "intent": 0.5,
+    "margin": 0.05,
+    "dwell": 2,
+    "release": 0.35,
+    "release_windows": 2,
+    "cooldown": 3
+  },
+  "policy_validation": {
+    "idle_event_rate": 0.004901960784313725,
+    "transition_event_rate": 0.014492753623188406,
+    "rest_event_rate": 0.0044742729306487695,
+    "correct_active_event_rate": 0.04798464491362764,
+    "constraints_met": true
+  },
+  "policy_grid_candidates": 96,
+  "bnci2a": {
+    "five_state": {
+      "mean_subject_balanced_accuracy": 0.3928709253137071,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.3997692054071876,
+      "pooled_balanced_accuracy": 0.3958357690480869,
+      "confusion_matrix": [
+        [
+          2103,
+          75,
+          109,
+          97,
+          130
+        ],
+        [
+          1286,
+          682,
+          157,
+          147,
+          142
+        ],
+        [
+          1378,
+          116,
+          673,
+          121,
+          112
+        ],
+        [
+          1356,
+          66,
+          114,
+          691,
+          213
+        ],
+        [
+          1313,
+          74,
+          96,
+          180,
+          701
+        ]
+      ],
+      "class_recall": [
+        0.8365155131264916,
+        0.28251864125932064,
+        0.28041666666666665,
+        0.2831967213114754,
+        0.29653130287648055
+      ]
+    },
+    "continuous_windows": 41634,
+    "quality_rejected": 0,
+    "labeled_idle_windows": 2514,
+    "labeled_active_windows": 9618,
+    "unscored_transition_or_artifact_windows": 29502,
+    "idle_candidates": 174,
+    "idle_command_events": 20,
+    "idle_candidate_rate": 0.06921241050119331,
+    "idle_command_window_rate": 0.007955449482895784,
+    "active_command_events": 491,
+    "active_correct_commands": 369,
+    "active_window_command_rate": 0.05105011436889166,
+    "active_issued_accuracy": 0.7515274949083504,
+    "unscored_command_events": 411,
+    "unscored_command_rate": 0.01393125889770185,
+    "all_command_events": 922
+  },
+  "independent_rest": {
+    "eyes_open": {
+      "recordings": 30,
+      "windows": 32382,
+      "valid": 32265,
+      "model_minutes": 269.85000000000014,
+      "new_events": 638,
+      "old_events": 3519,
+      "new_events_per_model_minute": 2.3642764498795614,
+      "new_window_event_rate": 0.019702303748996355,
+      "old_events_per_model_minute": 13.04057809894385
+    },
+    "eyes_closed": {
+      "recordings": 30,
+      "windows": 32382,
+      "valid": 32184,
+      "model_minutes": 269.8499999999999,
+      "new_events": 636,
+      "old_events": 3630,
+      "new_events_per_model_minute": 2.356864924958311,
+      "new_window_event_rate": 0.01964054104131925,
+      "old_events_per_model_minute": 13.451917732073378
+    }
+  },
+  "rest_participant_count": 30,
+  "rest_model_count": 9,
+  "rest_note": "Each baseline recording replayed through nine fixed 2a profiles; model-minutes are not independent people or unique recording minutes. No imagery accuracy measured on rest."
+}

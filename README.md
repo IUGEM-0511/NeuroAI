@@ -2,6 +2,36 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v0.7.0 — Release-to-rearm reliability and recorded resting EEG
+
+The command model now learns from stable active, pre-cue, nonactionable/transition proxies and documented T-session laboratory eyes-open baseline blocks (where the complete sequence is present). A filter-bank spatial-pattern classifier is fused with the covariance classifier, selected only on last-run T validation. A margin, dwell, cooldown and release-to-rearm policy suppress repeated events until a low-activity period.
+
+| Metric | v0.6 | v0.7 |
+|---|---:|---:|
+| Five-state mean participant BA | 49.55% | 39.29% |
+| Pre-cue idle command events | 55 (2.19%) | 20 (0.80%) |
+| Unscored transition/artifact commands | 1,607 | 411 |
+| Active command-window rate | 10.61% | 5.11% |
+| Accuracy among active issued commands | 66.47% | 75.15% |
+| Independent rest commands / model-minute | 13.246 | 2.361 |
+
+Matched 2a E continuous stream: 41,634 windows, retrospective cross-session regression. Unscored transition/artifact command-count change: -1,196. Do not interpret unscored windows as known idle or accepted-command accuracy as global accuracy.
+
+Independent real resting EEG: PhysioNet EEGMMIDB runs 1/2 (30 participants, 60 recordings), **7,149 to 1,274 command events** at 539.7 model-minutes, comparing nine fixed v0.6 and v0.7 profiles on each recording. These are replay exposures, not independent participant-minutes; no resting recordings used for fitting or selection. A separate optional LSL adapter validates exact source selection, EEG metadata, microvolt conversion, timing and stops on discontinuity, clock reset or missing data. A real pylsl 1.20.1 software loopback of 500 synthetic samples and two decoded windows passed; physical hardware was not connected.
+
+- [Detailed experiment and reproduction](benchmarks/v0.7.0/README.md)
+- [Aggregate metrics](benchmarks/v0.7.0/metrics.json) · [Offline report](benchmarks/v0.7.0/report.html)
+- [Reliable chunk and optional LSL input](neuroai/reliable_stream.py) · [Synthetic SDK loopback](neuroai/lsl_loopback.py)
+
+```bash
+python -m pip install -r requirements-benchmark.txt
+python -m neuroai.reliable_benchmark --regenerate-old --output reports/v0.7.0
+python -m neuroai.reliable_report --directory reports/v0.7.0
+python -m unittest discover -s tests -p 'test_reliable_v07.py' -v
+```
+
+Optional local LSL software test: `python -m pip install -r requirements-lsl.txt`, then `python -m neuroai.lsl_loopback`. Models and recordings remain local; only aggregate metrics are published. No real-world device control is implemented.
+
 ## v0.6.0 — Five-state decoding, idle-aware gating and virtual control
 
 New five-state decoder: **idle, left hand, right hand, feet, tongue**, with 17 motor electrodes and fixed 1.5-second trailing windows every 0.5 seconds. Per-person models train on BNCI 2a Session T only; the common command gate is fixed using the last-run T validation set. E is a historical cross-session evaluation, not a fresh blind test.
@@ -173,7 +203,8 @@ To exercise the original three-channel model on a custom subset of participants:
 - [x] v0.4: multi-model validation-only selection and independent dataset transfer benchmark
 - [x] v0.5: participant-specific calibration, confidence gating and continuous recorded EEG replay
 - [x] v0.6: five-state decoding, conservative command gate, independent 2b transfer and virtual playground
-- [ ] Fresh unconstrained idle recordings, device-specific integration and reduced transition false triggers
+- [x] v0.7: transition-aware training, rearm gate, external recorded rest benchmark and LSL adapter
+- [ ] Prospective unconstrained idle/active study, actual headset integration, higher active command throughput
 - [ ] Session calibration and improved artifact detection
 - [ ] Interactive local analysis and data import workflows
 - [ ] Optional non-invasive device integrations with explicit informed consent
