@@ -2,6 +2,36 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued left- versus right-hand motor imagery** and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v0.3.0 — Full-cohort EEGNet
+
+Trained and tested on the **complete 109-person PhysioNet EEGMMIDB cohort**, using the 327 unilateral left/right motor-imagery recordings. 4,865 of 4,918 cued trials passed fixed quality checks, with 79 development-training, 15 validation and 15 previously untouched test participants.
+
+| Model | Mean participant balanced accuracy | Pooled accuracy |
+|---|---:|---:|
+| Selected EEGNet: eegnet_8x2 | 62.17% | 62.10% |
+| CSP + LDA reference | 56.77% | 56.77% |
+
+EEGNet selected by independent validation: **eegnet_8x2**. Holdout results are zero-calibration. A separate labeled personal calibration experiment is documented in the benchmark report. Results are exploratory and not directly comparable to v0.2.0's different cohort and split.
+
+- [Full experiment and results](benchmarks/v0.3.0/README.md)
+- [Exact metrics](benchmarks/v0.3.0/metrics.json)
+- [327 source hashes and quality manifest](benchmarks/v0.3.0/data_manifest.json)
+- [Trained EEGNet parameters](benchmarks/v0.3.0/model_parameters.json)
+- [Offline visual report](benchmarks/v0.3.0/report.html)
+
+### Reproduce EEGNet on CPU
+
+```bash
+python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements-eegnet.txt
+python -m neuroai.eegnet_benchmark --cache data --output reports/v0.3.0 --epochs 28 --patience 8 --threads 4
+python -m unittest discover -s tests -v
+```
+
+The first run downloads approximately 834 MB of relevant public data. Restore the published JSON with neuroai.eegnet_benchmark.restore_parameters and run ensemble_proba on properly prepared epochs; use neuroai.eegnet_data.preprocess_epoch on aligned raw microvolt input. No raw EEG is committed.
+
+Reference: [Lawhern et al., EEGNet (2018)](https://doi.org/10.1088/1741-2552/aace8c).
+
 ## v0.2.0 — Real human EEG validation
 
 We trained and evaluated models on the public **PhysioNet EEGMMIDB** dataset (20 participants, 60 EDF recordings, 822 usable trials from 900 annotated trials). The development set (15 participants) used leave-one-participant-out validation; five different participants were reserved for final testing.
@@ -64,7 +94,8 @@ To exercise the original three-channel model on a custom subset of participants:
 
 - [x] v0.1: offline synthetic demo, grouped baseline and HTML report
 - [x] v0.2: actual public EEG, fixed quality screening, CSP + LDA, candidate benchmark and independent participant holdout
-- [ ] Larger participant cohort and external validation with a separately reserved test set
+- [x] v0.3: 109-participant EEGNet training and validation with untouched test participants
+- [ ] External validation with a separate dataset and improved calibration
 - [ ] Session calibration and improved artifact detection
 - [ ] Interactive local analysis and data import workflows
 - [ ] Optional non-invasive device integrations with explicit informed consent

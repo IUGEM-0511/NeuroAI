@@ -1,0 +1,29 @@
+name: Full-cohort EEGNet (manual)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements-eegnet.txt
+      - run: python -m neuroai.eegnet_benchmark --cache data --output reports/v0.3.0 --epochs 28 --patience 8 --threads 4
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '4'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NeuroAI-EEGNet-aggregate-results
+          path: |
+            reports/v0.3.0/metrics.json
+            reports/v0.3.0/data_manifest.json
+            reports/v0.3.0/report.html
+            reports/v0.3.0/model_parameters.json
+          retention-days: 30

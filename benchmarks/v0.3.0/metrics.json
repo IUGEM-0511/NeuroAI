@@ -1,0 +1,1519 @@
+{
+  "version": "0.3.0",
+  "source": "REAL HUMAN EEG",
+  "dataset": "https://physionet.org/content/eegmmidb/1.0.0/",
+  "protocol": "eegmmidb-v03-21ch-80hz-0.5to3.5",
+  "participant_ids_attempted": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "train_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "validation_subjects": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  "test_subjects": [
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "split_counts": {
+    "train": {
+      "trials": 3513,
+      "participants_with_trials": 79,
+      "left": 1777,
+      "right": 1736
+    },
+    "validation": {
+      "trials": 695,
+      "participants_with_trials": 15,
+      "left": 347,
+      "right": 348
+    },
+    "test": {
+      "trials": 657,
+      "participants_with_trials": 15,
+      "left": 331,
+      "right": 326
+    }
+  },
+  "data_summary": {
+    "protocol": "eegmmidb-v03-21ch-80hz-0.5to3.5",
+    "dataset": "https://physionet.org/content/eegmmidb/1.0.0/",
+    "all_participants_attempted": 109,
+    "participants_with_usable_epochs": 109,
+    "annotated_trials": 4918,
+    "retained_trials": 4865,
+    "excluded_short": 1,
+    "excluded_quality": 52,
+    "channels": [
+      "FC5",
+      "FC3",
+      "FC1",
+      "FCz",
+      "FC2",
+      "FC4",
+      "FC6",
+      "C5",
+      "C3",
+      "C1",
+      "Cz",
+      "C2",
+      "C4",
+      "C6",
+      "CP5",
+      "CP3",
+      "CP1",
+      "CPz",
+      "CP2",
+      "CP4",
+      "CP6"
+    ],
+    "sampling_hz": 80,
+    "samples_per_epoch": 240,
+    "epoch_seconds_after_cue": [
+      0.5,
+      3.5
+    ],
+    "quality_threshold_uv": 1000.0
+  },
+  "versions": {
+    "python": "3.12.16",
+    "torch": "2.8.0+cpu",
+    "mne": "1.13.2",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "training": {
+    "max_epochs": 28,
+    "patience": 8,
+    "threads": 4,
+    "selection": "max mean per-participant balanced accuracy on validation only; ensemble also considered",
+    "augmentation": "train-only random left-right channel mirror with label flip; small additive Gaussian noise",
+    "batch_size": 128,
+    "optimizer": "AdamW, cosine annealing to 1e-4"
+  },
+  "candidates": {
+    "eegnet_8x2": {
+      "config": {
+        "name": "eegnet_8x2",
+        "seed": 42,
+        "f1": 8,
+        "depth": 2,
+        "kernel": 41,
+        "dropout": 0.35,
+        "lr": 0.0015
+      },
+      "best_epoch": 21,
+      "trainable_parameters": 1466,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6945981499716457,
+          "validation_mean_subject_balanced_accuracy": 0.502477431318011
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6870575283722697,
+          "validation_mean_subject_balanced_accuracy": 0.5373131003041048
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6744710449781507,
+          "validation_mean_subject_balanced_accuracy": 0.6017716310195073
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6644815394181388,
+          "validation_mean_subject_balanced_accuracy": 0.594490965796563
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.640286719972104,
+          "validation_mean_subject_balanced_accuracy": 0.6173644959626969
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6279997872790481,
+          "validation_mean_subject_balanced_accuracy": 0.6216674214600251
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6210723208831377,
+          "validation_mean_subject_balanced_accuracy": 0.618783055562166
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6239230604786633,
+          "validation_mean_subject_balanced_accuracy": 0.6253436833771666
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6145607856410608,
+          "validation_mean_subject_balanced_accuracy": 0.6394756505825971
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6107974582474489,
+          "validation_mean_subject_balanced_accuracy": 0.6351222224385643
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6094217497739838,
+          "validation_mean_subject_balanced_accuracy": 0.6394368832899565
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6054935169769697,
+          "validation_mean_subject_balanced_accuracy": 0.6511699140809586
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.5984360781653871,
+          "validation_mean_subject_balanced_accuracy": 0.6453761148526266
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.5984274271102566,
+          "validation_mean_subject_balanced_accuracy": 0.6322972604606787
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.5964527410419789,
+          "validation_mean_subject_balanced_accuracy": 0.6456336333997503
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.5926961592721219,
+          "validation_mean_subject_balanced_accuracy": 0.6359075951442268
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.5901532204206126,
+          "validation_mean_subject_balanced_accuracy": 0.6428411293391303
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.5922833199925889,
+          "validation_mean_subject_balanced_accuracy": 0.6529107524159999
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.5898809878024626,
+          "validation_mean_subject_balanced_accuracy": 0.6381519762004519
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.5889710733057799,
+          "validation_mean_subject_balanced_accuracy": 0.6466787463651531
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.5885874161752852,
+          "validation_mean_subject_balanced_accuracy": 0.6599027740819345
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.5891204719661547,
+          "validation_mean_subject_balanced_accuracy": 0.6511689904206146
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.5871468894236658,
+          "validation_mean_subject_balanced_accuracy": 0.6482704396959769
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.5875772385898561,
+          "validation_mean_subject_balanced_accuracy": 0.6466920958712562
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.5868629738540009,
+          "validation_mean_subject_balanced_accuracy": 0.646518935698096
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.5880157932439761,
+          "validation_mean_subject_balanced_accuracy": 0.6423199409193912
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.5872682388474247,
+          "validation_mean_subject_balanced_accuracy": 0.6509740458053801
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.5870848965549822,
+          "validation_mean_subject_balanced_accuracy": 0.6498712302098109
+        }
+      ],
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.6599027740819345,
+        "std_subject_balanced_accuracy": 0.11955764540131213,
+        "pooled_accuracy": 0.6575539568345323,
+        "pooled_balanced_accuracy": 0.657536685547716,
+        "n_trials": 695,
+        "n_subjects_with_epochs": 15,
+        "n_subjects_scored": 15,
+        "confusion_matrix": [
+          [
+            224,
+            123
+          ],
+          [
+            115,
+            233
+          ]
+        ],
+        "per_subject": [
+          {
+            "subject": "S080",
+            "trials": 45,
+            "balanced_accuracy": 0.5484189723320158,
+            "accuracy": 0.5555555555555556
+          },
+          {
+            "subject": "S081",
+            "trials": 45,
+            "balanced_accuracy": 0.5434782608695652,
+            "accuracy": 0.5333333333333333
+          },
+          {
+            "subject": "S082",
+            "trials": 45,
+            "balanced_accuracy": 0.5652173913043478,
+            "accuracy": 0.5555555555555556
+          },
+          {
+            "subject": "S083",
+            "trials": 45,
+            "balanced_accuracy": 0.7164031620553359,
+            "accuracy": 0.7111111111111111
+          },
+          {
+            "subject": "S084",
+            "trials": 45,
+            "balanced_accuracy": 0.6057312252964426,
+            "accuracy": 0.6
+          },
+          {
+            "subject": "S085",
+            "trials": 45,
+            "balanced_accuracy": 0.8913043478260869,
+            "accuracy": 0.8888888888888888
+          },
+          {
+            "subject": "S086",
+            "trials": 42,
+            "balanced_accuracy": 0.8159090909090909,
+            "accuracy": 0.8095238095238095
+          },
+          {
+            "subject": "S087",
+            "trials": 45,
+            "balanced_accuracy": 0.5069169960474308,
+            "accuracy": 0.5111111111111111
+          },
+          {
+            "subject": "S088",
+            "trials": 56,
+            "balanced_accuracy": 0.6583652618135376,
+            "accuracy": 0.6607142857142857
+          },
+          {
+            "subject": "S089",
+            "trials": 45,
+            "balanced_accuracy": 0.5803571428571428,
+            "accuracy": 0.5777777777777777
+          },
+          {
+            "subject": "S090",
+            "trials": 45,
+            "balanced_accuracy": 0.6225296442687747,
+            "accuracy": 0.6222222222222222
+          },
+          {
+            "subject": "S091",
+            "trials": 45,
+            "balanced_accuracy": 0.5948616600790514,
+            "accuracy": 0.6
+          },
+          {
+            "subject": "S092",
+            "trials": 57,
+            "balanced_accuracy": 0.6759259259259259,
+            "accuracy": 0.6666666666666666
+          },
+          {
+            "subject": "S093",
+            "trials": 45,
+            "balanced_accuracy": 0.8685770750988142,
+            "accuracy": 0.8666666666666667
+          },
+          {
+            "subject": "S094",
+            "trials": 45,
+            "balanced_accuracy": 0.7045454545454546,
+            "accuracy": 0.7111111111111111
+          }
+        ],
+        "single_class_subjects": []
+      }
+    },
+    "eegnet_16x2": {
+      "config": {
+        "name": "eegnet_16x2",
+        "seed": 123,
+        "f1": 16,
+        "depth": 2,
+        "kernel": 31,
+        "dropout": 0.45,
+        "lr": 0.001
+      },
+      "best_epoch": 18,
+      "trainable_parameters": 3282,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6944471744435009,
+          "validation_mean_subject_balanced_accuracy": 0.5265229410306872
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6908521505118842,
+          "validation_mean_subject_balanced_accuracy": 0.5644427173137817
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6852761802936665,
+          "validation_mean_subject_balanced_accuracy": 0.5774217965572288
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6819091525438875,
+          "validation_mean_subject_balanced_accuracy": 0.587564096138559
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.6723848639340811,
+          "validation_mean_subject_balanced_accuracy": 0.603731602813312
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.6584260915881917,
+          "validation_mean_subject_balanced_accuracy": 0.6139076385328259
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.6462466043859949,
+          "validation_mean_subject_balanced_accuracy": 0.6198682879579932
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.6308351686765691,
+          "validation_mean_subject_balanced_accuracy": 0.6352389533948755
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6293439327940926,
+          "validation_mean_subject_balanced_accuracy": 0.6387520249014502
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6253615581442955,
+          "validation_mean_subject_balanced_accuracy": 0.6544836684591807
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.620448925116447,
+          "validation_mean_subject_balanced_accuracy": 0.647846114220427
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6260019869944189,
+          "validation_mean_subject_balanced_accuracy": 0.6503012208422003
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6148756646105547,
+          "validation_mean_subject_balanced_accuracy": 0.6488441818052013
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6136425784806258,
+          "validation_mean_subject_balanced_accuracy": 0.6521273153706937
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.6117032831494977,
+          "validation_mean_subject_balanced_accuracy": 0.6523830208512869
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.6133611641512479,
+          "validation_mean_subject_balanced_accuracy": 0.6520687936455053
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.6090191350579092,
+          "validation_mean_subject_balanced_accuracy": 0.6548113142803298
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.605633472788887,
+          "validation_mean_subject_balanced_accuracy": 0.6554827901104763
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.6075950880489084,
+          "validation_mean_subject_balanced_accuracy": 0.6503617208952039
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.6023027923688772,
+          "validation_mean_subject_balanced_accuracy": 0.6505485442704334
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.6065774817531888,
+          "validation_mean_subject_balanced_accuracy": 0.654392617904612
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.6052434571509412,
+          "validation_mean_subject_balanced_accuracy": 0.6522638338118099
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.5969010989549932,
+          "validation_mean_subject_balanced_accuracy": 0.6436095203961271
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.6051071324716292,
+          "validation_mean_subject_balanced_accuracy": 0.645933127111288
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.6015322085903677,
+          "validation_mean_subject_balanced_accuracy": 0.6546654210172451
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.6076326355817411,
+          "validation_mean_subject_balanced_accuracy": 0.6545463205145865
+        }
+      ],
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.6554827901104763,
+        "std_subject_balanced_accuracy": 0.13784392459979897,
+        "pooled_accuracy": 0.6503597122302158,
+        "pooled_balanced_accuracy": 0.6503237934346948,
+        "n_trials": 695,
+        "n_subjects_with_epochs": 15,
+        "n_subjects_scored": 15,
+        "confusion_matrix": [
+          [
+            217,
+            130
+          ],
+          [
+            113,
+            235
+          ]
+        ],
+        "per_subject": [
+          {
+            "subject": "S080",
+            "trials": 45,
+            "balanced_accuracy": 0.642292490118577,
+            "accuracy": 0.6444444444444445
+          },
+          {
+            "subject": "S081",
+            "trials": 45,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.4888888888888889
+          },
+          {
+            "subject": "S082",
+            "trials": 45,
+            "balanced_accuracy": 0.5652173913043478,
+            "accuracy": 0.5555555555555556
+          },
+          {
+            "subject": "S083",
+            "trials": 45,
+            "balanced_accuracy": 0.6699604743083004,
+            "accuracy": 0.6666666666666666
+          },
+          {
+            "subject": "S084",
+            "trials": 45,
+            "balanced_accuracy": 0.5820158102766798,
+            "accuracy": 0.5777777777777777
+          },
+          {
+            "subject": "S085",
+            "trials": 45,
+            "balanced_accuracy": 0.9565217391304348,
+            "accuracy": 0.9555555555555556
+          },
+          {
+            "subject": "S086",
+            "trials": 42,
+            "balanced_accuracy": 0.7613636363636364,
+            "accuracy": 0.7619047619047619
+          },
+          {
+            "subject": "S087",
+            "trials": 45,
+            "balanced_accuracy": 0.48320158102766797,
+            "accuracy": 0.4888888888888889
+          },
+          {
+            "subject": "S088",
+            "trials": 56,
+            "balanced_accuracy": 0.5325670498084292,
+            "accuracy": 0.5357142857142857
+          },
+          {
+            "subject": "S089",
+            "trials": 45,
+            "balanced_accuracy": 0.6130952380952381,
+            "accuracy": 0.6
+          },
+          {
+            "subject": "S090",
+            "trials": 45,
+            "balanced_accuracy": 0.5395256916996047,
+            "accuracy": 0.5333333333333333
+          },
+          {
+            "subject": "S091",
+            "trials": 45,
+            "balanced_accuracy": 0.7549407114624507,
+            "accuracy": 0.7555555555555555
+          },
+          {
+            "subject": "S092",
+            "trials": 57,
+            "balanced_accuracy": 0.6129629629629629,
+            "accuracy": 0.6140350877192983
+          },
+          {
+            "subject": "S093",
+            "trials": 45,
+            "balanced_accuracy": 0.8685770750988142,
+            "accuracy": 0.8666666666666667
+          },
+          {
+            "subject": "S094",
+            "trials": 45,
+            "balanced_accuracy": 0.75,
+            "accuracy": 0.7555555555555555
+          }
+        ],
+        "single_class_subjects": []
+      }
+    },
+    "ensemble": {
+      "metrics": {
+        "mean_subject_balanced_accuracy": 0.6579830767636866,
+        "std_subject_balanced_accuracy": 0.12489681165084136,
+        "pooled_accuracy": 0.6546762589928058,
+        "pooled_balanced_accuracy": 0.6546714034913379,
+        "n_trials": 695,
+        "n_subjects_with_epochs": 15,
+        "n_subjects_scored": 15,
+        "confusion_matrix": [
+          [
+            226,
+            121
+          ],
+          [
+            119,
+            229
+          ]
+        ],
+        "per_subject": [
+          {
+            "subject": "S080",
+            "trials": 45,
+            "balanced_accuracy": 0.5721343873517787,
+            "accuracy": 0.5777777777777777
+          },
+          {
+            "subject": "S081",
+            "trials": 45,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.4888888888888889
+          },
+          {
+            "subject": "S082",
+            "trials": 45,
+            "balanced_accuracy": 0.5652173913043478,
+            "accuracy": 0.5555555555555556
+          },
+          {
+            "subject": "S083",
+            "trials": 45,
+            "balanced_accuracy": 0.6936758893280632,
+            "accuracy": 0.6888888888888889
+          },
+          {
+            "subject": "S084",
+            "trials": 45,
+            "balanced_accuracy": 0.5830039525691699,
+            "accuracy": 0.5777777777777777
+          },
+          {
+            "subject": "S085",
+            "trials": 45,
+            "balanced_accuracy": 0.9130434782608696,
+            "accuracy": 0.9111111111111111
+          },
+          {
+            "subject": "S086",
+            "trials": 42,
+            "balanced_accuracy": 0.7659090909090909,
+            "accuracy": 0.7619047619047619
+          },
+          {
+            "subject": "S087",
+            "trials": 45,
+            "balanced_accuracy": 0.48320158102766797,
+            "accuracy": 0.4888888888888889
+          },
+          {
+            "subject": "S088",
+            "trials": 56,
+            "balanced_accuracy": 0.6213282247765006,
+            "accuracy": 0.625
+          },
+          {
+            "subject": "S089",
+            "trials": 45,
+            "balanced_accuracy": 0.5654761904761905,
+            "accuracy": 0.5555555555555556
+          },
+          {
+            "subject": "S090",
+            "trials": 45,
+            "balanced_accuracy": 0.6254940711462451,
+            "accuracy": 0.6222222222222222
+          },
+          {
+            "subject": "S091",
+            "trials": 45,
+            "balanced_accuracy": 0.7322134387351779,
+            "accuracy": 0.7333333333333333
+          },
+          {
+            "subject": "S092",
+            "trials": 57,
+            "balanced_accuracy": 0.6759259259259259,
+            "accuracy": 0.6666666666666666
+          },
+          {
+            "subject": "S093",
+            "trials": 45,
+            "balanced_accuracy": 0.8685770750988142,
+            "accuracy": 0.8666666666666667
+          },
+          {
+            "subject": "S094",
+            "trials": 45,
+            "balanced_accuracy": 0.7045454545454546,
+            "accuracy": 0.7111111111111111
+          }
+        ],
+        "single_class_subjects": []
+      }
+    }
+  },
+  "selected_model": "eegnet_8x2",
+  "classical_validation": {
+    "mean_subject_balanced_accuracy": 0.617519373430168,
+    "std_subject_balanced_accuracy": 0.12331512347358241,
+    "pooled_accuracy": 0.6143884892086331,
+    "pooled_balanced_accuracy": 0.6143545662327339,
+    "n_trials": 695,
+    "n_subjects_with_epochs": 15,
+    "n_subjects_scored": 15,
+    "confusion_matrix": [
+      [
+        205,
+        142
+      ],
+      [
+        126,
+        222
+      ]
+    ],
+    "per_subject": [
+      {
+        "subject": "S080",
+        "trials": 45,
+        "balanced_accuracy": 0.5247035573122529,
+        "accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S081",
+        "trials": 45,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.4888888888888889
+      },
+      {
+        "subject": "S082",
+        "trials": 45,
+        "balanced_accuracy": 0.5217391304347826,
+        "accuracy": 0.5111111111111111
+      },
+      {
+        "subject": "S083",
+        "trials": 45,
+        "balanced_accuracy": 0.607707509881423,
+        "accuracy": 0.6
+      },
+      {
+        "subject": "S084",
+        "trials": 45,
+        "balanced_accuracy": 0.5849802371541502,
+        "accuracy": 0.5777777777777777
+      },
+      {
+        "subject": "S085",
+        "trials": 45,
+        "balanced_accuracy": 0.6739130434782609,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "subject": "S086",
+        "trials": 42,
+        "balanced_accuracy": 0.740909090909091,
+        "accuracy": 0.7380952380952381
+      },
+      {
+        "subject": "S087",
+        "trials": 45,
+        "balanced_accuracy": 0.4407114624505929,
+        "accuracy": 0.4444444444444444
+      },
+      {
+        "subject": "S088",
+        "trials": 56,
+        "balanced_accuracy": 0.5300127713920817,
+        "accuracy": 0.5357142857142857
+      },
+      {
+        "subject": "S089",
+        "trials": 45,
+        "balanced_accuracy": 0.7113095238095238,
+        "accuracy": 0.7111111111111111
+      },
+      {
+        "subject": "S090",
+        "trials": 45,
+        "balanced_accuracy": 0.5938735177865613,
+        "accuracy": 0.6
+      },
+      {
+        "subject": "S091",
+        "trials": 45,
+        "balanced_accuracy": 0.5237154150197628,
+        "accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S092",
+        "trials": 57,
+        "balanced_accuracy": 0.6481481481481481,
+        "accuracy": 0.631578947368421
+      },
+      {
+        "subject": "S093",
+        "trials": 45,
+        "balanced_accuracy": 0.9110671936758893,
+        "accuracy": 0.9111111111111111
+      },
+      {
+        "subject": "S094",
+        "trials": 45,
+        "balanced_accuracy": 0.75,
+        "accuracy": 0.7555555555555555
+      }
+    ],
+    "single_class_subjects": []
+  },
+  "holdout_eegnet": {
+    "mean_subject_balanced_accuracy": 0.6217041533345881,
+    "std_subject_balanced_accuracy": 0.11674303650696526,
+    "pooled_accuracy": 0.6210045662100456,
+    "pooled_balanced_accuracy": 0.6208320204622542,
+    "n_trials": 657,
+    "n_subjects_with_epochs": 15,
+    "n_subjects_scored": 15,
+    "confusion_matrix": [
+      [
+        213,
+        118
+      ],
+      [
+        131,
+        195
+      ]
+    ],
+    "per_subject": [
+      {
+        "subject": "S095",
+        "trials": 41,
+        "balanced_accuracy": 0.7107142857142856,
+        "accuracy": 0.7073170731707317
+      },
+      {
+        "subject": "S096",
+        "trials": 45,
+        "balanced_accuracy": 0.6482213438735178,
+        "accuracy": 0.6444444444444445
+      },
+      {
+        "subject": "S097",
+        "trials": 45,
+        "balanced_accuracy": 0.5019762845849802,
+        "accuracy": 0.5111111111111111
+      },
+      {
+        "subject": "S098",
+        "trials": 45,
+        "balanced_accuracy": 0.558300395256917,
+        "accuracy": 0.5555555555555556
+      },
+      {
+        "subject": "S099",
+        "trials": 44,
+        "balanced_accuracy": 0.4658385093167702,
+        "accuracy": 0.45454545454545453
+      },
+      {
+        "subject": "S100",
+        "trials": 36,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.5
+      },
+      {
+        "subject": "S101",
+        "trials": 45,
+        "balanced_accuracy": 0.541501976284585,
+        "accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S102",
+        "trials": 45,
+        "balanced_accuracy": 0.733201581027668,
+        "accuracy": 0.7333333333333333
+      },
+      {
+        "subject": "S103",
+        "trials": 44,
+        "balanced_accuracy": 0.7308488612836439,
+        "accuracy": 0.7272727272727273
+      },
+      {
+        "subject": "S104",
+        "trials": 42,
+        "balanced_accuracy": 0.5952380952380952,
+        "accuracy": 0.5952380952380952
+      },
+      {
+        "subject": "S105",
+        "trials": 45,
+        "balanced_accuracy": 0.5454545454545454,
+        "accuracy": 0.5555555555555556
+      },
+      {
+        "subject": "S106",
+        "trials": 45,
+        "balanced_accuracy": 0.6964285714285714,
+        "accuracy": 0.6888888888888889
+      },
+      {
+        "subject": "S107",
+        "trials": 45,
+        "balanced_accuracy": 0.7529761904761905,
+        "accuracy": 0.7555555555555555
+      },
+      {
+        "subject": "S108",
+        "trials": 45,
+        "balanced_accuracy": 0.8448616600790514,
+        "accuracy": 0.8444444444444444
+      },
+      {
+        "subject": "S109",
+        "trials": 45,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.4888888888888889
+      }
+    ],
+    "single_class_subjects": []
+  },
+  "holdout_csp": {
+    "mean_subject_balanced_accuracy": 0.5676994583516323,
+    "std_subject_balanced_accuracy": 0.1322502997718754,
+    "pooled_accuracy": 0.5677321156773212,
+    "pooled_balanced_accuracy": 0.5673595536856153,
+    "n_trials": 657,
+    "n_subjects_with_epochs": 15,
+    "n_subjects_scored": 15,
+    "confusion_matrix": [
+      [
+        204,
+        127
+      ],
+      [
+        157,
+        169
+      ]
+    ],
+    "per_subject": [
+      {
+        "subject": "S095",
+        "trials": 41,
+        "balanced_accuracy": 0.5214285714285715,
+        "accuracy": 0.5121951219512195
+      },
+      {
+        "subject": "S096",
+        "trials": 45,
+        "balanced_accuracy": 0.383399209486166,
+        "accuracy": 0.37777777777777777
+      },
+      {
+        "subject": "S097",
+        "trials": 45,
+        "balanced_accuracy": 0.4782608695652174,
+        "accuracy": 0.4888888888888889
+      },
+      {
+        "subject": "S098",
+        "trials": 45,
+        "balanced_accuracy": 0.5513833992094861,
+        "accuracy": 0.5555555555555556
+      },
+      {
+        "subject": "S099",
+        "trials": 44,
+        "balanced_accuracy": 0.5331262939958592,
+        "accuracy": 0.5227272727272727
+      },
+      {
+        "subject": "S100",
+        "trials": 36,
+        "balanced_accuracy": 0.5277777777777778,
+        "accuracy": 0.5277777777777778
+      },
+      {
+        "subject": "S101",
+        "trials": 45,
+        "balanced_accuracy": 0.5187747035573123,
+        "accuracy": 0.5111111111111111
+      },
+      {
+        "subject": "S102",
+        "trials": 45,
+        "balanced_accuracy": 0.8656126482213439,
+        "accuracy": 0.8666666666666667
+      },
+      {
+        "subject": "S103",
+        "trials": 44,
+        "balanced_accuracy": 0.6024844720496894,
+        "accuracy": 0.5909090909090909
+      },
+      {
+        "subject": "S104",
+        "trials": 42,
+        "balanced_accuracy": 0.4523809523809524,
+        "accuracy": 0.4523809523809524
+      },
+      {
+        "subject": "S105",
+        "trials": 45,
+        "balanced_accuracy": 0.525691699604743,
+        "accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S106",
+        "trials": 45,
+        "balanced_accuracy": 0.6547619047619048,
+        "accuracy": 0.6444444444444445
+      },
+      {
+        "subject": "S107",
+        "trials": 45,
+        "balanced_accuracy": 0.5535714285714286,
+        "accuracy": 0.5777777777777777
+      },
+      {
+        "subject": "S108",
+        "trials": 45,
+        "balanced_accuracy": 0.8468379446640316,
+        "accuracy": 0.8444444444444444
+      },
+      {
+        "subject": "S109",
+        "trials": 45,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.4888888888888889
+      }
+    ],
+    "single_class_subjects": []
+  },
+  "personalized_run12": {
+    "excluded_participants": [],
+    "calibration_runs": [
+      4,
+      8
+    ],
+    "evaluation_run": 12,
+    "uncalibrated": {
+      "mean_subject_balanced_accuracy": 0.6291666666666668,
+      "std_subject_balanced_accuracy": 0.16734026295378582,
+      "pooled_accuracy": 0.6244343891402715,
+      "pooled_balanced_accuracy": 0.6239347754834481,
+      "n_trials": 221,
+      "n_subjects_with_epochs": 15,
+      "n_subjects_scored": 15,
+      "confusion_matrix": [
+        [
+          73,
+          40
+        ],
+        [
+          43,
+          65
+        ]
+      ],
+      "per_subject": [
+        {
+          "subject": "S095",
+          "trials": 14,
+          "balanced_accuracy": 0.6428571428571428,
+          "accuracy": 0.6428571428571429
+        },
+        {
+          "subject": "S096",
+          "trials": 15,
+          "balanced_accuracy": 0.7410714285714286,
+          "accuracy": 0.7333333333333333
+        },
+        {
+          "subject": "S097",
+          "trials": 15,
+          "balanced_accuracy": 0.5089285714285714,
+          "accuracy": 0.5333333333333333
+        },
+        {
+          "subject": "S098",
+          "trials": 15,
+          "balanced_accuracy": 0.3125,
+          "accuracy": 0.3333333333333333
+        },
+        {
+          "subject": "S099",
+          "trials": 15,
+          "balanced_accuracy": 0.35714285714285715,
+          "accuracy": 0.3333333333333333
+        },
+        {
+          "subject": "S100",
+          "trials": 12,
+          "balanced_accuracy": 0.75,
+          "accuracy": 0.75
+        },
+        {
+          "subject": "S101",
+          "trials": 15,
+          "balanced_accuracy": 0.625,
+          "accuracy": 0.6
+        },
+        {
+          "subject": "S102",
+          "trials": 15,
+          "balanced_accuracy": 0.8571428571428572,
+          "accuracy": 0.8666666666666667
+        },
+        {
+          "subject": "S103",
+          "trials": 15,
+          "balanced_accuracy": 0.6696428571428572,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S104",
+          "trials": 15,
+          "balanced_accuracy": 0.625,
+          "accuracy": 0.6
+        },
+        {
+          "subject": "S105",
+          "trials": 15,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5333333333333333
+        },
+        {
+          "subject": "S106",
+          "trials": 15,
+          "balanced_accuracy": 0.8660714285714286,
+          "accuracy": 0.8666666666666667
+        },
+        {
+          "subject": "S107",
+          "trials": 15,
+          "balanced_accuracy": 0.6785714285714286,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S108",
+          "trials": 15,
+          "balanced_accuracy": 0.8035714285714286,
+          "accuracy": 0.8
+        },
+        {
+          "subject": "S109",
+          "trials": 15,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4666666666666667
+        }
+      ],
+      "single_class_subjects": []
+    },
+    "calibrated": {
+      "mean_subject_balanced_accuracy": 0.6275793650793651,
+      "std_subject_balanced_accuracy": 0.16463805303015752,
+      "pooled_accuracy": 0.6244343891402715,
+      "pooled_balanced_accuracy": 0.6239347754834481,
+      "n_trials": 221,
+      "n_subjects_with_epochs": 15,
+      "n_subjects_scored": 15,
+      "confusion_matrix": [
+        [
+          73,
+          40
+        ],
+        [
+          43,
+          65
+        ]
+      ],
+      "per_subject": [
+        {
+          "subject": "S095",
+          "trials": 14,
+          "balanced_accuracy": 0.6428571428571428,
+          "accuracy": 0.6428571428571429
+        },
+        {
+          "subject": "S096",
+          "trials": 15,
+          "balanced_accuracy": 0.8035714285714286,
+          "accuracy": 0.8
+        },
+        {
+          "subject": "S097",
+          "trials": 15,
+          "balanced_accuracy": 0.5178571428571428,
+          "accuracy": 0.5333333333333333
+        },
+        {
+          "subject": "S098",
+          "trials": 15,
+          "balanced_accuracy": 0.3214285714285714,
+          "accuracy": 0.3333333333333333
+        },
+        {
+          "subject": "S099",
+          "trials": 15,
+          "balanced_accuracy": 0.41964285714285715,
+          "accuracy": 0.4
+        },
+        {
+          "subject": "S100",
+          "trials": 12,
+          "balanced_accuracy": 0.8333333333333333,
+          "accuracy": 0.8333333333333334
+        },
+        {
+          "subject": "S101",
+          "trials": 15,
+          "balanced_accuracy": 0.6696428571428572,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S102",
+          "trials": 15,
+          "balanced_accuracy": 0.8571428571428572,
+          "accuracy": 0.8666666666666667
+        },
+        {
+          "subject": "S103",
+          "trials": 15,
+          "balanced_accuracy": 0.6696428571428572,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "subject": "S104",
+          "trials": 15,
+          "balanced_accuracy": 0.75,
+          "accuracy": 0.7333333333333333
+        },
+        {
+          "subject": "S105",
+          "trials": 15,
+          "balanced_accuracy": 0.4375,
+          "accuracy": 0.4666666666666667
+        },
+        {
+          "subject": "S106",
+          "trials": 15,
+          "balanced_accuracy": 0.5892857142857143,
+          "accuracy": 0.6
+        },
+        {
+          "subject": "S107",
+          "trials": 15,
+          "balanced_accuracy": 0.5982142857142857,
+          "accuracy": 0.6
+        },
+        {
+          "subject": "S108",
+          "trials": 15,
+          "balanced_accuracy": 0.8035714285714286,
+          "accuracy": 0.8
+        },
+        {
+          "subject": "S109",
+          "trials": 15,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4666666666666667
+        }
+      ],
+      "single_class_subjects": []
+    }
+  },
+  "portable_predictions_verified": 657
+}
