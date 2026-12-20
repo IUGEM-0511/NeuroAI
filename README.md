@@ -2,6 +2,24 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued left- versus right-hand motor imagery** and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v0.4.0 — Multi-model decoding and independent external validation
+
+Four EEG model candidates, including frozen v0.3 EEGNet, two compact FBCNet-inspired configurations, and a compact ShallowConvNet-inspired network, are evaluated on the same 109-person PhysioNet protocol. A probability-fusion grid and model checkpoints are selected **only on the 15-person validation set**.
+
+| Model | Mean participant BA — validation | Mean participant BA — historical regression |
+|---|---:|---:|
+| Frozen v0.3 EEGNet | 65.99% | 62.17% |
+| Selected v0.4 model/fusion | 67.29% | 60.57% |
+
+Validation-selected weight(s): **shallow_16: 100%**. Historical regression difference: **-1.60 percentage points**. The 15 test participants were previously evaluated in v0.3; they are a regression cohort, not a new blind test.
+
+Independent external benchmark: a separately trained, frozen 17-channel FBCNet-inspired transfer model achieved **73.05%** mean participant balanced accuracy on **2,346 retained left/right imagery trials from 9 BNCI 2014-001 participants (18 sessions)**, without using target data for training, selection or adaptation.
+
+- [Experiment protocol, complete results and reproducibility](benchmarks/v0.4.0/README.md)
+- [Primary metrics](benchmarks/v0.4.0/metrics.json) · [External metrics and recording hashes](benchmarks/v0.4.0/external_metrics.json)
+- [Portable primary model](benchmarks/v0.4.0/model_parameters.json) · [Portable transfer model](benchmarks/v0.4.0/transfer_model.json)
+- [Offline visual report](benchmarks/v0.4.0/report.html)
+
 ## v0.3.0 — Full-cohort EEGNet
 
 Trained and tested on the **complete 109-person PhysioNet EEGMMIDB cohort**, using the 327 unilateral left/right motor-imagery recordings. 4,865 of 4,918 cued trials passed fixed quality checks, with 79 development-training, 15 validation and 15 previously untouched test participants.
@@ -95,7 +113,8 @@ To exercise the original three-channel model on a custom subset of participants:
 - [x] v0.1: offline synthetic demo, grouped baseline and HTML report
 - [x] v0.2: actual public EEG, fixed quality screening, CSP + LDA, candidate benchmark and independent participant holdout
 - [x] v0.3: 109-participant EEGNet training and validation with untouched test participants
-- [ ] External validation with a separate dataset and improved calibration
+- [x] v0.4: multi-model validation-only selection and independent dataset transfer benchmark
+- [ ] Better cross-dataset adaptation and prospective held-out validation
 - [ ] Session calibration and improved artifact detection
 - [ ] Interactive local analysis and data import workflows
 - [ ] Optional non-invasive device integrations with explicit informed consent

@@ -1,0 +1,684 @@
+{
+  "version": "0.4.0",
+  "source_dataset": "PhysioNet EEGMMIDB",
+  "target_dataset": "BNCI 2014-001 (BCI Competition IV 2a)",
+  "target_url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/",
+  "channels": [
+    "FC3",
+    "FC1",
+    "FCz",
+    "FC2",
+    "FC4",
+    "C5",
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "C6",
+    "CP3",
+    "CP1",
+    "CPz",
+    "CP2",
+    "CP4"
+  ],
+  "protocol": "Two hand classes; target never used for training, selection or calibration; 2.5-5.5 s from trial onset; original artifact flags and fixed signal quality screen.",
+  "caveat": "Separate 17-channel FBCNet-inspired transfer model, not the primary 21-channel ensemble. Source uses previously clipped prepared epochs re-referenced to the shared montage.",
+  "source_validation": {
+    "config": {
+      "name": "transfer_fbc_12",
+      "kind": "fbc",
+      "spatial": 12,
+      "dropout": 0.35,
+      "seed": 42,
+      "lr": 0.0015
+    },
+    "best_epoch": 13,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.8117295410637838,
+        "validation_mean_subject_balanced_accuracy": 0.5076567668546679
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.7513033655542883,
+        "validation_mean_subject_balanced_accuracy": 0.5525183572235047
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.7270738070349798,
+        "validation_mean_subject_balanced_accuracy": 0.5815571753565257
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.6918829259898226,
+        "validation_mean_subject_balanced_accuracy": 0.6193863205482395
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.6862388437811615,
+        "validation_mean_subject_balanced_accuracy": 0.6316618001725447
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.680673329062588,
+        "validation_mean_subject_balanced_accuracy": 0.6271725603047443
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.6704399241805247,
+        "validation_mean_subject_balanced_accuracy": 0.6447291295429725
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.6706179549406982,
+        "validation_mean_subject_balanced_accuracy": 0.651644309519122
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.6641504809010107,
+        "validation_mean_subject_balanced_accuracy": 0.6365316572113174
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.6658032792027846,
+        "validation_mean_subject_balanced_accuracy": 0.6512081603498394
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.6524323637316514,
+        "validation_mean_subject_balanced_accuracy": 0.6558088590384943
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.6594520720904823,
+        "validation_mean_subject_balanced_accuracy": 0.6495100718039247
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.6484138462538737,
+        "validation_mean_subject_balanced_accuracy": 0.6596423902046091
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.6552505681496416,
+        "validation_mean_subject_balanced_accuracy": 0.6512949044958041
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.6390320730284005,
+        "validation_mean_subject_balanced_accuracy": 0.6491725415551002
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.6443787718511462,
+        "validation_mean_subject_balanced_accuracy": 0.6494689079221811
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.64506394169862,
+        "validation_mean_subject_balanced_accuracy": 0.6297361516451971
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.6418031036192082,
+        "validation_mean_subject_balanced_accuracy": 0.6340756822166117
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.649121845986746,
+        "validation_mean_subject_balanced_accuracy": 0.6299969724132644
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.6410004788744053,
+        "validation_mean_subject_balanced_accuracy": 0.6564776239826214
+      }
+    ],
+    "trainable_parameters": 1622,
+    "metrics": {
+      "mean_subject_balanced_accuracy": 0.6596423902046091,
+      "std_subject_balanced_accuracy": 0.15108133097096552,
+      "pooled_accuracy": 0.6546762589928058,
+      "pooled_balanced_accuracy": 0.6547376527874391,
+      "n_trials": 695,
+      "n_subjects_with_epochs": 15,
+      "n_subjects_scored": 15,
+      "confusion_matrix": [
+        [
+          242,
+          105
+        ],
+        [
+          135,
+          213
+        ]
+      ],
+      "per_subject": [
+        {
+          "subject": "S080",
+          "trials": 45,
+          "balanced_accuracy": 0.6452569169960474,
+          "accuracy": 0.6444444444444445
+        },
+        {
+          "subject": "S081",
+          "trials": 45,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4888888888888889
+        },
+        {
+          "subject": "S082",
+          "trials": 45,
+          "balanced_accuracy": 0.5642292490118577,
+          "accuracy": 0.5555555555555556
+        },
+        {
+          "subject": "S083",
+          "trials": 45,
+          "balanced_accuracy": 0.6215415019762847,
+          "accuracy": 0.6222222222222222
+        },
+        {
+          "subject": "S084",
+          "trials": 45,
+          "balanced_accuracy": 0.6462450592885376,
+          "accuracy": 0.6444444444444445
+        },
+        {
+          "subject": "S085",
+          "trials": 45,
+          "balanced_accuracy": 0.9120553359683794,
+          "accuracy": 0.9111111111111111
+        },
+        {
+          "subject": "S086",
+          "trials": 42,
+          "balanced_accuracy": 0.6363636363636364,
+          "accuracy": 0.6190476190476191
+        },
+        {
+          "subject": "S087",
+          "trials": 45,
+          "balanced_accuracy": 0.4614624505928854,
+          "accuracy": 0.4666666666666667
+        },
+        {
+          "subject": "S088",
+          "trials": 56,
+          "balanced_accuracy": 0.5338441890166028,
+          "accuracy": 0.5357142857142857
+        },
+        {
+          "subject": "S089",
+          "trials": 45,
+          "balanced_accuracy": 0.6488095238095238,
+          "accuracy": 0.6444444444444445
+        },
+        {
+          "subject": "S090",
+          "trials": 45,
+          "balanced_accuracy": 0.5197628458498024,
+          "accuracy": 0.5111111111111111
+        },
+        {
+          "subject": "S091",
+          "trials": 45,
+          "balanced_accuracy": 0.6857707509881423,
+          "accuracy": 0.6888888888888889
+        },
+        {
+          "subject": "S092",
+          "trials": 57,
+          "balanced_accuracy": 0.6981481481481482,
+          "accuracy": 0.6842105263157895
+        },
+        {
+          "subject": "S093",
+          "trials": 45,
+          "balanced_accuracy": 0.8211462450592886,
+          "accuracy": 0.8222222222222222
+        },
+        {
+          "subject": "S094",
+          "trials": 45,
+          "balanced_accuracy": 1.0,
+          "accuracy": 1.0
+        }
+      ],
+      "single_class_subjects": []
+    }
+  },
+  "target_all": {
+    "mean_subject_balanced_accuracy": 0.7304952009581795,
+    "std_subject_balanced_accuracy": 0.1458959088966438,
+    "pooled_accuracy": 0.7318840579710145,
+    "pooled_balanced_accuracy": 0.7321477761262916,
+    "n_trials": 2346,
+    "n_subjects_with_epochs": 9,
+    "n_subjects_scored": 9,
+    "confusion_matrix": [
+      [
+        898,
+        267
+      ],
+      [
+        362,
+        819
+      ]
+    ],
+    "per_subject": [
+      {
+        "subject": "S001",
+        "trials": 279,
+        "balanced_accuracy": 0.8389260020554985,
+        "accuracy": 0.8387096774193549
+      },
+      {
+        "subject": "S002",
+        "trials": 278,
+        "balanced_accuracy": 0.615424430641822,
+        "accuracy": 0.6151079136690647
+      },
+      {
+        "subject": "S003",
+        "trials": 274,
+        "balanced_accuracy": 0.9019607843137255,
+        "accuracy": 0.9014598540145985
+      },
+      {
+        "subject": "S004",
+        "trials": 245,
+        "balanced_accuracy": 0.662356704878699,
+        "accuracy": 0.6653061224489796
+      },
+      {
+        "subject": "S005",
+        "trials": 264,
+        "balanced_accuracy": 0.5241634620903404,
+        "accuracy": 0.5265151515151515
+      },
+      {
+        "subject": "S006",
+        "trials": 221,
+        "balanced_accuracy": 0.7567169069462647,
+        "accuracy": 0.755656108597285
+      },
+      {
+        "subject": "S007",
+        "trials": 273,
+        "balanced_accuracy": 0.6323671497584541,
+        "accuracy": 0.6336996336996337
+      },
+      {
+        "subject": "S008",
+        "trials": 266,
+        "balanced_accuracy": 0.9659656264133876,
+        "accuracy": 0.9661654135338346
+      },
+      {
+        "subject": "S009",
+        "trials": 246,
+        "balanced_accuracy": 0.6765757415254237,
+        "accuracy": 0.6747967479674797
+      }
+    ],
+    "single_class_subjects": []
+  },
+  "target_sessions": {
+    "T": {
+      "mean_subject_balanced_accuracy": 0.7337587419172344,
+      "std_subject_balanced_accuracy": 0.14987721373329752,
+      "pooled_accuracy": 0.7325881341358556,
+      "pooled_balanced_accuracy": 0.7337110858684462,
+      "n_trials": 1163,
+      "n_subjects_with_epochs": 9,
+      "n_subjects_scored": 9,
+      "confusion_matrix": [
+        [
+          459,
+          113
+        ],
+        [
+          198,
+          393
+        ]
+      ],
+      "per_subject": [
+        {
+          "subject": "S001",
+          "trials": 138,
+          "balanced_accuracy": 0.7898550724637681,
+          "accuracy": 0.7898550724637681
+        },
+        {
+          "subject": "S002",
+          "trials": 136,
+          "balanced_accuracy": 0.5758165693272767,
+          "accuracy": 0.5735294117647058
+        },
+        {
+          "subject": "S003",
+          "trials": 137,
+          "balanced_accuracy": 0.9119778346121057,
+          "accuracy": 0.9124087591240876
+        },
+        {
+          "subject": "S004",
+          "trials": 129,
+          "balanced_accuracy": 0.7467501203659124,
+          "accuracy": 0.751937984496124
+        },
+        {
+          "subject": "S005",
+          "trials": 129,
+          "balanced_accuracy": 0.4880952380952381,
+          "accuracy": 0.4806201550387597
+        },
+        {
+          "subject": "S006",
+          "trials": 113,
+          "balanced_accuracy": 0.7526629072681704,
+          "accuracy": 0.7522123893805309
+        },
+        {
+          "subject": "S007",
+          "trials": 133,
+          "balanced_accuracy": 0.6229081863410222,
+          "accuracy": 0.6240601503759399
+        },
+        {
+          "subject": "S008",
+          "trials": 132,
+          "balanced_accuracy": 0.946969696969697,
+          "accuracy": 0.946969696969697
+        },
+        {
+          "subject": "S009",
+          "trials": 116,
+          "balanced_accuracy": 0.7687930518119197,
+          "accuracy": 0.7586206896551724
+        }
+      ],
+      "single_class_subjects": []
+    },
+    "E": {
+      "mean_subject_balanced_accuracy": 0.7284952689387278,
+      "std_subject_balanced_accuracy": 0.15829901913107755,
+      "pooled_accuracy": 0.7311918850380389,
+      "pooled_balanced_accuracy": 0.7311687198102153,
+      "n_trials": 1183,
+      "n_subjects_with_epochs": 9,
+      "n_subjects_scored": 9,
+      "confusion_matrix": [
+        [
+          439,
+          154
+        ],
+        [
+          164,
+          426
+        ]
+      ],
+      "per_subject": [
+        {
+          "subject": "S001",
+          "trials": 141,
+          "balanced_accuracy": 0.8870221327967807,
+          "accuracy": 0.8865248226950354
+        },
+        {
+          "subject": "S002",
+          "trials": 142,
+          "balanced_accuracy": 0.6549295774647887,
+          "accuracy": 0.6549295774647887
+        },
+        {
+          "subject": "S003",
+          "trials": 137,
+          "balanced_accuracy": 0.8922174840085288,
+          "accuracy": 0.8905109489051095
+        },
+        {
+          "subject": "S004",
+          "trials": 116,
+          "balanced_accuracy": 0.5750817722271782,
+          "accuracy": 0.5689655172413793
+        },
+        {
+          "subject": "S005",
+          "trials": 135,
+          "balanced_accuracy": 0.5593406593406594,
+          "accuracy": 0.5703703703703704
+        },
+        {
+          "subject": "S006",
+          "trials": 108,
+          "balanced_accuracy": 0.7612349914236707,
+          "accuracy": 0.7592592592592593
+        },
+        {
+          "subject": "S007",
+          "trials": 140,
+          "balanced_accuracy": 0.6415595019391713,
+          "accuracy": 0.6428571428571429
+        },
+        {
+          "subject": "S008",
+          "trials": 134,
+          "balanced_accuracy": 0.9850713012477719,
+          "accuracy": 0.9850746268656716
+        },
+        {
+          "subject": "S009",
+          "trials": 130,
+          "balanced_accuracy": 0.6000000000000001,
+          "accuracy": 0.6
+        }
+      ],
+      "single_class_subjects": []
+    }
+  },
+  "manifest": [
+    {
+      "file": "A01T.mat",
+      "subject": 1,
+      "session": "T",
+      "sha256": "054f02e70cf9c4ada1517e9b9864f45407939c1062c6793516585c6f511d0325",
+      "bytes": 42806453,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 6,
+      "excluded_quality": 0,
+      "retained": 138
+    },
+    {
+      "file": "A01E.mat",
+      "subject": 1,
+      "session": "E",
+      "sha256": "53d415f39c3d7b0c88b894d7b08d99bcdfe855ede63831d3691af1a45607fb62",
+      "bytes": 43772146,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 3,
+      "excluded_quality": 0,
+      "retained": 141
+    },
+    {
+      "file": "A02T.mat",
+      "subject": 2,
+      "session": "T",
+      "sha256": "5ddd5cb520b1692c3ba1363f48d98f58f0e46f3699ee50d749947950fc39db27",
+      "bytes": 43068077,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 8,
+      "excluded_quality": 0,
+      "retained": 136
+    },
+    {
+      "file": "A02E.mat",
+      "subject": 2,
+      "session": "E",
+      "sha256": "d63c454005d3a9b41d8440629482e855afc823339bdd0b5721842a7ee9cc7b12",
+      "bytes": 44218409,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 2,
+      "excluded_quality": 0,
+      "retained": 142
+    },
+    {
+      "file": "A03T.mat",
+      "subject": 3,
+      "session": "T",
+      "sha256": "7e731ee8b681d5da6ecb11ae1d4e64b1653c7f15aad5d6b7620b25ce53141e80",
+      "bytes": 44057065,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 7,
+      "excluded_quality": 0,
+      "retained": 137
+    },
+    {
+      "file": "A03E.mat",
+      "subject": 3,
+      "session": "E",
+      "sha256": "d4229267ec7624fa8bd3af5cbebac17f415f7c722de6cb676748f8cb3b717d97",
+      "bytes": 42316292,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 7,
+      "excluded_quality": 0,
+      "retained": 137
+    },
+    {
+      "file": "A04T.mat",
+      "subject": 4,
+      "session": "T",
+      "sha256": "15850d81b95fc88cc8b9589eb9b713d49fa071e28adaf32d675b3eaa30591d6e",
+      "bytes": 37150377,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 15,
+      "excluded_quality": 0,
+      "retained": 129
+    },
+    {
+      "file": "A04E.mat",
+      "subject": 4,
+      "session": "E",
+      "sha256": "81916dff2c12997974ba50ffc311da006ea66e525010d010765f0047e771c86a",
+      "bytes": 41730824,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 28,
+      "excluded_quality": 0,
+      "retained": 116
+    },
+    {
+      "file": "A05T.mat",
+      "subject": 5,
+      "session": "T",
+      "sha256": "77387d3b669f4ed9a7c1dac4dcba4c2c40c8910bae20fb961bb7cf5a94912950",
+      "bytes": 42452392,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 15,
+      "excluded_quality": 0,
+      "retained": 129
+    },
+    {
+      "file": "A05E.mat",
+      "subject": 5,
+      "session": "E",
+      "sha256": "8b357470865610c28b2f1d351beac247a56a856f02b2859d650736eb2ef77808",
+      "bytes": 44392496,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 9,
+      "excluded_quality": 0,
+      "retained": 135
+    },
+    {
+      "file": "A06T.mat",
+      "subject": 6,
+      "session": "T",
+      "sha256": "4dc3be1b0d60279134d1220323c73c68cf73799339a7fb224087a3c560a9a7e2",
+      "bytes": 44581256,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 31,
+      "excluded_quality": 0,
+      "retained": 113
+    },
+    {
+      "file": "A06E.mat",
+      "subject": 6,
+      "session": "E",
+      "sha256": "bf67a40621b74b6af7a986c2f6edfff7fc2bbbca237aadd07b575893032998d1",
+      "bytes": 43395510,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 36,
+      "excluded_quality": 0,
+      "retained": 108
+    },
+    {
+      "file": "A07T.mat",
+      "subject": 7,
+      "session": "T",
+      "sha256": "43b6bbef0be78f0ac2b66cb2d9679091f1f5b7f0a5d4ebef73d2c7cc8e11aa96",
+      "bytes": 42809746,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 11,
+      "excluded_quality": 0,
+      "retained": 133
+    },
+    {
+      "file": "A07E.mat",
+      "subject": 7,
+      "session": "E",
+      "sha256": "b9aaec73dcee002fab84ee98e938039a67bf6a3cbf4fc86d5d8df198cfe4c323",
+      "bytes": 42242294,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 4,
+      "excluded_quality": 0,
+      "retained": 140
+    },
+    {
+      "file": "A08T.mat",
+      "subject": 8,
+      "session": "T",
+      "sha256": "7a4b3bd602d5bc307d3f4527fca2cf076659e94aca584dd64f6286fd413a82f2",
+      "bytes": 45032065,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 12,
+      "excluded_quality": 0,
+      "retained": 132
+    },
+    {
+      "file": "A08E.mat",
+      "subject": 8,
+      "session": "E",
+      "sha256": "0eedbd89790c7d621c8eef68065ddecf80d437bbbcf60321d9253e2305f294f7",
+      "bytes": 46282127,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 10,
+      "excluded_quality": 0,
+      "retained": 134
+    },
+    {
+      "file": "A09T.mat",
+      "subject": 9,
+      "session": "T",
+      "sha256": "b28d8a262c779c8cad9cc80ee6aa9c5691cfa6617c03befe490a090347ebd15c",
+      "bytes": 44785478,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 28,
+      "excluded_quality": 0,
+      "retained": 116
+    },
+    {
+      "file": "A09E.mat",
+      "subject": 9,
+      "session": "E",
+      "sha256": "5d79649a42df9d51215def8ffbdaf1c3f76c54b88b9bbaae721e8c6fd972cc36",
+      "bytes": 44780912,
+      "annotated_hand_trials": 144,
+      "excluded_artifact_flag": 14,
+      "excluded_quality": 0,
+      "retained": 130
+    }
+  ],
+  "portable_predictions_verified": 2346
+}
