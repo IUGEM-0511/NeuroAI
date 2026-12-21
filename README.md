@@ -2,6 +2,38 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v0.9.0 — Compact hybrid model and local Signal Lab
+
+A 1,420-parameter EEGNet-inspired four-class intent head is pooled on T and fine-tuned per person. Separate T-validation choices select 25% neural weight for five-state classification and 0% for emitted commands; the command policy therefore retains the classical intent scores. The benchmark also checks 240 fixed T-validation policy candidates. A v0.8 command-policy fallback is available independently of displayed classification scores.
+
+| Metric | v0.8 | v0.9 |
+|---|---:|---:|
+| Five-state mean participant BA | 50.42% | 50.49% |
+| Pre-cue idle command events | 11 (0.44%) | 12 (0.48%) |
+| Unscored transition/artifact commands | 445 | 462 |
+| Active command-window rate | 6.05% | 6.42% |
+| Accuracy among active issued commands | 80.76% | 76.82% |
+| Correct active events | 470 | 474 |
+| Trials with correct active command | 19.85% | 20.02% |
+| Median first correct delay (conditional) | 2.440 s | 2.428 s |
+| Matched external rest commands/model-minute | 1.314 | 1.355 |
+| New external rest commands/model-minute | 1.195 | 1.218 |
+
+Historical matched E regression: 41,634 windows and 2,368 eligible trials. Accuracy changes are small, accepted-command precision decreased, and unscored commands increased. The v0.9 policy is not an all-metric improvement. Additional new resting records: participants 60–69, runs 1/2 (20 files), no training/selection use. Prior rest 70–109 total 80 files. Denominator model-minutes sums profile-by-recording exposure, not unique person minutes.
+
+**Signal Lab**: local browser dashboard with four-channel waveform, five-state scores, signal quality, processing latency, start/pause/stop/reset and a virtual cursor. Default synthetic demonstration uses generated signals and a random-data classical model; not a measured accuracy demo. Explicitly supplied local BNCI 2a replay uses the trained hybrid profile. No external actuator or data upload.
+
+```bash
+python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements-benchmark.txt
+python -m neuroai.dashboard
+# In a browser open http://127.0.0.1:8765/
+```
+
+- [Benchmark and reproduction](benchmarks/v0.9.0/README.md)
+- [Aggregate metrics](benchmarks/v0.9.0/metrics.json) · [Offline report](benchmarks/v0.9.0/report.html)
+- [Dashboard HTML](demos/neuroai_dashboard.html) · [Dashboard server](neuroai/dashboard.py) · [Hybrid decoder](neuroai/hybrid_stream.py)
+
 ## v0.8.0 — Personalized decoding and causal confidence smoothing
 
 v0.8 separates fixation-vs-imagery probability scores from broader nonactionable rejection and maintains a distinct, causal release-to-rearm command policy. Nine individual models are trained only on BNCI 2a T. Last two task runs and held-back T laboratory rest select the fusion and 576 candidate policies. Restricted per-person threshold changes were evaluated but none were accepted; the common policy remained selected, and all personalized models were refit on T before E replay.

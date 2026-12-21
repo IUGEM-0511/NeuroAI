@@ -13,10 +13,17 @@ def main():
     p.add_argument("--profile",help="Optional local research profile; only synthetic samples are sent.")
     p.add_argument("--subject",type=int,default=1)
     p.add_argument("--adaptive",action="store_true",help="Test the v0.8 decoder.")
+    p.add_argument("--hybrid",help="Local v0.9 profile directory; replay synthetic packets.")
+    p.add_argument("--classical",default="reports/v0.8.0/local_profiles.json")
     a=p.parse_args()
     import pylsl
     rng=np.random.default_rng(75)
-    if a.adaptive:
+    if a.hybrid:
+        from .hybrid_stream import HybridStream,load_hybrid_profile
+        import torch
+        torch.set_num_threads(1)
+        decoder=HybridStream(*load_hybrid_profile(a.classical,a.hybrid,a.subject),consent=True)
+    elif a.adaptive:
         from .adaptive_model import fit_adaptive
         from .adaptive_stream import AdaptiveStream,load_adaptive_profile
         if a.profile:

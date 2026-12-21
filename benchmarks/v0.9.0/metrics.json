@@ -1,0 +1,248 @@
+{
+  "version": "0.9.0",
+  "protocol": "Pooled and per-person neural intent training: first four T runs fit, final two T runs and held-back lab rest select fusion and command policy; fixed choices, refit neural on all T, historical E paired replay. Prior v0.8 classical models frozen. Rest recordings excluded from fitting and selection.",
+  "participants": 9,
+  "neural_active_training_windows": 9449,
+  "neural_active_inner_training_windows": 6306,
+  "network_parameters": 1420,
+  "pool_epochs": 8,
+  "personal_epochs": 3,
+  "classification_neural_weight": 0.25,
+  "command_neural_weight": 0.0,
+  "policy": {
+    "risk_weight": 0.5,
+    "smooth": 0.6,
+    "active": 0.7,
+    "intent": 0.45,
+    "margin": 0.05,
+    "dwell": 2,
+    "release": 0.3,
+    "release_windows": 2,
+    "cooldown": 3
+  },
+  "validation_classification": {
+    "0.0": 0.47954817516944587,
+    "0.25": 0.4803029652388331,
+    "0.5": 0.47916308033992944,
+    "0.75": 0.47556540822285737,
+    "1.0": 0.417397952157946
+  },
+  "validation_active_intent": {
+    "0.0": 0.5380799978346489,
+    "0.25": 0.5428010553907954,
+    "0.5": 0.550922067519068,
+    "0.75": 0.5598448704046008,
+    "1.0": 0.4673627056202309
+  },
+  "validation_v08_reference": {
+    "idle_event_rate": 0.00243605359317905,
+    "transition_event_rate": 0.01623966108533387,
+    "rest_event_rate": 0.0044742729306487695,
+    "correct_active_event_rate": 0.053133948456888326,
+    "active_issued_rate": 0.0744511613108495,
+    "active_issued_accuracy": 0.7136752136752137,
+    "constraints_met": true
+  },
+  "validation_selected_policy": {
+    "idle_event_rate": 0.00243605359317905,
+    "transition_event_rate": 0.01755093806737946,
+    "rest_event_rate": 0.0044742729306487695,
+    "correct_active_event_rate": 0.05440661788100541,
+    "active_issued_rate": 0.07922367165128857,
+    "active_issued_accuracy": 0.6867469879518072,
+    "constraints_met": true
+  },
+  "policy_candidate_count": 240,
+  "bnci2a": {
+    "v08": {
+      "five_state": {
+        "mean_subject_balanced_accuracy": 0.5042039351068605,
+        "participant_count": 9,
+        "n_windows": 12132,
+        "pooled_accuracy": 0.508077810748434,
+        "pooled_balanced_accuracy": 0.5067215610440655,
+        "confusion_matrix": [
+          [
+            1618,
+            185,
+            279,
+            214,
+            218
+          ],
+          [
+            496,
+            1101,
+            307,
+            275,
+            235
+          ],
+          [
+            540,
+            246,
+            1143,
+            267,
+            204
+          ],
+          [
+            555,
+            138,
+            219,
+            1222,
+            306
+          ],
+          [
+            589,
+            169,
+            192,
+            334,
+            1080
+          ]
+        ],
+        "class_recall": [
+          0.6435958631662689,
+          0.45608947804473904,
+          0.47625,
+          0.5008196721311475,
+          0.45685279187817257
+        ]
+      },
+      "continuous_windows": 41634,
+      "quality_rejected": 0,
+      "labeled_idle_windows": 2514,
+      "labeled_active_windows": 9618,
+      "unscored_transition_or_artifact_windows": 29502,
+      "idle_command_events": 11,
+      "idle_command_window_rate": 0.004375497215592681,
+      "active_command_events": 582,
+      "active_correct_commands": 470,
+      "active_window_command_rate": 0.06051154086088584,
+      "active_issued_accuracy": 0.8075601374570447,
+      "unscored_command_events": 445,
+      "unscored_command_rate": 0.015083723137414412,
+      "all_command_events": 1038,
+      "eligible_trials": 2368,
+      "trials_with_any_active_command": 582,
+      "trials_with_correct_active_command": 470,
+      "correct_trial_coverage": 0.19847972972972974,
+      "median_first_correct_delay_s": 2.4400000000000004
+    },
+    "v09": {
+      "five_state": {
+        "mean_subject_balanced_accuracy": 0.5049267919616438,
+        "participant_count": 9,
+        "n_windows": 12132,
+        "pooled_accuracy": 0.508737223870755,
+        "pooled_balanced_accuracy": 0.5072585351326051,
+        "confusion_matrix": [
+          [
+            1659,
+            198,
+            274,
+            191,
+            192
+          ],
+          [
+            531,
+            1139,
+            303,
+            245,
+            196
+          ],
+          [
+            576,
+            246,
+            1156,
+            245,
+            177
+          ],
+          [
+            603,
+            146,
+            221,
+            1165,
+            305
+          ],
+          [
+            621,
+            184,
+            188,
+            318,
+            1053
+          ]
+        ],
+        "class_recall": [
+          0.6599045346062052,
+          0.47183098591549294,
+          0.4816666666666667,
+          0.4774590163934426,
+          0.44543147208121825
+        ]
+      },
+      "continuous_windows": 41634,
+      "quality_rejected": 0,
+      "labeled_idle_windows": 2514,
+      "labeled_active_windows": 9618,
+      "unscored_transition_or_artifact_windows": 29502,
+      "idle_command_events": 12,
+      "idle_command_window_rate": 0.00477326968973747,
+      "active_command_events": 617,
+      "active_correct_commands": 474,
+      "active_window_command_rate": 0.06415055105011437,
+      "active_issued_accuracy": 0.7682333873581848,
+      "unscored_command_events": 462,
+      "unscored_command_rate": 0.015659955257270694,
+      "all_command_events": 1091,
+      "eligible_trials": 2368,
+      "trials_with_any_active_command": 617,
+      "trials_with_correct_active_command": 474,
+      "correct_trial_coverage": 0.20016891891891891,
+      "median_first_correct_delay_s": 2.428
+    }
+  },
+  "rest": {
+    "matched_70_109": {
+      "eyes_open": {
+        "recordings": 40,
+        "windows": 43182,
+        "valid": 43047,
+        "model_minutes": 359.85,
+        "v08_events": 489,
+        "v09_events": 502,
+        "v08_events_per_model_minute": 1.3588995414756146,
+        "v09_events_per_model_minute": 1.3950257051549255
+      },
+      "eyes_closed": {
+        "recordings": 40,
+        "windows": 43182,
+        "valid": 42984,
+        "model_minutes": 359.85,
+        "v08_events": 457,
+        "v09_events": 473,
+        "v08_events_per_model_minute": 1.2699736001111575,
+        "v09_events_per_model_minute": 1.314436570793386
+      }
+    },
+    "new_60_69": {
+      "eyes_open": {
+        "recordings": 10,
+        "windows": 10782,
+        "valid": 10782,
+        "model_minutes": 89.85,
+        "v08_events": 108,
+        "v09_events": 111,
+        "v08_events_per_model_minute": 1.2020033388981637,
+        "v09_events_per_model_minute": 1.2353923205342239
+      },
+      "eyes_closed": {
+        "recordings": 10,
+        "windows": 10800,
+        "valid": 10800,
+        "model_minutes": 90.0,
+        "v08_events": 107,
+        "v09_events": 108,
+        "v08_events_per_model_minute": 1.1888888888888889,
+        "v09_events_per_model_minute": 1.2
+      }
+    }
+  }
+}
