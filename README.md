@@ -2,6 +2,58 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.7.0 — Personalized causal temporal Transformer
+
+Four completed windows, two attention layers, four heads, 48-wide latent.
+Frozen source-only backbone, 75/25 pooled spectral-residual head, and
+target-only mixture learned using trial-disjoint calibration. Compare
+fixed guard versus adaptive reference/shifted thresholds on the **same**
+personalized classifier; gross shifts and sparse calibration strata abstain.
+
+Matched 12,132 original E windows; valid clean/noisy: 12,132/12,132. BA means mean participant balanced accuracy. Frozen v1.6 control hash verified and counts match; control not freshly refit. Personalized policies have exactly the same forced classifier.
+
+| Method | Clean BA | 10 µV BA |
+|---|---:|---:|
+| v1.6 combined (frozen historical control) | 45.91% | 30.46% |
+| Source causal Transformer | 40.75% | 27.34% |
+| Pooled temporal transfer | 43.60% | 29.09% |
+| Personalized Transformer + fixed rejection | 45.49% | 30.32% |
+| Personalized Transformer + adaptive rejection | 45.49% | 30.32% |
+
+| Method | Noise | Coverage | Accepted accuracy | Correct / original | Idle as active¹ | Correct active¹ |
+|---|---|---:|---:|---:|---:|---:|
+| v1.6 combined (frozen historical control) | 0 µV | 32.22% | 56.87% | 18.32% | 6.28% | 14.83% |
+| v1.6 combined (frozen historical control) | 10 µV | 9.17% | 34.89% | 3.20% | 4.61% | 3.35% |
+| Source causal Transformer | 0 µV | 69.11% | 43.49% | 30.06% | 19.69% | 25.54% |
+| Source causal Transformer | 10 µV | 23.39% | 25.37% | 5.93% | 12.77% | 4.59% |
+| Pooled temporal transfer | 0 µV | 65.97% | 46.82% | 30.89% | 21.48% | 27.95% |
+| Pooled temporal transfer | 10 µV | 18.90% | 29.18% | 5.51% | 14.44% | 5.68% |
+| Personalized Transformer + fixed rejection | 0 µV | 63.51% | 49.31% | 31.31% | 25.06% | 30.70% |
+| Personalized Transformer + fixed rejection | 10 µV | 19.01% | 30.36% | 5.77% | 15.19% | 6.23% |
+| Personalized Transformer + adaptive rejection | 0 µV | 79.63% | 48.39% | 38.53% | 30.11% | 37.16% |
+| Personalized Transformer + adaptive rejection | 10 µV | 69.17% | 31.15% | 21.55% | 54.34% | 23.14% |
+
+| Method | Open active / all (count) | Closed active / all (count) | Open coverage | Closed coverage |
+|---|---:|---:|---:|---:|
+| v1.6 combined (frozen historical control) | 0.0417% (9) | 0.0927% (20) | 4.26% | 2.18% |
+| Source causal Transformer | 0.3197% (69) | 0.2270% (49) | 7.74% | 5.82% |
+| Pooled temporal transfer | 0.1205% (26) | 0.1992% (43) | 4.71% | 3.19% |
+| Personalized Transformer + fixed rejection | 0.1205% (26) | 0.2131% (46) | 3.25% | 2.16% |
+| Personalized Transformer + adaptive rejection | 0.5838% (126) | 1.0842% (234) | 13.37% | 13.28% |
+
+**Decision:** keep v1.6 combined as the conservative historical reference; v1.7 adaptive rejection is experimental, not a default command policy. The personalized Transformer nearly matches but does not exceed v1.6 forced BA. At 10 µV, adapting rejection raises correctly accepted active-window fraction from 6.23% to 23.14% versus the same fixed personalized model, but idle-as-active rises from 15.19% to 54.34%. On clean E, idle-as-active is 30.11%. The calibration idle target does not generalize to E; open/closed resting activity classification also increases to 0.5838%/1.0842%. This is an availability/selectivity tradeoff, not established practical safety or a net accuracy gain. No E-dependent retuning performed.
+
+Historical matched-protocol control only; no fresh v1.6 refit or prospective
+new cohort. Synthetic white-noise training differs from v1.6 and noise
+does not represent measured real environment/emotion. Rest has no verified
+intent; low active-state rates can coexist with excessive abstention.
+No physical device or clinical validation. Existing conservative virtual
+command pipeline unchanged.
+
+- [Reproducible protocol and full results](benchmarks/v1.7.0/README.md)
+- [Aggregate metrics](benchmarks/v1.7.0/metrics.json) · [Offline report](benchmarks/v1.7.0/report.html)
+- [API](docs/API.md#v17-causal-temporal-transformer-and-adaptive-rejection) · [Manual workflow](.github/workflows/temporal-transformer.yml)
+
 ## v1.6.0 — Matched algorithm lab
 
 Five interventions (causal temporal smoothing, masked paired denoising,

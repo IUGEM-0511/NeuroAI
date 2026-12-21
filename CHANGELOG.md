@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.7.0 — 2026-12-21
+
+- Four-window causal temporal Transformer, source-only standardization and frozen embeddings, personal spectral-residual heads with grouped calibration-only mixture selection.
+- Adaptive reference/shifted confidence and activity thresholds; gross-shift and sparse-stratum abstention, comparison against fixed raw-guard rejection.
+- Matched historical v1.6 combined control, same nine E folds and noise seeds and held-out rest test groups; historical control not refit.
+- Eight new automated tests and aggregate report. Existing virtual-command pipeline remains unchanged.
+
 ## 1.6.0 — 2026-12-21
 
 - Five matched algorithm interventions: causal score smoothing, masked paired source-only denoising, five-band log-Euclidean centroids, calibration-selected personal blend, and bounded adaptive spectral subtraction.

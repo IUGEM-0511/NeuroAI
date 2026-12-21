@@ -1,4 +1,4 @@
-# NeuroAI v1.6 developer guide
+# NeuroAI v1.7 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -306,3 +306,43 @@ Use `python -m neuroai.algorithm_benchmark --preloaded` for the complete
 ninefold experimental comparison instead of fitting on E data. The existing
 conservative command pipeline is unchanged. Background labels and synthetic
 noise do not validate real intentions, emotion, or real-world device safety.
+
+## v1.7 causal temporal Transformer and adaptive rejection
+
+The experimental `neuroai.temporal_transformer` module consumes the existing
+aligned covariance-log/spectral descriptors, plus a full recording-level
+quality-valid timeline. It does not connect to hardware or issue commands.
+Use caller-authorized recordings only.
+
+- `context_indices(valid)` constructs four completed-window indices in
+  causal order. Invalid windows and recording boundaries reset history.
+  `gather_context(z, indices)` adds an explicit presence bit for padding.
+- `fit_source_transformer(streams, seed=..., epochs=10)` trains a compact
+  two-layer, four-head attention network with source-only standardization.
+  Each source stream is a dictionary with aligned `z` (valid rows),
+  full-length boolean `ok`, and full-length `truth` (-1 for unlabeled).
+  Label selection affects the loss, not the chronological context. It returns
+  a frozen encoder plus labeled source features/labels/raw descriptors for
+  downstream heads. Never include the held-out target evaluation recording.
+- `encoder_features(encoder, z, valid)` returns neural five-state scores and
+  embeddings with a residual current-window spectral descriptor.
+- `fit_personal_heads(sx, sy, tx, ty)` fits a 75/25 pooled transfer head
+  and target-only head on frozen features. `choose_personal_weight` selects
+  a blend on **trial-disjoint calibration OOF** scores. Fit the temperatures
+  and rejection thresholds on calibration only, then freeze.
+- `shift_strata(diagnostics, upper)` returns 0 (reference range), 1 (shift)
+  or -1 (gross shift). `choose_adaptive_policy` learns separate conservative
+  confidence/activity thresholds from target T calibration and separate
+  resting validation data. Sparse strata fail closed, and gross shift
+  always abstains. `adaptive_decisions` returns state IDs or -1, not actions.
+  Numerical strata, activity probabilities, and acceptance are NOT verified
+  intent, artifact type, or safety indicators.
+
+Run `python -m neuroai.temporal_benchmark --preloaded --workers 3` with the
+specified public datasets and the frozen v1.6 aggregate file. See
+`benchmarks/v1.7.0/README.md` for details. Four windows cover up to 3 seconds
+of preceding/current sampled EEG (1.5 s windows, 0.5 s stride); decisions
+use completed windows only. No end-to-end response latency has been measured.
+No modifications to the prior conservative virtual-command mode.
+
+**Observed limit:** v1.7 adaptive E idle-as-active reached 54.34% at 10 µV; this path is experimental and must not be promoted into a command policy. Keep v1.6 as the conservative reference.
