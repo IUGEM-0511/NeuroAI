@@ -2,6 +2,54 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.6.0 — Matched algorithm lab
+
+Five interventions (causal temporal smoothing, masked paired denoising,
+multi-band log-Euclidean MDM, calibration-selected personal mixture, and
+adaptive spectral filtering), their combined ensemble and T-only automatic
+selection. Nine historical held-person T/E folds, 20/10/20 distinct rest
+train/validation/test people. Score full continuous recordings before
+matching labels. Two shared E conditions: clean and 10 µV continuous
+synthetic white noise; not paired to v1.5's noise realizations.
+
+Matched 12,132 original labeled E windows; quality-valid clean/noisy: 12,132/12,132. BA = mean participant balanced accuracy (five-state chance reference 20%).
+
+| Algorithm | Clean BA | 10 µV BA | Noise change |
+|---|---:|---:|---:|
+| v1.5-style baseline | 43.16% | 27.64% | -15.52 pp |
+| Causal temporal EMA | 44.85% | 28.53% | -16.32 pp |
+| Masked paired self-supervision | 43.30% | 27.41% | -15.89 pp |
+| Multi-band log-Euclidean MDM | 24.19% | 21.49% | -2.70 pp |
+| Personalized transfer | 44.73% | 29.10% | -15.64 pp |
+| Adaptive spectral filtering | 42.38% | 27.80% | -14.58 pp |
+| Combined + temporal | 45.91% | 30.46% | -15.45 pp |
+| T-selected candidate | 45.04% | 29.76% | -15.28 pp |
+
+Highest observed clean BA: Combined + temporal (45.91%); highest observed noisy BA: Combined + temporal (30.46%). These are retrospective observations, not independently validated model selection. The automatic candidate is selected only from T OOF.
+
+| Algorithm | Eyes open active / all (count) | Eyes closed active / all (count) | Open coverage | Closed coverage |
+|---|---:|---:|---:|---:|
+| v1.5-style baseline | 0.0788% (17) | 0.1344% (29) | 3.51% | 1.90% |
+| Causal temporal EMA | 0.0371% (8) | 0.0741% (16) | 3.48% | 1.77% |
+| Masked paired self-supervision | 0.0324% (7) | 0.0927% (20) | 3.97% | 2.04% |
+| Multi-band log-Euclidean MDM | 0.0046% (1) | 0.0185% (4) | 2.07% | 1.38% |
+| Personalized transfer | 0.0602% (13) | 0.1668% (36) | 3.58% | 1.85% |
+| Adaptive spectral filtering | 0.0371% (8) | 0.0741% (16) | 4.95% | 2.91% |
+| Combined + temporal | 0.0417% (9) | 0.0927% (20) | 4.26% | 2.18% |
+| T-selected candidate | 0.0417% (9) | 0.1297% (28) | 4.19% | 2.20% |
+
+Rest active-state classifications are background proxies, not actual command
+event rates. Each candidate has separately calibrated joint confidence,
+raw-signal guard and activity threshold. Full joint coverage, accepted
+accuracy, idle-as-active and correct-active recall are in the benchmark
+report; a low rest-active fraction may come at the cost of rejecting normal
+activity. No independent prospective cohort, actual hardware, emotion or
+clinical validation. Prior conservative virtual-command mode is unchanged.
+
+- [All results, calibration protocol and CPU timings](benchmarks/v1.6.0/README.md)
+- [Aggregate metrics](benchmarks/v1.6.0/metrics.json) · [Offline report](benchmarks/v1.6.0/report.html)
+- [Algorithm API](docs/API.md#v16-algorithm-comparison-primitives) · [Manual benchmark workflow](.github/workflows/algorithm-lab.yml)
+
 ## v1.5.0 — Noise-augmented transfer and joint background-aware rejection
 
 Paired evaluation of randomized white-noise augmentation, signal-shift checking, and rest-aware activity scoring. Nine historical held-person-out task folds, with distinct external resting EEG people for training, validation and test (20/10/20). BA is mean participant balanced accuracy.

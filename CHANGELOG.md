@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.0 — 2026-12-21
+
+- Five matched algorithm interventions: causal score smoothing, masked paired source-only denoising, five-band log-Euclidean centroids, calibration-selected personal blend, and bounded adaptive spectral subtraction.
+- Fixed combined ensemble and T-only automatic candidate selection. Full chronological E replay under clean and continuous synthetic white-noise conditions.
+- Per-method calibration-only rejection thresholds; held-out external rest, matched coverage/accuracy/active recall and runtime diagnostics.
+- Ten new tests, reproducible benchmark and aggregate report. No change to virtual-command or physical device behavior.
+
 ## 1.5.0 — 2026-12-21
 
 - Paired clean/noise-augmented direct transfer, randomized synthetic training perturbations, and matched four-condition E evaluation.

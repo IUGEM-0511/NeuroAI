@@ -1,4 +1,4 @@
-# NeuroAI v1.5 developer guide
+# NeuroAI v1.6 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -268,3 +268,41 @@ and dataset/device differences may be learned instead of task activity.
 No physical actuation, virtual-command integration, clinical validation, or
 guarantee against false classifications. Malformed or poor-quality inputs fail
 closed. The previous conservative command policy remains untouched.
+
+## v1.6 algorithm comparison primitives
+
+`neuroai.algorithm_lab` is a CPU-friendly, experimental classification-only
+module. Its components require the established 17-channel, 375-sample window
+format (microvolts), aligned five-band covariance-log/power descriptors and
+explicit caller authority to process recordings. They neither read live
+hardware nor issue virtual or physical commands.
+
+- `adaptive_filter(windows)`: bounded spectral subtraction using 45–100 Hz
+  per-window noise estimates. Must be followed by the usual descriptor
+  extraction and a reference fitted to filtered calibration windows.
+- `fit_paired_denoiser(clean, noisy)`: source-only masked reduced-rank
+  reconstruction from paired aligned descriptors. No labels. The returned
+  encoder's `features(z)` concatenates standardized original features and
+  a predicted clean latent. Fit it before splitting target calibration,
+  using ONLY other people's source training data.
+- `fit_riemannian(sx, sy, tx, ty)`: five-band log-Euclidean SPD centroids
+  in whitened covariance-log coordinates. The model's `predict(z)` returns
+  five-state scores (not necessarily calibrated probabilities).
+- `fit_linear_transfer(..., personal=True)`: target-only classification
+  with source-fitted feature scaling. `choose_personal_weight` selects a
+  convex blend with the pooled model using held-out T trials.
+- `causal_scores(p, valid)`: causal exponential moving average over
+  completed-window scores. Pass the full chronological quality mask, not
+  a label-filtered sequence; call separately for each recording. Gaps
+  reset the state. The completed 1.5 s window and 0.5 s stride still
+  impose acquisition latency; smoothing may increase response latency.
+- `choose_policy`: per-candidate threshold selection using trial-disjoint T
+  calibration and distinct resting validation data. `joint_decisions`
+  emits state IDs or -1 for abstention; no actual trigger events.
+- `compose_scores`: equal blend of the learned-feature, geometric,
+  personalized and adaptive-filter branches followed by causal smoothing.
+
+Use `python -m neuroai.algorithm_benchmark --preloaded` for the complete
+ninefold experimental comparison instead of fitting on E data. The existing
+conservative command pipeline is unchanged. Background labels and synthetic
+noise do not validate real intentions, emotion, or real-world device safety.
