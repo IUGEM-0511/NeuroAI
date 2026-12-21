@@ -1,0 +1,29 @@
+name: v1.5 noise-aware benchmark (manual)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  noise-aware:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements-benchmark.txt
+      - run: python -m neuroai.noise_aware_benchmark
+      - run: python -m neuroai.noise_aware_report
+      - run: python -m unittest discover -s tests -p 'test_noise_aware_v15.py' -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NeuroAI-v1.5-aggregate-results
+          path: |
+            reports/v1.5.0/metrics.json
+            reports/v1.5.0/report.html
+          retention-days: 30

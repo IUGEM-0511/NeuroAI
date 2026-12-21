@@ -1,4 +1,4 @@
-# NeuroAI v1.4 developer guide
+# NeuroAI v1.5 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -226,3 +226,45 @@ certainty about a person's thoughts or intentions. The existing conservative
 virtual-command policy is unchanged. No physical headset or clinical validation.
 The stress benchmark uses fixed synthetic 10 µV additive noise and historical
 PhysioNet resting EEG; it is not an experiment measuring emotional state.
+
+## v1.5 noise-aware transfer and external-background abstention
+
+The CPU experiment trains on a clean labeled T window and one copy with a
+random 3–18 µV Gaussian white-noise SD, then fits a class-balanced direct
+classifier. A separate two-state task-activity proxy is exposed to task idle
+windows and external resting EEG. The negative background weights are split
+between source task-idle and external rest. Target training labels receive 25%
+of total training weight. Two trial-disjoint folds of the target first T run
+and a separate external-rest validation group set thresholds before E scoring.
+
+```python
+from neuroai.noise_aware import NoiseAwareTransferClassifier
+
+# Each source tuple:
+# (labeled_windows, labels, calibration_reference_windows).
+# Target trial IDs must identify actual trials rather than window indices.
+# External rest train and validation must be from distinct people and separate
+# from the intended held-out rest test group.
+decoder = NoiseAwareTransferClassifier.fit(
+    authorized_source_recordings,
+    target_reference_windows,
+    target_labeled_windows,
+    target_labels,
+    target_trial_ids,
+    external_rest_train_windows,
+    external_rest_validation_windows,
+    consent=True,
+)
+scores, states, accepted = decoder.predict(fresh_target_windows)
+# -1 = abstain; 0..4 = classification-only state
+```
+
+All windows are 17 CHANNELS-ordered electrodes, 250 Hz, 375 samples, microvolts.
+The joint prediction requires signal-shift guard and classifier confidence; an
+active state also requires the activity proxy threshold. An idle prediction
+does not require an activity threshold. This is not a reliable intent detector:
+the external recordings have no verified moment-to-moment intention labels,
+and dataset/device differences may be learned instead of task activity.
+No physical actuation, virtual-command integration, clinical validation, or
+guarantee against false classifications. Malformed or poor-quality inputs fail
+closed. The previous conservative command policy remains untouched.

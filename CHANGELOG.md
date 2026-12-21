@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0 — 2026-12-21
+
+- Paired clean/noise-augmented direct transfer, randomized synthetic training perturbations, and matched four-condition E evaluation.
+- Joint confidence, raw signal-shift guard, and task-only or external-rest-aware activity proxy. Trial-grouped calibration, disjoint rest training/validation/test groups.
+- Actual joint coverage, accepted quality, idle-active and correct-active metrics, plus separate external-rest classification stress.
+- Local classification-only API, aggregate report, manual workflow and seven added tests.
+- No new physical headset, command-trigger or clinical validation; prior command mode unchanged.
+
 ## 1.4.0 — 2026-12-21
 
 - CPU five-band token Transformer, shrinkage-weighted source experts and trial-grouped calibration-only model selection.

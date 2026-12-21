@@ -2,6 +2,30 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.5.0 — Noise-augmented transfer and joint background-aware rejection
+
+Paired evaluation of randomized white-noise augmentation, signal-shift checking, and rest-aware activity scoring. Nine historical held-person-out task folds, with distinct external resting EEG people for training, validation and test (20/10/20). BA is mean participant balanced accuracy.
+
+| Synthetic noise SD | Quality-valid / original | Clean-trained BA | Noise-augmented BA | Change |
+|---|---:|---:|---:|---:|
+| 0 µV | 12,132/12,132 | 40.83% | 43.16% | +2.33 pp |
+| 5 µV | 12,132/12,132 | 23.78% | 32.73% | +8.95 pp |
+| 10 µV | 12,132/12,132 | 21.88% | 28.44% | +6.56 pp |
+| 15 µV | 12,132/12,132 | 21.10% | 26.51% | +5.41 pp |
+
+At 0 µV, the rest-aware joint policy accepts 31.40% of all original task windows with 52.23% accuracy among accepted classifications, versus 77.84% coverage and 46.99% accepted accuracy with confidence alone. Correct-and-accepted fractions are 16.40% and 36.57%, respectively. At 10 µV, joint coverage is 7.53%, accepted accuracy 30.74%, correct-and-accepted 2.32%; confidence-only values are 68.86%, 29.42%, 20.26%. Rejection trades availability for selectivity; none of these are full-window forced accuracy.
+
+| Test rest state | Clean forced active / all | Augmented forced active / all | Confidence-only active / all | + Guard active / all | + Task-only activity active / all | + Rest-aware activity active / all |
+|---|---:|---:|---:|---:|---:|---:|
+| eyes open | 74.97% | 63.03% | 51.86% | 7.85% | 4.57% | 0.0046% |
+| eyes closed | 83.74% | 75.97% | 62.85% | 7.72% | 5.43% | 0.0371% |
+
+External rest gives a background proxy, not verified moment-to-moment intent or command events. Different recording hardware may account for activity discrimination. Synthetic white noise does not validate real emotion or real-world artifacts. No prospective cohort, hardware, clinical, or command-trigger validation. Prior conservative virtual-command path is unchanged.
+
+- [Reproducible protocol and complete aggregate results](benchmarks/v1.5.0/README.md)
+- [Aggregate metrics](benchmarks/v1.5.0/metrics.json) · [Offline report](benchmarks/v1.5.0/report.html)
+- [Local noise-aware classification API](docs/API.md#v15-noise-aware-transfer-and-external-background-abstention) · [Manual workflow](.github/workflows/noise-aware.yml)
+
 ## v1.4.0 — Robust transfer, confidence and signal-shift rejection
 
 CPU frequency-band token Transformer, shrinkage-weighted source experts, and calibration-only trial-grouped candidate selection. Nine historical held-out-person folds and 12,132 matched valid labeled E windows. The equal classical baseline reproduces v1.1 exactly.
