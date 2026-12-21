@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.0 — 2026-12-22
+
+- Per-emitted-class risk allocation, exact wrong-direction window/trial constraints, independent class-specific expert fusion and gate selection.
+- Precommitted nested primary/guarded/conservative tiers, chronological independent audit with class-level fallback or disable; conflicting positive classes abstain. No E tuning.
+- Matched fresh v2.1 quality/joint/tight controls using the same three-run personal heads and E/rest replay. Exact direction confusion, class recall, wrong-positive and clean-correct trial counts.
+- Sixteen new tests, offline aggregate report, reproducible manual CI. Empirical research only; no physical or virtual command pipeline changes.
+
 ## 2.1.0 — 2026-12-21
 
 - Chronological personal adaptation using one or three labeled T-session runs, with separate mixture calibration, gate selection and one-shot independent audit. Source geometry/CSP/TCN experts remain frozen.

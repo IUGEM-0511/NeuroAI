@@ -1,4 +1,4 @@
-# NeuroAI v2.1 developer guide
+# NeuroAI v2.2 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -450,3 +450,10 @@ python -m neuroai.risk_fusion_report
 Use `--preloaded` only when all BNCI2a and PhysioNet rest files are already cached. Source experts are frozen; personal heads use labeled target T runs 1 or 1–3. T run 4 calibrates mixture and four-class scores; run 5 selects a fusion and gate under empirical risk budgets; run 6 independently audits and can veto active output. Rest subjects are disjoint by stage. No audit or E tuning. Compare the one-run, three-run quality-only, three-run joint risk, and tighter-budget policies. The pre-audit diagnostic is not a deployment candidate.
 
 `neuroai.risk_fusion.expert_evidence` computes activity votes, motor consensus and score margin. `choose_risk_policy` requires complete chronological task and rest records with disjoint selection labels; `audit_policy` must receive independent records. `risk_decisions` returns classification labels -1 (abstain), 0 (idle), 1–4 (cued motor class); missing/failed audit cannot produce active output. Invalid timeline windows reset same-class confirmation. No automatic unsupervised self-training or hardware integration. These empirical budgets are not formal risk bounds, and the SDK's existing virtual-command behavior remains unchanged. See [benchmark protocol](../benchmarks/v2.1.0/README.md).
+
+
+## v2.2 class-conditional tiered risk (offline research)
+
+`neuroai.tiered_risk.select_tiers` uses independent gate-selection records to choose each emitted movement class's primary fusion and thresholds. Two fixed, nested tighter alternatives are derived before the audit. `audit_tiers` evaluates the family on separate held-out records and selects the first passing tier per class, or disables that class. The same audit records are used for all tiers, so this is empirical selection, not a statistical guarantee. `decisions` accepts synchronized expert-fusion records and returns labels 1–4 or -1 (abstention), plus conflicting-window count; no explicit idle label. Missing/failed audit is a veto. Conflicting positive classes abstain. No threshold change on E, no substitution of a runner-up, no physical command integration.
+
+The four emitted classes receive equal shares of full empirical idle-window, idle-trial, rest-recording, wrong-direction-window and wrong-direction-trial budgets. Direction risk is checked per other true movement class, condition, and supported shift strata. Selection uses 80% of each allocation; audit checks the allocation itself. `direction_metrics` reports exact wrong positive labels, correct positive labels, and missing/idle classifications. See [benchmark protocol](../benchmarks/v2.2.0/README.md). The existing research/virtual SDK is unchanged.

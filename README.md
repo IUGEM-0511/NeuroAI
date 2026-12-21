@@ -2,6 +2,35 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.2.0 — Class-specific risk budgets and precommitted fallback
+
+Four independent emitted-class policies, two nested backup tiers fixed before
+audit, class-level veto and conflict abstention. New exact wrong-direction
+window and trial risks, matched refit v2.1 controls on the identical three-run
+personal model and chronological data. Class policies emit only positive
+movement labels or abstain. Empirical budgets are not safety guarantees.
+No changes to the virtual command pipeline.
+
+| Method | Original idle false / wrong / correct | White idle false / wrong / correct | Mixed idle false / wrong / correct | EOG idle false / wrong / correct |
+|---|---:|---:|---:|---:|
+| v2.1 refit quality | 0.99%/3.21%/7.86% | 1.87%/2.19%/2.22% | 0.84%/2.11%/2.80% | 0.32%/1.57%/3.35% |
+| v2.1 refit joint | 0.60%/2.08%/4.85% | 1.55%/1.78%/1.16% | 1.03%/1.52%/1.71% | 0.16%/0.75%/1.10% |
+| v2.1 refit tight | 0.56%/2.51%/6.61% | 0.88%/1.47%/1.60% | 0.40%/1.21%/1.99% | 0.16%/1.06%/1.81% |
+| v2.2 independent primary | 0.00%/0.20%/0.63% | 0.00%/0.04%/0.06% | 0.04%/0.09%/0.08% | 0.00%/0.16%/0.34% |
+| v2.2 class fallback | 0.04%/0.26%/2.11% | 0.04%/0.04%/0.26% | 0.04%/0.10%/0.27% | 0.04%/0.16%/0.88% |
+
+Idle false denominates valid idle windows; wrong and correct denominate valid active windows. Missing or idle active windows make up the remaining fraction. All values are distinct from forced five-class BA.
+
+- Fallback vs v2.1 refit quality: strict improvement in correct-active recall with no increase in either observed idle false or wrong-direction window rate in no condition; not demonstrated in Original, White 10 µV, Mixed simulated artifacts, EOG injection. This is per-condition empirical comparison, not a claim of joint trial/rest risk dominance or confidence bounds.
+- Fallback vs v2.1 refit joint: strict improvement in correct-active recall with no increase in either observed idle false or wrong-direction window rate in no condition; not demonstrated in Original, White 10 µV, Mixed simulated artifacts, EOG injection. This is per-condition empirical comparison, not a claim of joint trial/rest risk dominance or confidence bounds.
+- Fallback vs v2.1 refit tight: strict improvement in correct-active recall with no increase in either observed idle false or wrong-direction window rate in no condition; not demonstrated in Original, White 10 µV, Mixed simulated artifacts, EOG injection. This is per-condition empirical comparison, not a claim of joint trial/rest risk dominance or confidence bounds.
+- Fallback vs v2.2 independent primary: strict improvement in correct-active recall with no increase in either observed idle false or wrong-direction window rate in no condition; not demonstrated in Original, White 10 µV, Mixed simulated artifacts, EOG injection. This is per-condition empirical comparison, not a claim of joint trial/rest risk dominance or confidence bounds.
+- Primary passes: 9/36 participant-class pairs; any approved tier: 34/36. Restored pairs: 25. This counts approvals, including potentially silent gates.
+
+Class fallback increases audited participant-class pairs from 9/36 to 34/36. On white noise its positive precision is 83.33% versus 48.58% for refit v2.1 tight, with 0.04% versus 1.47% wrong-direction windows. Correct-active recall falls from 1.60% to 0.26%. Higher precision and lower observed risk do **not** demonstrate an overall recall breakthrough.
+
+[Full protocol and results](benchmarks/v2.2.0/README.md) · [Metrics](benchmarks/v2.2.0/metrics.json) · [Offline report](benchmarks/v2.2.0/report.html)
+
 ## v2.1.0 — Risk-constrained fusion and personal adaptation
 
 Chronological one-run versus three-run personal heads; separate mixture calibration,
