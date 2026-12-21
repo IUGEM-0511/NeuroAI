@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.0 — 2026-12-21
+
+- Noise-floor corrected spectral and multiband log-covariance causal features; source-only paired perturbation regularization of the activity head, with matched legacy and unpenalized feature ablations.
+- Continuous severity-dependent threshold policy, compared against static thresholds on the identical classifier. Worst-group task/rest calibration, gross-shift abstention and consecutive-window confirmation.
+- Added deterministic mixed synthetic artifact stress test (white, 50 Hz, slow pulses and high-band bursts), independent T/E seeds. Historical v1.6–1.8 controls retained for matched white-noise conditions.
+- Twelve new automated tests, aggregate report, reproducible full benchmark. No change to virtual-command pipeline.
+
 ## 1.8.0 — 2026-12-21
 
 - Independent binary activity proxy with causal spectral history/change features; separately trained four-class active-only temporal Transformer and personalized motor heads.

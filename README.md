@@ -2,6 +2,53 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.9.0 — Noise-robust activity and dynamic thresholds
+
+Noise-floor corrected multi-band spectral features, causal multiband covariance
+summaries, and source-only paired perturbation consistency regularization on
+the independent activity head. Shared active-only personalized motor model.
+Compare matched legacy, robust features, consistency static and continuous
+severity-dependent dynamic threshold on the same scores. New mixed synthetic
+artifact stress condition; original T/E and true rest matched historical
+cohorts. No physical commands or clinical validation.
+
+| Condition | Head | Activity AUC | Binary BA |
+|---|---|---|---|
+| Original | Matched legacy | 0.786 | 70.42% |
+| Original | Robust features | 0.774 | 69.55% |
+| Original | Robust + consistency | 0.773 | 69.54% |
+| White 10 µV | Matched legacy | 0.615 | 58.57% |
+| White 10 µV | Robust features | 0.622 | 59.17% |
+| White 10 µV | Robust + consistency | 0.624 | 59.38% |
+| Mixed simulated artifacts | Matched legacy | 0.676 | 62.04% |
+| Mixed simulated artifacts | Robust features | 0.681 | 62.99% |
+| Mixed simulated artifacts | Robust + consistency | 0.683 | 62.84% |
+
+| Method | Original BA | White 10 µV BA | Mixed BA |
+|---|---|---|---|
+| v1.6 combined (historical) | 45.91% | 30.46% | — |
+| v1.7 fixed (historical) | 45.49% | 30.32% | — |
+| v1.7 adaptive (historical) | 45.49% | 30.32% | — |
+| v1.8 dual single (historical) | 42.39% | 27.81% | — |
+| v1.8 matched dwell (historical) | 42.39% | 27.81% | — |
+| v1.8 calibrated dwell (historical) | 42.39% | 27.81% | — |
+| v1.9 matched legacy + static | 41.42% | 29.15% | 31.90% |
+| v1.9 robust features + static | 40.01% | 29.62% | 31.89% |
+| v1.9 consistency + static | 40.00% | 29.73% | 31.78% |
+| v1.9 consistency + dynamic | 40.00% | 29.73% | 31.78% |
+
+| Method | 10 µV idle as active / correct active | Mixed idle as active / correct active |
+|---|---|---|
+| v1.9 matched legacy + static | 4.49%/3.26% | 2.63%/3.43% |
+| v1.9 robust features + static | 1.71%/1.48% | 0.84%/1.43% |
+| v1.9 consistency + static | 1.35%/1.49% | 0.91%/1.33% |
+| v1.9 consistency + dynamic | 2.11%/2.06% | 1.31%/1.75% |
+
+White-noise activity discrimination and forced BA improve vs v1.8, but clean BA declines. Dynamic confirmation recovers some correct activity at higher task-idle false activity; external-rest false activity remains higher than v1.8 calibrated dwell. No overall winner. Calibration budgets are not test guarantees. Dynamic and consistency-static share identical forced classification. Simulated artifacts do not represent measured physiology. No E retuning. Historical controls from v1.8, not refit.
+
+- [Protocol and complete experimental results](benchmarks/v1.9.0/README.md)
+- [Aggregate metrics](benchmarks/v1.9.0/metrics.json) · [Offline report](benchmarks/v1.9.0/report.html)
+
 ## v1.8.0 — Independent activity proxy and dual-stage temporal decoding
 
 Independent binary activity score with causal spectral history;

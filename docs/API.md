@@ -1,4 +1,4 @@
-# NeuroAI v1.8 developer guide
+# NeuroAI v1.9 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -388,3 +388,27 @@ and the existing 17-channel aligned descriptors and full valid timeline.
 See `benchmarks/v1.8.0/README.md` and run
 `python -m neuroai.dual_stage_benchmark --preloaded --workers 3` for the
 ninefold historical comparison. The prior virtual-command path is unchanged.
+
+## v1.9 robust activity research API
+
+`neuroai.robust_activity.floor_spectral(windows)` estimates a flat spectral
+noise floor per CAR channel from 65–100 Hz and subtracts no more than 75% of
+band energy; it is a heuristic, not a measured noise/artifact detector.
+Fit `RobustReference.fit(spectral, diag)` only on the unlabeled clean
+calibration reference. `robust_features(z, spectral, valid, ref)` consumes
+aligned multiband tangent vectors and corrected spectral features in full
+chronological valid-window order; causal context resets on invalid windows.
+Call separately per recording. `fit_consistent(..., pair_clean, pair_noisy,
+penalty=4)` uses paired **source-only** perturbation directions to regularize
+the binary log-odds. Set penalty=0 for the matched feature ablation.
+`dynamic_decisions(a, q, strata, severity, valid, policy)` returns five-state
+window classifications or -1; not commands. Severity is a bounded continuous
+deviation from a fixed calibration signal distribution, not a verified
+artifact class or emotion estimate. `choose_dynamic` fits the threshold,
+confidence, severity slope and 1/2-window same-class confirmation from
+grouped T out-of-fold scores and separate validation-rest recordings.
+Threshold never decreases as severity increases, gross shift abstains,
+sparse shifted groups are disabled, and no feasible calibration policy
+disables acceptance. Actual test risk is not guaranteed by calibration.
+See [v1.9 benchmark](../benchmarks/v1.9.0/README.md) for full data protocol.
+No change to the existing virtual-command pipeline.
