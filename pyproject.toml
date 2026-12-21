@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuroai-research"
+version = "1.0.0"
+description = "Local-first EEG motor-imagery research framework and virtual command laboratory"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "IUGEM-0511"}]
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "scikit-learn>=1.4,<2", "matplotlib>=3.8,<4"]
+keywords = ["EEG", "BCI", "motor imagery", "research"]
+classifiers = ["Development Status :: 4 - Beta", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering"]
+
+[project.optional-dependencies]
+neural = ["torch>=2.8,<3"]
+lsl = ["pylsl>=1.20,<2"]
+benchmark = ["mne>=1.10,<2", "joblib>=1.4,<2"]
+
+[project.scripts]
+neuroai-research = "neuroai.cli:main"
+
+[project.urls]
+Repository = "https://github.com/IUGEM-0511/NeuroAI"
+
+[tool.setuptools.packages.find]
+include = ["neuroai", "neuroai.*"]
+
+[tool.setuptools.package-data]
+neuroai = ["resources/*.html"]

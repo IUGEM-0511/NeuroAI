@@ -1,0 +1,26 @@
+name: Build research package
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  wheel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install build
+      - run: python -m build --wheel
+      - run: python -m pip install dist/*.whl
+      - run: |
+          cd /tmp
+          neuroai-research --version
+          neuroai-research doctor
+          python -c "from importlib.resources import files; assert 'v1.0.0' in files('neuroai').joinpath('resources','signal_lab.html').read_text()"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NeuroAI-wheel
+          path: dist/*.whl
+          retention-days: 30

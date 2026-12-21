@@ -175,6 +175,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--cache",default="data")
     p.add_argument("--output",default="reports/v0.9.0");p.add_argument("--old-profiles",default="reports/v0.8.0/local_profiles.json")
     p.add_argument("--preloaded",action="store_true");p.add_argument("--fresh-rest",action="store_true")
+    p.add_argument("--train-only",action="store_true",help="Create local frozen profiles without E or external rest evaluation.")
     p.add_argument("--workers",type=int,default=3);p.add_argument("--torch-threads",type=int,default=3)
     args=p.parse_args();torch.set_num_threads(args.torch_threads);torch.set_num_interop_threads(1)
     out=Path(args.output);out.mkdir(parents=True,exist_ok=True)
@@ -196,6 +197,9 @@ def main():
     torch.save({str(s):m.state_dict() for s,m in nets.items()},out/"private_neural_weights.pt")
     write(out/"hybrid_config.json",{"format":"neuroai-hybrid-v1",**{k:info[k] for k in ("classification_neural_weight","command_neural_weight","policy")}})
     del rows,valnet
+    if args.train_only:
+        print("Frozen local profiles created; no E or external rest evaluation.",flush=True)
+        return
     results=[score_person(args.cache,s,models,nets,info) for s in range(1,10)]
     e={"v08":summary(results,True),"v09":summary(results)}
     print("Paired E aggregate",json.dumps(e),flush=True)

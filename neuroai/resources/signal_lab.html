@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NeuroAI | Signal Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#0e151e;--panel:#17222e;--line:#2d3c4a;--text:#e9f1f6;--muted:#9eb0bf;--a:#6edbbf;--b:#7ab8ff;--danger:#ff9c9c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,-apple-system,sans-serif}main{max-width:1240px;margin:auto;padding:32px 24px 46px}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:26px}.brand{display:flex;gap:12px;align-items:center}.mark{width:42px;height:42px;background:#253c40;border:1px solid #3e665e;border-radius:12px;display:grid;place-items:center;color:var(--a);font-weight:800;font-size:21px}h1,h2,p{margin:0}h1{font-size:23px;font-weight:650;letter-spacing:-.5px}h2{font-size:17px;font-weight:650}.muted{color:var(--muted);font-size:13px}.source{background:#23343d;border:1px solid #39515d;border-radius:999px;padding:7px 13px;color:var(--a);font-size:13px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}button{cursor:pointer;font:inherit;font-weight:650;padding:10px 16px;border-radius:8px;background:#263846;color:var(--text);border:1px solid #3c5060}button.primary{background:var(--a);border-color:var(--a);color:#0b2724}button.stop{color:var(--danger);border-color:#694b50;background:#392a34}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible{outline:2px solid #fff;outline-offset:2px}.status{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:16px}.metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}.metric{background:#101b26;border:1px solid #2c3b49;border-radius:10px;padding:14px}.metric b{display:block;font-size:24px;font-variant-numeric:tabular-nums;margin-top:5px}.metric span{font-size:12px;color:var(--muted)}
+canvas{width:100%;height:300px;display:block;background:#101922;border-radius:8px}.legend{display:flex;gap:17px;flex-wrap:wrap;margin-top:13px}.legend span{font-size:12px;color:var(--muted)}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.bars{display:grid;gap:19px;margin-top:18px}.barline{display:flex;justify-content:space-between;font-size:13px;margin-bottom:7px}.track{height:8px;background:#2d3b46;border-radius:5px;overflow:hidden}.fill{height:100%;background:var(--a);width:0%;transition:width .18s}.device{margin-top:16px}.device-grid{height:176px;position:relative;background:repeating-linear-gradient(0deg,transparent,transparent calc(25% - 1px),#2b3c49 calc(25% - 1px),#2b3c49 25%),repeating-linear-gradient(90deg,transparent,transparent calc(25% - 1px),#2b3c49 calc(25% - 1px),#2b3c49 25%),#111b25;border:1px solid #2e414f;border-radius:9px;overflow:hidden}.cursor{position:absolute;width:24px;height:24px;border:2px solid var(--a);background:#365c57;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);transition:left .2s,top .2s}.device-info{display:flex;justify-content:space-between;margin-top:12px;color:var(--muted);font-size:13px}
+footer{margin-top:16px;padding:14px 16px;border:1px solid #354653;border-radius:10px;color:var(--muted);font-size:13px;line-height:1.5}#notice{color:var(--danger);margin:8px 0;min-height:16px}
+@media(max-width:760px){main{padding:18px 14px}.grid{grid-template-columns:1fr}.metric-row{gap:8px}.metric{padding:10px}.metric b{font-size:20px}.status{margin-left:0;width:100%}.card{padding:15px}canvas{height:260px}}
+</style>
+</head>
+<body><main>
+<header><div class="brand"><div class="mark" aria-hidden="true">N</div><div><h1>NeuroAI Signal Lab</h1><p class="muted">v1.0.0 · Research decoder</p></div></div><span class="source" id="source">Connecting</span></header>
+<section class="controls" aria-label="Playback"><button class="primary" id="start">Start playback</button><button id="pause" disabled>Pause</button><button class="stop" id="stop">Stop decoder</button><button id="reset">Reset</button><span class="status" id="state" aria-live="polite">Ready</span></section>
+<div id="notice" role="alert"></div>
+<section class="metric-row" aria-label="Live metrics">
+<div class="metric"><span>Elapsed signal</span><b id="elapsed">0.0 s</b></div><div class="metric"><span>Signal quality</span><b id="quality">—</b></div><div class="metric"><span>Processing / window</span><b id="latency">—</b></div></section>
+<div class="grid">
+<section class="card"><div class="top"><h2>EEG waveform</h2><span class="muted">250 Hz · µV</span></div><canvas id="wave" role="img" aria-label="Last two seconds of four EEG channels"></canvas><div class="legend" id="legend"></div><p class="muted" style="margin-top:12px">Last 2 s · 4 of 17 channels · zero-centered lane display</p></section>
+<section class="card"><div class="top"><h2>State confidence</h2><span class="muted">Model scores</span></div><div class="bars" id="bars"></div><div class="device"><div class="top"><h2>Virtual cursor</h2><span class="muted">No physical output</span></div><div class="device-grid" aria-label="Virtual cursor grid"><div id="cursor" class="cursor"></div></div><div class="device-info"><span id="command">Last decision: —</span><span id="count">0 events</span></div></div></section>
+</div>
+<footer id="disclaimer">Offline local demonstration. Confidence scores are not calibrated medical probabilities. Commands are virtual only.</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), colors=['#6edbbf','#7ab8ff','#d6a3ff','#ffd08c'], labels=['Idle','Left hand','Right hand','Feet','Tongue'];
+let running=false,busy=false,timer=null,last=null,stopLatch=false;
+for(const [i,label] of labels.entries()){const e=document.createElement('div');e.innerHTML='<div class="barline"><span>'+label+'</span><strong id="v'+i+'">—</strong></div><div class="track"><div class="fill" id="b'+i+'"></div></div>'; $('bars').append(e);}
+for(const [i,label] of ['C3','Cz','C4','CPz'].entries()){const e=document.createElement('span');e.innerHTML='<i class="dot" style="background:'+colors[i]+'"></i>'+label;$('legend').append(e)}
+function draw(data){const c=$('wave'),w=c.clientWidth,h=c.clientHeight,dpr=devicePixelRatio||1;c.width=w*dpr;c.height=h*dpr;const ctx=c.getContext('2d');ctx.scale(dpr,dpr);ctx.clearRect(0,0,w,h);ctx.strokeStyle='#253642';for(let i=1;i<8;i++){ctx.beginPath();ctx.moveTo(w*i/8,0);ctx.lineTo(w*i/8,h);ctx.stroke()}
+ const lane=h/4;for(let k=0;k<4;k++){const y=lane*(k+.5);ctx.strokeStyle='#354552';ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke();const x=data?.[k]||[];if(!x.length)continue;ctx.strokeStyle=colors[k];ctx.lineWidth=1.3;ctx.beginPath();for(let j=0;j<x.length;j++){let px=w-(x.length-1-j)*w/500,py=y-Math.max(-lane*.43,Math.min(lane*.43,x[j]*lane/80));j?ctx.lineTo(px,py):ctx.moveTo(px,py)}ctx.stroke()}}
+function buttons(){ $('start').disabled=running||busy||stopLatch;$('pause').disabled=!running;$('stop').disabled=busy||stopLatch;$('reset').disabled=busy||running;}
+function render(d){last=d;$('source').textContent=d.mode==='synthetic'?'Synthetic signal':'Local recorded EEG';$('elapsed').textContent=d.elapsed.toFixed(1)+' s';$('quality').textContent=d.signal_valid===null?'—':d.signal_valid?'Valid':'Rejected';$('latency').textContent=d.processing_ms===null?'—':d.processing_ms.toFixed(1)+' ms';$('state').textContent=d.state[0].toUpperCase()+d.state.slice(1);
+ for(let i=0;i<5;i++){let v=d.scores?.[i];$('b'+i).style.width=v==null?'0%':(100*v)+'%';$('v'+i).textContent=v==null?'—':(100*v).toFixed(1)+'%'}
+ $('cursor').style.left=(50+d.cursor[0]*10)+'%';$('cursor').style.top=(50+d.cursor[1]*10)+'%';$('command').textContent='Last decision: '+(d.command||'—');$('count').textContent=d.command_count+' events';draw(d.wave);
+ $('disclaimer').textContent=d.mode==='synthetic'?'Synthetic demonstration: generated waveforms, random-data classical calibration and disabled neural head. Not evidence of decoding accuracy. Commands are virtual only.':'Local recorded EEG replay: no network upload. Model scores are not calibrated medical probabilities. Commands are virtual only.';
+ if(d.state==='stopped'||d.state==='finished'){running=false;stopLatch=true;clearTimeout(timer)}buttons()}
+async function call(action){if(busy)return;busy=true;buttons();try{const r=await fetch('/api/action',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action})});if(!r.ok)throw Error('Local decoder request failed');$('notice').textContent='';render(await r.json())}catch(e){$('notice').textContent=e.message;running=false;clearTimeout(timer)}finally{busy=false;buttons()}}
+async function tick(){if(!running)return;await call('step');if(running)timer=setTimeout(tick,500)}
+$('start').onclick=()=>{if(!running&&!stopLatch){running=true;buttons();tick()}};
+$('pause').onclick=()=>{running=false;clearTimeout(timer);$('state').textContent='Paused';buttons()};
+$('stop').onclick=async()=>{running=false;clearTimeout(timer);await call('stop')};
+$('reset').onclick=async()=>{running=false;clearTimeout(timer);stopLatch=false;await call('reset')};
+window.addEventListener('resize',()=>draw(last?.wave));call('status');
+</script></body></html>

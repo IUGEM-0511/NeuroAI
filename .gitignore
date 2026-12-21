@@ -4,3 +4,10 @@ __pycache__/
 data/
 reports/
 .DS_Store
+build/
+dist/
+*.egg-info/
+*.pt
+*.pth
+*.edf
+*.mat

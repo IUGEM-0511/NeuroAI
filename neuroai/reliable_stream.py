@@ -1,5 +1,6 @@
 """Fail-closed 17-channel virtual EEG decoder and optional explicit LSL input."""
 import json
+from collections import deque
 from pathlib import Path
 import time
 import numpy as np
@@ -82,7 +83,7 @@ class TimestampedInput:
             self.order=[names.index(c.upper()) for c in CHANNELS]
             self.scales=np.array([UNIT_SCALE[str(units[i]).strip().lower()] for i in self.order])
         except (ValueError,KeyError) as e:raise ValueError("Missing required channel or explicit unit.") from e
-        self.width=len(names);self.decoder=decoder;self.last=None
+        self.width=len(names);self.decoder=decoder;self.last=None;self.recent_dt=deque(maxlen=250)
 
     def stop(self):self.decoder.stop()
 
@@ -98,8 +99,14 @@ class TimestampedInput:
         dt=np.diff(prior)
         if (dt<=0).any() or (dt>1.75/RATE).any() or (len(dt)>=50 and not .9/RATE<=np.median(dt)<=1.1/RATE):
             self.stop();raise ValueError("Timestamp gap, reversal or sampling-rate mismatch; stopped.")
+        self.recent_dt.extend(dt.tolist())
+        if len(self.recent_dt)>=50 and not .9/RATE<=np.mean(self.recent_dt)<=1.1/RATE:
+            self.stop();raise ValueError("Rolling sampling-rate mismatch; stopped.")
         self.last=float(t[-1])
-        return self.decoder.push((x[:,self.order]*self.scales[None]).T,start_index=self.decoder.total)
+        try:
+            return self.decoder.push((x[:,self.order]*self.scales[None]).T,start_index=self.decoder.total)
+        except Exception:
+            self.stop();raise
 
 
 class LSLReader:

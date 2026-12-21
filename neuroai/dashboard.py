@@ -6,6 +6,7 @@ import argparse
 import json
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from pathlib import Path
+from importlib.resources import files
 from threading import Lock
 import numpy as np
 import torch
@@ -87,7 +88,7 @@ class DashboardSession:
 
 def server_for(session,port=8765):
     # One static HTML document only, no arbitrary paths and no CORS.
-    page=(Path(__file__).resolve().parent.parent/"demos"/"neuroai_dashboard.html").read_bytes()
+    page=files("neuroai").joinpath("resources","signal_lab.html").read_bytes()
     class Handler(BaseHTTPRequestHandler):
         def host_ok(self):
             local=f"127.0.0.1:{self.server.server_port}"
@@ -122,14 +123,16 @@ def main():
     p.add_argument("--classical",default="reports/v0.8.0/local_profiles.json")
     p.add_argument("--hybrid",default="reports/v0.9.0");p.add_argument("--profile",type=int,default=1)
     p.add_argument("--consent-replay",action="store_true")
-    p.add_argument("--preserve-v08-gate",action="store_true",help="Retain the v0.8 virtual command policy during local replay.")
+    gate=p.add_mutually_exclusive_group()
+    gate.add_argument("--preserve-v08-gate",action="store_true",help="Retained for compatibility; conservative is now default.")
+    gate.add_argument("--experimental-gate",action="store_true",help="Opt into the v0.9 experimental command policy.")
     a=p.parse_args();torch.set_num_threads(1)
     raw=None
     if a.replay:
         if not a.consent_replay:p.error("Explicit --consent-replay is required for recorded EEG.")
         _,x,*_=next(runs(a.replay,"a"));raw=x[:,A_IX].T.astype(np.float32)
         decoder=HybridStream(*load_hybrid_profile(a.classical,a.hybrid,a.profile),consent=True,
-                             preserve_v08_gate=a.preserve_v08_gate)
+                             preserve_v08_gate=not a.experimental_gate)
     else:decoder=synthetic_decoder()
     session=DashboardSession(decoder,raw)
     http=server_for(session,a.port)

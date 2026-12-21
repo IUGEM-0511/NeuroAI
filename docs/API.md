@@ -1,0 +1,81 @@
+# NeuroAI v1.0 developer guide
+
+Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
+
+## Install
+
+Python 3.12 tested; core project installs under Python 3.11–3.13 (other versions not tested).
+From the repository root:
+
+```sh
+python -m pip install .
+neuroai-research doctor
+# For hybrid inference and local Signal Lab:
+python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install ".[benchmark,lsl]"
+neuroai-research dashboard
+```
+
+Open http://127.0.0.1:8765/ on the same machine. The dashboard's default generates synthetic signals; it does not simulate validated decoding performance. Core package is not currently published to PyPI. Generate a wheel with `python -m build --wheel`; the CI package workflow provides an artifact.
+
+## Train authorized local profiles
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m neuroai.hybrid_benchmark --train-only --workers 3 --torch-threads 3
+```
+
+Creates v0.8 classical JSON and v0.9 hybrid config plus weight-only Torch state dict under excluded local reports directories. The training-only mode does not score E or external rest recordings. The files are not included in the installed package. Match the specific participant's profile to input. No generic zero-calibration command profile is shipped; the exploratory transfer experiment is classification-only.
+
+## SDK
+
+```python
+import numpy as np
+from neuroai.api import InputSpec, ResearchSession
+from neuroai.command_data import CHANNELS, RATE
+
+# Exact channel labels, declared units, sample rows, timestamps in seconds.
+spec = InputSpec(CHANNELS, ("uV",)*17, RATE)
+with ResearchSession.from_profiles(
+    "reports/v0.8.0/local_profiles.json",
+    "reports/v0.9.0", profile_id=1, spec=spec, consent=True
+) as session:
+    # Synthetic example only. A real caller supplies fresh ordered data.
+    samples = np.random.default_rng(1).normal(size=(500, 17))
+    timestamps = np.arange(500) / RATE
+    for result in session.push(samples, timestamps):
+        print(result.virtual_command, result.signal_valid)
+```
+
+`Decision` has end_sample, elapsed_seconds, virtual_command (None if no command), scores (five floats or None), signal_valid, processing_ms. Scores are ordered idle, left, right, feet, tongue. Scores and gate decisions need not agree because the conservative gate uses the classical intent head and the display uses hybrid classification.
+
+InputSpec accepts reordered required electrodes and explicit supported units (uV/mV/V; see UNIT_SCALE). Extra channels may be provided but are not used for decoding. No implicit rate conversion, channel guessing, or identity inference. ResearchSession limits packet size, checks finite samples and strictly increasing timestamps, rolling sample rate across small packets, and gap detection. If a packet is malformed the session closes; it must not silently restart. The input decoder also applies a fixed signal-quality screen, causal confidence smoothing, cooldown and release-to-rearm. A closed session cannot accept further data. The default is the conservative v0.8 gate; `experimental=True` explicitly selects v0.9 gate.
+
+## Recorded replay and optional LSL
+
+```sh
+neuroai-research replay data/bnci2a/A01E.mat --profile 1 --consent --seconds 30
+neuroai-research lsl "exact-source-id" --profile 1 --consent --seconds 30
+```
+
+The CLI returns aggregate-only counts; use --experimental-gate to opt into the previously tested experimental setting. The exact LSL source ID must be explicitly supplied; no automatic selection. LSL requires 250 Hz and declared units/channel labels. The arrival watchdog expires after a second without fresh chunks, and timestamp discontinuity/clock-reset errors stop the reader. Hardware support is only protocol-level; physical headsets have not been validated. Synthetic same-host loopback:
+
+```sh
+python -m neuroai.sdk_loopback
+```
+
+Real replay in local browser:
+
+```sh
+python -m neuroai.dashboard --replay data/bnci2a/A01E.mat --profile 1 --consent-replay
+```
+
+To opt into the v0.9 experimental command gate, add --experimental-gate. The old --preserve-v08-gate parameter is retained for compatibility. The server is local loopback only, rejects non-local Host and Origin, and serves a fixed resource and small action endpoint.
+
+## Development
+
+```sh
+python -m unittest discover -s tests -v
+python -m build --wheel
+```
+
+Benchmark dependencies were pinned in requirements-benchmark.txt; CPU torch 2.8.0 tested. Report raw-data exclusions and all tradeoffs, including failures. Do not commit data, reports, weights, participant traces or private profiles. MIT covers original project code and docs, not the separate dataset or third-party rights.

@@ -2,6 +2,50 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.0.0 — Installable research framework
+
+An MIT-licensed, local-first research package with standardized timestamped EEG input, explicit consent and metadata, fail-closed session handling, virtual decision records, a packaged Signal Lab, CLI, and developer API. The default preserves v0.8's conservative command policy while retaining v0.9's hybrid state classification; the v0.9 experimental gate is opt-in. No physical actuation or clinical claims.
+
+| Metric | v0.9 | v1.0 |
+|---|---:|---:|
+| Five-state mean participant BA | 50.49% | 50.49% |
+| Pre-cue idle command events | 12 (0.48%) | 11 (0.44%) |
+| Unscored transition/artifact commands | 462 | 445 |
+| Active command-window rate | 6.42% | 6.05% |
+| Accuracy among active issued commands | 76.82% | 80.76% |
+| Correct active events | 474 | 470 |
+| Trials with a correct active command | 20.02% | 19.85% |
+| Median first correct delay (conditional) | 2.428 s | 2.440 s |
+| Matched rest events/model-minute | 1.327 | 1.291 |
+| New rest events/model-minute | 1.390 | 1.357 |
+
+| Exploratory condition | Mean participant five-state BA |
+|---|---:|
+| Pooled other eight T participants, zero target T | 29.67% |
+| Pooled + first target T run | 39.44% |
+| Full T hybrid reference (different architecture) | 50.49% |
+
+
+Fixed exploratory leave-one-participant-out source fitting, one target T-run local classifier and 50/50 blend; no target E fitting. Full T hybrid is a different-architecture reference. Prior cohort was used historically; no blind prospective claim. On 100 matched external resting EEG recordings default vs experimental: 1,161 vs 1,194 virtual commands; on 20 newly evaluated records: 244 vs 250. Replay exposure model-minutes are not unique subject-minutes. Precision recovery is achieved by returning to the earlier policy, not a newly improved classifier.
+
+```bash
+python -m pip install .
+neuroai-research doctor
+# To use neural/Signal Lab:
+python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install ".[benchmark,lsl]"
+neuroai-research dashboard
+# Browser: http://127.0.0.1:8765/
+```
+
+- [Developer API, install and hardware protocol guide](docs/API.md)
+- [Benchmark and reproduction](benchmarks/v1.0.0/README.md)
+- [Aggregate metrics](benchmarks/v1.0.0/metrics.json) · [Offline report](benchmarks/v1.0.0/report.html)
+- [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
+- [Wheel build workflow](.github/workflows/package.yml)
+
+The package is installable locally from source/wheel; no PyPI publication. Default dashboard synthetic mode is not evidence of decoding accuracy. LSL and local replay tested; no physical EEG device or safety-critical controller validated. Raw recordings, individual profiles and neural weights are excluded from publishing; dataset and third-party license terms remain separate.
+
 ## v0.9.0 — Compact hybrid model and local Signal Lab
 
 A 1,420-parameter EEGNet-inspired four-class intent head is pooled on T and fine-tuned per person. Separate T-validation choices select 25% neural weight for five-state classification and 0% for emitted commands; the command policy therefore retains the classical intent scores. The benchmark also checks 240 fixed T-validation policy candidates. A v0.8 command-policy fallback is available independently of displayed classification scores.

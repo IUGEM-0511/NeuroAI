@@ -1,0 +1,356 @@
+{
+  "version": "1.0.0",
+  "protocol": "Frozen v0.9 hybrid display scores with v0.8 conservative command policy by default, compared with v0.9 experimental policy using matched historical E. Exploratory leave-one-person-out pooled T fit excludes the target; fixed first-T-run personal blend. E labels score only. Earlier development used this historical dataset, not blind subjects.",
+  "bnci2a": {
+    "v09": {
+      "five_state": {
+        "mean_subject_balanced_accuracy": 0.5049267919616438,
+        "participant_count": 9,
+        "n_windows": 12132,
+        "pooled_accuracy": 0.508737223870755,
+        "pooled_balanced_accuracy": 0.5072585351326051,
+        "confusion_matrix": [
+          [
+            1659,
+            198,
+            274,
+            191,
+            192
+          ],
+          [
+            531,
+            1139,
+            303,
+            245,
+            196
+          ],
+          [
+            576,
+            246,
+            1156,
+            245,
+            177
+          ],
+          [
+            603,
+            146,
+            221,
+            1165,
+            305
+          ],
+          [
+            621,
+            184,
+            188,
+            318,
+            1053
+          ]
+        ],
+        "class_recall": [
+          0.6599045346062052,
+          0.47183098591549294,
+          0.4816666666666667,
+          0.4774590163934426,
+          0.44543147208121825
+        ]
+      },
+      "continuous_windows": 41634,
+      "quality_rejected": 0,
+      "labeled_idle_windows": 2514,
+      "labeled_active_windows": 9618,
+      "unscored_transition_or_artifact_windows": 29502,
+      "idle_command_events": 12,
+      "idle_command_window_rate": 0.00477326968973747,
+      "active_command_events": 617,
+      "active_correct_commands": 474,
+      "active_window_command_rate": 0.06415055105011437,
+      "active_issued_accuracy": 0.7682333873581848,
+      "unscored_command_events": 462,
+      "unscored_command_rate": 0.015659955257270694,
+      "all_command_events": 1091,
+      "eligible_trials": 2368,
+      "trials_with_any_active_command": 617,
+      "trials_with_correct_active_command": 474,
+      "correct_trial_coverage": 0.20016891891891891,
+      "median_first_correct_delay_s": 2.428
+    },
+    "v10": {
+      "five_state": {
+        "mean_subject_balanced_accuracy": 0.5049267919616438,
+        "participant_count": 9,
+        "n_windows": 12132,
+        "pooled_accuracy": 0.508737223870755,
+        "pooled_balanced_accuracy": 0.5072585351326051,
+        "confusion_matrix": [
+          [
+            1659,
+            198,
+            274,
+            191,
+            192
+          ],
+          [
+            531,
+            1139,
+            303,
+            245,
+            196
+          ],
+          [
+            576,
+            246,
+            1156,
+            245,
+            177
+          ],
+          [
+            603,
+            146,
+            221,
+            1165,
+            305
+          ],
+          [
+            621,
+            184,
+            188,
+            318,
+            1053
+          ]
+        ],
+        "class_recall": [
+          0.6599045346062052,
+          0.47183098591549294,
+          0.4816666666666667,
+          0.4774590163934426,
+          0.44543147208121825
+        ]
+      },
+      "continuous_windows": 41634,
+      "quality_rejected": 0,
+      "labeled_idle_windows": 2514,
+      "labeled_active_windows": 9618,
+      "unscored_transition_or_artifact_windows": 29502,
+      "idle_command_events": 11,
+      "idle_command_window_rate": 0.004375497215592681,
+      "active_command_events": 582,
+      "active_correct_commands": 470,
+      "active_window_command_rate": 0.06051154086088584,
+      "active_issued_accuracy": 0.8075601374570447,
+      "unscored_command_events": 445,
+      "unscored_command_rate": 0.015083723137414412,
+      "all_command_events": 1038,
+      "eligible_trials": 2368,
+      "trials_with_any_active_command": 582,
+      "trials_with_correct_active_command": 470,
+      "correct_trial_coverage": 0.19847972972972974,
+      "median_first_correct_delay_s": 2.4400000000000004
+    }
+  },
+  "transfer": {
+    "zero_target_calibration": {
+      "mean_subject_balanced_accuracy": 0.2967222485970594,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.2984668644906034,
+      "pooled_balanced_accuracy": 0.29618918001144373,
+      "confusion_matrix": [
+        [
+          1405,
+          263,
+          418,
+          201,
+          227
+        ],
+        [
+          724,
+          544,
+          581,
+          325,
+          240
+        ],
+        [
+          891,
+          262,
+          766,
+          270,
+          211
+        ],
+        [
+          1002,
+          256,
+          468,
+          432,
+          282
+        ],
+        [
+          794,
+          297,
+          540,
+          259,
+          474
+        ]
+      ],
+      "class_recall": [
+        0.5588703261734288,
+        0.22535211267605634,
+        0.31916666666666665,
+        0.17704918032786884,
+        0.20050761421319796
+      ]
+    },
+    "one_target_T_run": {
+      "mean_subject_balanced_accuracy": 0.394431441457943,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.3973788328387735,
+      "pooled_balanced_accuracy": 0.3951586594250377,
+      "confusion_matrix": [
+        [
+          1647,
+          182,
+          359,
+          138,
+          188
+        ],
+        [
+          652,
+          724,
+          601,
+          257,
+          180
+        ],
+        [
+          784,
+          217,
+          1027,
+          219,
+          153
+        ],
+        [
+          885,
+          199,
+          365,
+          692,
+          299
+        ],
+        [
+          788,
+          190,
+          405,
+          250,
+          731
+        ]
+      ],
+      "class_recall": [
+        0.6551312649164678,
+        0.299917149958575,
+        0.42791666666666667,
+        0.2836065573770492,
+        0.3092216582064298
+      ]
+    },
+    "full_T_hybrid_reference": {
+      "mean_subject_balanced_accuracy": 0.5049267919616438,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.508737223870755,
+      "pooled_balanced_accuracy": 0.5072585351326051,
+      "confusion_matrix": [
+        [
+          1659,
+          198,
+          274,
+          191,
+          192
+        ],
+        [
+          531,
+          1139,
+          303,
+          245,
+          196
+        ],
+        [
+          576,
+          246,
+          1156,
+          245,
+          177
+        ],
+        [
+          603,
+          146,
+          221,
+          1165,
+          305
+        ],
+        [
+          621,
+          184,
+          188,
+          318,
+          1053
+        ]
+      ],
+      "class_recall": [
+        0.6599045346062052,
+        0.47183098591549294,
+        0.4816666666666667,
+        0.4774590163934426,
+        0.44543147208121825
+      ]
+    },
+    "source_participants_per_fold": 8,
+    "target_calibration_runs": 1,
+    "mean_source_labeled_windows": 10590.222222222223,
+    "total_target_first_run_labeled_windows": 2023,
+    "fixed_personal_blend": 0.5
+  },
+  "rest": {
+    "matched_60_109": {
+      "eyes_open": {
+        "recordings": 50,
+        "windows": 53964,
+        "valid": 53829,
+        "model_minutes": 449.70000000000005,
+        "v09_events": 613,
+        "v10_events": 597,
+        "v09_events_per_model_minute": 1.3631309762063597,
+        "v10_events_per_model_minute": 1.3275517011340892
+      },
+      "eyes_closed": {
+        "recordings": 50,
+        "windows": 53982,
+        "valid": 53784,
+        "model_minutes": 449.85,
+        "v09_events": 581,
+        "v10_events": 564,
+        "v09_events_per_model_minute": 1.2915416249861065,
+        "v10_events_per_model_minute": 1.2537512504168056
+      }
+    },
+    "new_50_59": {
+      "eyes_open": {
+        "recordings": 10,
+        "windows": 10782,
+        "valid": 10575,
+        "model_minutes": 89.85,
+        "v09_events": 131,
+        "v10_events": 128,
+        "v09_events_per_model_minute": 1.457985531441291,
+        "v10_events_per_model_minute": 1.424596549805231
+      },
+      "eyes_closed": {
+        "recordings": 10,
+        "windows": 10800,
+        "valid": 10602,
+        "model_minutes": 90.0,
+        "v09_events": 119,
+        "v10_events": 116,
+        "v09_events_per_model_minute": 1.3222222222222222,
+        "v10_events_per_model_minute": 1.288888888888889
+      }
+    }
+  }
+}
