@@ -2,6 +2,66 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.8.0 — Independent activity proxy and dual-stage temporal decoding
+
+Independent binary activity score with causal spectral history;
+four-class active-only temporal Transformer, frozen latent and personal
+motor heads; calibrate worst-group idle/rest constraints, then compare
+single-window, matched two-window confirmation and calibrated two/three
+window policies. No cue information in E inference.
+
+Matched 12,132 original E windows; valid clean/noisy: 12,132/12,132. Historical control hash/counts match; controls not freshly refit. BA is mean participant balanced accuracy. New policies share identical forced classification.
+
+| Noise | Activity AUC (pooled) | Activity BA | Activity idle positive at 0.5 | Activity active positive at 0.5 | Motor BA on labeled active |
+|---|---:|---:|---:|---:|---:|
+| 0 µV | 0.791 | 71.27% | 24.03% | 66.33% | 50.28% |
+| 10 µV | 0.591 | 56.27% | 47.89% | 59.99% | 36.33% |
+
+| Method | Clean BA | 10 µV BA |
+|---|---:|---:|
+| v1.6 combined (historical) | 45.91% | 30.46% |
+| v1.7 personalized fixed (historical) | 45.49% | 30.32% |
+| v1.7 personalized adaptive (historical) | 45.49% | 30.32% |
+| v1.8 dual single | 42.39% | 27.81% |
+| v1.8 matched 2-window confirmation | 42.39% | 27.81% |
+| v1.8 calibrated confirmation | 42.39% | 27.81% |
+
+| Method | Noise | Coverage | Accepted accuracy | Correct / original | Idle as active¹ | Correct active¹ |
+|---|---|---:|---:|---:|---:|---:|
+| v1.6 combined (historical) | 0 µV | 32.22% | 56.87% | 18.32% | 6.28% | 14.83% |
+| v1.6 combined (historical) | 10 µV | 9.17% | 34.89% | 3.20% | 4.61% | 3.35% |
+| v1.7 personalized fixed (historical) | 0 µV | 63.51% | 49.31% | 31.31% | 25.06% | 30.70% |
+| v1.7 personalized fixed (historical) | 10 µV | 19.01% | 30.36% | 5.77% | 15.19% | 6.23% |
+| v1.7 personalized adaptive (historical) | 0 µV | 79.63% | 48.39% | 38.53% | 30.11% | 37.16% |
+| v1.7 personalized adaptive (historical) | 10 µV | 69.17% | 31.15% | 21.55% | 54.34% | 23.14% |
+| v1.8 dual single | 0 µV | 19.38% | 57.46% | 11.14% | 1.31% | 6.18% |
+| v1.8 dual single | 10 µV | 11.97% | 35.06% | 4.20% | 3.82% | 2.50% |
+| v1.8 matched 2-window confirmation | 0 µV | 13.53% | 59.66% | 8.07% | 0.24% | 2.31% |
+| v1.8 matched 2-window confirmation | 10 µV | 7.73% | 34.86% | 2.70% | 0.52% | 0.60% |
+| v1.8 calibrated confirmation | 0 µV | 35.12% | 49.66% | 17.44% | 1.83% | 7.73% |
+| v1.8 calibrated confirmation | 10 µV | 29.37% | 29.69% | 8.72% | 4.10% | 3.03% |
+
+| Method | Open active / all (count) | Closed active / all (count) | Open bouts | Closed bouts |
+|---|---:|---:|---:|---:|
+| v1.6 combined (historical) | 0.0417% (9) | 0.0927% (20) | — | — |
+| v1.7 personalized fixed (historical) | 0.1205% (26) | 0.2131% (46) | — | — |
+| v1.7 personalized adaptive (historical) | 0.5838% (126) | 1.0842% (234) | — | — |
+| v1.8 dual single | 0.0093% (2) | 0.0046% (1) | 2 | 1 |
+| v1.8 matched 2-window confirmation | 0.0000% (0) | 0.0000% (0) | 0 | 0 |
+| v1.8 calibrated confirmation | 0.0371% (8) | 0.0324% (7) | 5 | 5 |
+
+**10 µV findings:** v1.7 adaptive idle-as-active 54.34%, correct-active 23.14%; v1.8 single 3.82%/2.50%, matched dwell 0.52%/0.60%, calibrated dwell 4.10%/3.03% (idle-as-active / correct-active). Conservative calibration constraints are not E guarantees; examine both error and rejected activity before considering use. No test-dependent retuning.
+
+Historical matched-protocol controls, not freshly refit. Idle/active labels
+are cued task proxies, not verified intent. Rest activity and positive
+bouts are not actual command events. No independent prospective cohort,
+real-world measured artifacts, actual headset or clinical validation.
+Previous virtual-command path remains unchanged.
+
+- [Reproducible protocol and full results](benchmarks/v1.8.0/README.md)
+- [Aggregate metrics](benchmarks/v1.8.0/metrics.json) · [Offline report](benchmarks/v1.8.0/report.html)
+- [API](docs/API.md#v18-independent-activity-proxy-and-dual-stage-temporal-decoding) · [Manual workflow](.github/workflows/dual-stage.yml)
+
 ## v1.7.0 — Personalized causal temporal Transformer
 
 Four completed windows, two attention layers, four heads, 48-wide latent.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.8.0 — 2026-12-21
+
+- Independent binary activity proxy with causal spectral history/change features; separately trained four-class active-only temporal Transformer and personalized motor heads.
+- Conservative worst-group T/validation-rest threshold calibration; fixed same-class two-window confirmation plus independently calibrated two/three-window dwell. Gross shift, sparse shift strata and infeasible policies abstain.
+- Matched historical v1.6 and v1.7 control results, stage-specific AUC/balanced accuracy, joint classification/rejection metrics and non-command resting bout counts.
+- Ten new automated tests, aggregate report and reproducible benchmark. Unchanged virtual-command pipeline.
+
 ## 1.7.0 — 2026-12-21
 
 - Four-window causal temporal Transformer, source-only standardization and frozen embeddings, personal spectral-residual heads with grouped calibration-only mixture selection.

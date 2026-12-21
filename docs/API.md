@@ -1,4 +1,4 @@
-# NeuroAI v1.7 developer guide
+# NeuroAI v1.8 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -346,3 +346,45 @@ use completed windows only. No end-to-end response latency has been measured.
 No modifications to the prior conservative virtual-command mode.
 
 **Observed limit:** v1.7 adaptive E idle-as-active reached 54.34% at 10 µV; this path is experimental and must not be promoted into a command policy. Keep v1.6 as the conservative reference.
+
+## v1.8 independent activity proxy and dual-stage temporal decoding
+
+`neuroai.dual_stage` contains classification research primitives, not a
+verified intent detector or command controller. Use authorized recordings
+and the existing 17-channel aligned descriptors and full valid timeline.
+
+- `activity_features(z, valid)` adds causal spectral mean and current-minus-
+  history change features to the aligned current-window descriptor. Invalid
+  windows reset history. `fit_activity(sx, sy, tx, ty, rest)` fits a separate
+  binary detector from labeled T task windows (0 idle proxy / 1–4 imagery)
+  and distinct training-rest background. Source-only scaling; 50/40/10%
+  source/target/rest weight. No motor-class confidence is used as the
+  activity score.
+- `fit_motor_encoder(streams, seed=..., epochs=10)` trains a four-class
+  causal Transformer (same temporal architecture as v1.7) only on
+  labeled source motor windows, while allowing unlabeled past windows
+  as context. It returns the frozen encoder and active supervised
+  embeddings/labels. `motor_features` adds the spectral residual;
+  `fit_motor_heads` trains 75/25 pooled and target-only four-class heads.
+  Choose blend and temperature on trial-disjoint T OOF active scores.
+- `forced_states(a, q)` uses activity score >=0.5 to classify as one
+  of the four motor classes and otherwise returns 0; no abstention.
+- `choose_dual_policy(streams, dwells=(1,))` learns activity threshold,
+  motor-class confidence, nonnegative shift margin, and requested
+  dwell choices. Supply calibration-only full timelines with fields
+  `a`, `q` (four-class score), `strata`, `ok`, `truth`, `group`; the
+  four groups are clean T (0), 10 µV T (1), eyes-open validation-rest (2)
+  and eyes-closed validation-rest (3). Calibration constrains worst
+  supported idle and rest groups (5% and 0.5% respectively); no feasible
+  policy -> abstain. Sparse shifted strata disable shifted acceptance.
+  No guarantee these budgets transfer to independent evaluation.
+- `decode_timeline(a,q,strata,valid,policy)` applies the independent
+  activity/class checks, rejects gross shift, then confirms the same
+  active class on consecutive windows. Call separately per recording.
+  A gap, change of class, idle decision or rejection resets active
+  confirmation. Outputs are window-level state IDs or -1 (abstain);
+  not physical or virtual commands.
+
+See `benchmarks/v1.8.0/README.md` and run
+`python -m neuroai.dual_stage_benchmark --preloaded --workers 3` for the
+ninefold historical comparison. The prior virtual-command path is unchanged.

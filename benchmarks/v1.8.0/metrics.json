@@ -1,0 +1,1137 @@
+{
+  "version": "1.8.0",
+  "participants": 9,
+  "labels": [
+    "idle",
+    "left",
+    "right",
+    "feet",
+    "tongue"
+  ],
+  "noise_sd_uv": [
+    0,
+    10
+  ],
+  "protocol": "Same historical held-person T/E folds, continuous noise seeds, montage, labels, target first T run, rest groups and T augmentation as v1.7. Independent binary activity head + active-only causal Transformer; grouped OOF motor mix/temperature and constrained clean/noisy/rest worst-group threshold search. Full E chronology; no cues used in prediction. Historical v1.6/v1.7 control aggregates copied, not refit. No commands.",
+  "control": {
+    "version": "1.7.0",
+    "source_commit": "55aa90e7371c6f34cc86a49b4ef6bf3e868173fb",
+    "sha256": "6a7546da087ef85c78f2d0c1014921f8a40eb739abfe7a61fadd089e320fd2b1",
+    "fresh_refit": false,
+    "methods": {
+      "v16_combined": "v16_combined",
+      "v17_personal_fixed": "personal_fixed",
+      "v17_personal_adaptive": "personal_adaptive"
+    }
+  },
+  "architecture": {
+    "context": 4,
+    "width": 48,
+    "layers": 2,
+    "heads": 4,
+    "source_epochs": 10
+  },
+  "rest_split": {
+    "train": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "validation": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+    ],
+    "test": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "test_recordings": 40
+  },
+  "budgets": {
+    "idle": 0.05,
+    "rest": 0.005
+  },
+  "personal_weights": {
+    "0.75": 4,
+    "1.0": 2,
+    "0.5": 3
+  },
+  "policies": {
+    "dual_single": {
+      "enabled_folds": 9,
+      "shift_enabled_folds": 7,
+      "dwell_counts": {
+        "1": 9
+      },
+      "mean_activity": 0.8955555555555557,
+      "mean_class_conf": 0.4222222222222222,
+      "mean_shift_margin": 0.011111111111111112,
+      "maximum_calibration_worst_idle": 0.046511627906976744,
+      "maximum_calibration_worst_rest": 0.004807692307692308,
+      "mean_calibration_correct_active": [
+        0.08868019272016313,
+        0.01992710014054136
+      ]
+    },
+    "dual_calibrated_dwell": {
+      "enabled_folds": 9,
+      "shift_enabled_folds": 7,
+      "dwell_counts": {
+        "2": 6,
+        "3": 3
+      },
+      "mean_activity": 0.7055555555555555,
+      "mean_class_conf": 0.3,
+      "mean_shift_margin": 0.01666666666666667,
+      "maximum_calibration_worst_idle": 0.021739130434782608,
+      "maximum_calibration_worst_rest": 0.004807692307692308,
+      "mean_calibration_correct_active": [
+        0.11584093867813,
+        0.028272055532830926
+      ]
+    }
+  },
+  "timings": {
+    "benchmark_wall_seconds": 229.49652727199987,
+    "mean_fit_wall_seconds": 39.57560259666671,
+    "scored_stream_windows": 83268,
+    "score_ms_per_stream_window": 1.6419436724191772
+  },
+  "noise": {
+    "0": {
+      "original_windows": 12132,
+      "quality_valid": 12132,
+      "methods": {
+        "v16_combined": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.45910804300713615,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.46241345202769535,
+            "pooled_balanced_accuracy": 0.46251742152825814,
+            "confusion_matrix": [
+              [
+                1222,
+                217,
+                376,
+                288,
+                411
+              ],
+              [
+                306,
+                953,
+                498,
+                382,
+                275
+              ],
+              [
+                363,
+                282,
+                1173,
+                355,
+                227
+              ],
+              [
+                424,
+                228,
+                236,
+                1053,
+                499
+              ],
+              [
+                371,
+                179,
+                246,
+                359,
+                1209
+              ]
+            ],
+            "class_recall": [
+              0.48607796340493237,
+              0.3947804473902237,
+              0.48875,
+              0.43155737704918035,
+              0.5114213197969543
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 3909,
+            "coverage_all": 0.3222057368941642,
+            "accepted_accuracy": 0.5686876438986953,
+            "correct_fraction_all": 0.18323442136498516,
+            "idle_active_fraction_quality_valid": 0.06284805091487669,
+            "correct_active_fraction_quality_valid": 0.14826367228113954,
+            "class_coverage_quality_valid": [
+              0.37987271280827367,
+              0.28500414250207123,
+              0.32166666666666666,
+              0.28565573770491803,
+              0.3371404399323181
+            ]
+          }
+        },
+        "v17_personal_fixed": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.45486541509856576,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.4568084404879657,
+            "pooled_balanced_accuracy": 0.45730186838441067,
+            "confusion_matrix": [
+              [
+                1117,
+                258,
+                297,
+                355,
+                487
+              ],
+              [
+                280,
+                925,
+                587,
+                340,
+                282
+              ],
+              [
+                274,
+                312,
+                1210,
+                315,
+                289
+              ],
+              [
+                278,
+                254,
+                302,
+                1051,
+                555
+              ],
+              [
+                254,
+                205,
+                309,
+                357,
+                1239
+              ]
+            ],
+            "class_recall": [
+              0.4443118536197295,
+              0.3831814415907208,
+              0.5041666666666667,
+              0.43073770491803276,
+              0.5241116751269036
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 7705,
+            "coverage_all": 0.6350972634355424,
+            "accepted_accuracy": 0.49305645684620375,
+            "correct_fraction_all": 0.3131388064622486,
+            "idle_active_fraction_quality_valid": 0.25059665871121717,
+            "correct_active_fraction_quality_valid": 0.30702848825119566,
+            "class_coverage_quality_valid": [
+              0.5871121718377088,
+              0.6462303231151616,
+              0.6375,
+              0.6504098360655738,
+              0.6565143824027073
+            ]
+          }
+        },
+        "v17_personal_adaptive": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.45486541509856576,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.4568084404879657,
+            "pooled_balanced_accuracy": 0.45730186838441067,
+            "confusion_matrix": [
+              [
+                1117,
+                258,
+                297,
+                355,
+                487
+              ],
+              [
+                280,
+                925,
+                587,
+                340,
+                282
+              ],
+              [
+                274,
+                312,
+                1210,
+                315,
+                289
+              ],
+              [
+                278,
+                254,
+                302,
+                1051,
+                555
+              ],
+              [
+                254,
+                205,
+                309,
+                357,
+                1239
+              ]
+            ],
+            "class_recall": [
+              0.4443118536197295,
+              0.3831814415907208,
+              0.5041666666666667,
+              0.43073770491803276,
+              0.5241116751269036
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 9661,
+            "coverage_all": 0.7963237718430597,
+            "accepted_accuracy": 0.4839043577269434,
+            "correct_fraction_all": 0.38534454335641277,
+            "idle_active_fraction_quality_valid": 0.3011137629276054,
+            "correct_active_fraction_quality_valid": 0.371594926180079,
+            "class_coverage_quality_valid": [
+              0.7390612569610183,
+              0.8305716652858326,
+              0.8033333333333333,
+              0.7975409836065573,
+              0.8138747884940778
+            ]
+          }
+        },
+        "dual_single": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.4239062571295634,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.4280415430267062,
+            "pooled_balanced_accuracy": 0.42521029847343844,
+            "confusion_matrix": [
+              [
+                1910,
+                139,
+                168,
+                142,
+                155
+              ],
+              [
+                740,
+                693,
+                505,
+                267,
+                209
+              ],
+              [
+                765,
+                225,
+                1008,
+                227,
+                175
+              ],
+              [
+                864,
+                220,
+                261,
+                757,
+                338
+              ],
+              [
+                869,
+                143,
+                250,
+                277,
+                825
+              ]
+            ],
+            "class_recall": [
+              0.7597454256165473,
+              0.2870753935376968,
+              0.42,
+              0.31024590163934423,
+              0.3489847715736041
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 2351,
+            "coverage_all": 0.1937850313221233,
+            "accepted_accuracy": 0.5746490854955338,
+            "correct_fraction_all": 0.11135839103198153,
+            "idle_active_fraction_quality_valid": 0.013126491646778043,
+            "correct_active_fraction_quality_valid": 0.061759201497192766,
+            "class_coverage_quality_valid": [
+              0.3142402545743834,
+              0.14747307373653687,
+              0.19166666666666668,
+              0.15245901639344261,
+              0.1577834179357022
+            ]
+          }
+        },
+        "dual_matched_dwell": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.4239062571295634,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.4280415430267062,
+            "pooled_balanced_accuracy": 0.42521029847343844,
+            "confusion_matrix": [
+              [
+                1910,
+                139,
+                168,
+                142,
+                155
+              ],
+              [
+                740,
+                693,
+                505,
+                267,
+                209
+              ],
+              [
+                765,
+                225,
+                1008,
+                227,
+                175
+              ],
+              [
+                864,
+                220,
+                261,
+                757,
+                338
+              ],
+              [
+                869,
+                143,
+                250,
+                277,
+                825
+              ]
+            ],
+            "class_recall": [
+              0.7597454256165473,
+              0.2870753935376968,
+              0.42,
+              0.31024590163934423,
+              0.3489847715736041
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 1641,
+            "coverage_all": 0.13526211671612265,
+            "accepted_accuracy": 0.5965874466788543,
+            "correct_fraction_all": 0.0806956808440488,
+            "idle_active_fraction_quality_valid": 0.002386634844868735,
+            "correct_active_fraction_quality_valid": 0.023081721771678103,
+            "class_coverage_quality_valid": [
+              0.3035003977724741,
+              0.07787903893951947,
+              0.11291666666666667,
+              0.08032786885245902,
+              0.094331641285956
+            ]
+          }
+        },
+        "dual_calibrated_dwell": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.4239062571295634,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.4280415430267062,
+            "pooled_balanced_accuracy": 0.42521029847343844,
+            "confusion_matrix": [
+              [
+                1910,
+                139,
+                168,
+                142,
+                155
+              ],
+              [
+                740,
+                693,
+                505,
+                267,
+                209
+              ],
+              [
+                765,
+                225,
+                1008,
+                227,
+                175
+              ],
+              [
+                864,
+                220,
+                261,
+                757,
+                338
+              ],
+              [
+                869,
+                143,
+                250,
+                277,
+                825
+              ]
+            ],
+            "class_recall": [
+              0.7597454256165473,
+              0.2870753935376968,
+              0.42,
+              0.31024590163934423,
+              0.3489847715736041
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 4261,
+            "coverage_all": 0.3512199142762941,
+            "accepted_accuracy": 0.4965970429476649,
+            "correct_fraction_all": 0.17441477085394,
+            "idle_active_fraction_quality_valid": 0.018297533810660304,
+            "correct_active_fraction_quality_valid": 0.07725098773133708,
+            "class_coverage_quality_valid": [
+              0.5644391408114559,
+              0.28169014084507044,
+              0.31916666666666665,
+              0.2836065573770492,
+              0.29780033840947545
+            ]
+          }
+        }
+      },
+      "stages": {
+        "activity_roc_auc_pooled": 0.79119165983034,
+        "activity_mean_subject_ba": 0.7126847899711763,
+        "activity_idle_positive": 0.24025457438345266,
+        "activity_active_positive": 0.6633395716365149,
+        "motor_mean_subject_ba": 0.502804947284922
+      },
+      "strata_counts": {
+        "-1": 0,
+        "0": 9277,
+        "1": 2855
+      }
+    },
+    "10": {
+      "original_windows": 12132,
+      "quality_valid": 12132,
+      "methods": {
+        "v16_combined": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.3046419056193465,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.3048137157929443,
+            "pooled_balanced_accuracy": 0.30569837602682576,
+            "confusion_matrix": [
+              [
+                580,
+                546,
+                469,
+                435,
+                484
+              ],
+              [
+                358,
+                925,
+                504,
+                286,
+                341
+              ],
+              [
+                375,
+                575,
+                765,
+                340,
+                345
+              ],
+              [
+                362,
+                462,
+                457,
+                623,
+                536
+              ],
+              [
+                359,
+                424,
+                361,
+                415,
+                805
+              ]
+            ],
+            "class_recall": [
+              0.2307080350039777,
+              0.3831814415907208,
+              0.31875,
+              0.255327868852459,
+              0.34052453468697125
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 1112,
+            "coverage_all": 0.09165842400263766,
+            "accepted_accuracy": 0.3489208633093525,
+            "correct_fraction_all": 0.03198153643257501,
+            "idle_active_fraction_quality_valid": 0.046141607000795545,
+            "correct_active_fraction_quality_valid": 0.033478893740902474,
+            "class_coverage_quality_valid": [
+              0.07239459029435164,
+              0.08285004142502071,
+              0.10041666666666667,
+              0.0959016393442623,
+              0.10786802030456853
+            ]
+          }
+        },
+        "v17_personal_fixed": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.3031665743314342,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.3020936366633696,
+            "pooled_balanced_accuracy": 0.30373029456247397,
+            "confusion_matrix": [
+              [
+                393,
+                420,
+                437,
+                546,
+                718
+              ],
+              [
+                148,
+                730,
+                575,
+                546,
+                415
+              ],
+              [
+                155,
+                378,
+                859,
+                553,
+                455
+              ],
+              [
+                191,
+                399,
+                450,
+                753,
+                647
+              ],
+              [
+                173,
+                342,
+                395,
+                524,
+                930
+              ]
+            ],
+            "class_recall": [
+              0.15632458233890215,
+              0.3024026512013256,
+              0.35791666666666666,
+              0.3086065573770492,
+              0.3934010152284264
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 2306,
+            "coverage_all": 0.19007583250906693,
+            "accepted_accuracy": 0.30355594102341715,
+            "correct_fraction_all": 0.057698648203099244,
+            "idle_active_fraction_quality_valid": 0.15194908512330946,
+            "correct_active_fraction_quality_valid": 0.06227906009565398,
+            "class_coverage_quality_valid": [
+              0.19212410501193317,
+              0.15741507870753935,
+              0.17833333333333334,
+              0.1860655737704918,
+              0.23730964467005075
+            ]
+          }
+        },
+        "v17_personal_adaptive": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.3031665743314342,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.3020936366633696,
+            "pooled_balanced_accuracy": 0.30373029456247397,
+            "confusion_matrix": [
+              [
+                393,
+                420,
+                437,
+                546,
+                718
+              ],
+              [
+                148,
+                730,
+                575,
+                546,
+                415
+              ],
+              [
+                155,
+                378,
+                859,
+                553,
+                455
+              ],
+              [
+                191,
+                399,
+                450,
+                753,
+                647
+              ],
+              [
+                173,
+                342,
+                395,
+                524,
+                930
+              ]
+            ],
+            "class_recall": [
+              0.15632458233890215,
+              0.3024026512013256,
+              0.35791666666666666,
+              0.3086065573770492,
+              0.3934010152284264
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 8392,
+            "coverage_all": 0.6917243653148698,
+            "accepted_accuracy": 0.311487130600572,
+            "correct_fraction_all": 0.2154632377184306,
+            "idle_active_fraction_quality_valid": 0.543357199681782,
+            "correct_active_fraction_quality_valid": 0.2314410480349345,
+            "class_coverage_quality_valid": [
+              0.6976929196499603,
+              0.6835128417564209,
+              0.675,
+              0.6913934426229508,
+              0.711082910321489
+            ]
+          }
+        },
+        "dual_single": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.2781028331832617,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.28033300362677216,
+            "pooled_balanced_accuracy": 0.27834994417149905,
+            "confusion_matrix": [
+              [
+                1310,
+                272,
+                247,
+                277,
+                408
+              ],
+              [
+                926,
+                502,
+                335,
+                351,
+                300
+              ],
+              [
+                948,
+                267,
+                551,
+                296,
+                338
+              ],
+              [
+                1013,
+                271,
+                271,
+                452,
+                433
+              ],
+              [
+                961,
+                247,
+                255,
+                315,
+                586
+              ]
+            ],
+            "class_recall": [
+              0.5210819411296739,
+              0.207953603976802,
+              0.22958333333333333,
+              0.18524590163934426,
+              0.2478849407783418
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 1452,
+            "coverage_all": 0.11968348170128586,
+            "accepted_accuracy": 0.35055096418732784,
+            "correct_fraction_all": 0.041955159907682164,
+            "idle_active_fraction_quality_valid": 0.03818615751789976,
+            "correct_active_fraction_quality_valid": 0.024953212726138492,
+            "class_coverage_quality_valid": [
+              0.14518695306284804,
+              0.103976801988401,
+              0.11958333333333333,
+              0.1180327868852459,
+              0.11040609137055837
+            ]
+          }
+        },
+        "dual_matched_dwell": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.2781028331832617,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.28033300362677216,
+            "pooled_balanced_accuracy": 0.27834994417149905,
+            "confusion_matrix": [
+              [
+                1310,
+                272,
+                247,
+                277,
+                408
+              ],
+              [
+                926,
+                502,
+                335,
+                351,
+                300
+              ],
+              [
+                948,
+                267,
+                551,
+                296,
+                338
+              ],
+              [
+                1013,
+                271,
+                271,
+                452,
+                433
+              ],
+              [
+                961,
+                247,
+                255,
+                315,
+                586
+              ]
+            ],
+            "class_recall": [
+              0.5210819411296739,
+              0.207953603976802,
+              0.22958333333333333,
+              0.18524590163934426,
+              0.2478849407783418
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 938,
+            "coverage_all": 0.07731618859215299,
+            "accepted_accuracy": 0.3486140724946695,
+            "correct_fraction_all": 0.02695351137487636,
+            "idle_active_fraction_quality_valid": 0.005171042163882259,
+            "correct_active_fraction_quality_valid": 0.0060303597421501355,
+            "class_coverage_quality_valid": [
+              0.11217183770883055,
+              0.05965202982601491,
+              0.07041666666666667,
+              0.0790983606557377,
+              0.06345177664974619
+            ]
+          }
+        },
+        "dual_calibrated_dwell": {
+          "forced": {
+            "mean_subject_balanced_accuracy": 0.2781028331832617,
+            "participant_count": 9,
+            "n_windows": 12132,
+            "pooled_accuracy": 0.28033300362677216,
+            "pooled_balanced_accuracy": 0.27834994417149905,
+            "confusion_matrix": [
+              [
+                1310,
+                272,
+                247,
+                277,
+                408
+              ],
+              [
+                926,
+                502,
+                335,
+                351,
+                300
+              ],
+              [
+                948,
+                267,
+                551,
+                296,
+                338
+              ],
+              [
+                1013,
+                271,
+                271,
+                452,
+                433
+              ],
+              [
+                961,
+                247,
+                255,
+                315,
+                586
+              ]
+            ],
+            "class_recall": [
+              0.5210819411296739,
+              0.207953603976802,
+              0.22958333333333333,
+              0.18524590163934426,
+              0.2478849407783418
+            ]
+          },
+          "joint": {
+            "quality_valid_windows": 12132,
+            "all_original_windows": 12132,
+            "accepted": 3563,
+            "coverage_all": 0.29368611935377514,
+            "accepted_accuracy": 0.2969407802413696,
+            "correct_fraction_all": 0.08720738542697,
+            "idle_active_fraction_quality_valid": 0.04097056483691328,
+            "correct_active_fraction_quality_valid": 0.03025577043044292,
+            "class_coverage_quality_valid": [
+              0.3460620525059666,
+              0.2659486329743165,
+              0.285,
+              0.29385245901639345,
+              0.2749576988155668
+            ]
+          }
+        }
+      },
+      "stages": {
+        "activity_roc_auc_pooled": 0.5907807523449882,
+        "activity_mean_subject_ba": 0.5627143643241683,
+        "activity_idle_positive": 0.4789180588703262,
+        "activity_active_positive": 0.5999168226242462,
+        "motor_mean_subject_ba": 0.3633252539144409
+      },
+      "strata_counts": {
+        "-1": 0,
+        "0": 3165,
+        "1": 8967
+      }
+    }
+  },
+  "external_rest_test": {
+    "eyes_open": {
+      "model_windows": 21582,
+      "quality_valid": 21510,
+      "methods": {
+        "v16_combined": {
+          "active": 9,
+          "accepted": 920,
+          "forced_active": 12888,
+          "active_fraction_all": 0.0004170141784820684,
+          "coverage_all": 0.042628116022611434,
+          "forced_active_fraction_all": 0.5971643035863219
+        },
+        "v17_personal_fixed": {
+          "active": 26,
+          "accepted": 701,
+          "forced_active": 17678,
+          "active_fraction_all": 0.0012047076267259753,
+          "coverage_all": 0.032480771012881104,
+          "forced_active_fraction_all": 0.8191085163562227
+        },
+        "v17_personal_adaptive": {
+          "active": 126,
+          "accepted": 2885,
+          "forced_active": 17678,
+          "active_fraction_all": 0.005838198498748957,
+          "coverage_all": 0.13367621165786303,
+          "forced_active_fraction_all": 0.8191085163562227
+        },
+        "dual_single": {
+          "active": 2,
+          "accepted": 12732,
+          "forced_active": 349,
+          "active_bouts": 2,
+          "active_fraction_all": 9.266981744045964e-05,
+          "coverage_all": 0.589936057825966,
+          "forced_active_fraction_all": 0.016170883143360206
+        },
+        "dual_matched_dwell": {
+          "active": 0,
+          "accepted": 12730,
+          "forced_active": 349,
+          "active_bouts": 0,
+          "active_fraction_all": 0.0,
+          "coverage_all": 0.5898433880085256,
+          "forced_active_fraction_all": 0.016170883143360206
+        },
+        "dual_calibrated_dwell": {
+          "active": 8,
+          "accepted": 15042,
+          "forced_active": 349,
+          "active_bouts": 5,
+          "active_fraction_all": 0.0003706792697618386,
+          "coverage_all": 0.696969696969697,
+          "forced_active_fraction_all": 0.016170883143360206
+        }
+      }
+    },
+    "eyes_closed": {
+      "model_windows": 21582,
+      "quality_valid": 21402,
+      "methods": {
+        "v16_combined": {
+          "active": 20,
+          "accepted": 471,
+          "forced_active": 15968,
+          "active_fraction_all": 0.0009266981744045964,
+          "coverage_all": 0.021823742007228246,
+          "forced_active_fraction_all": 0.7398758224446298
+        },
+        "v17_personal_fixed": {
+          "active": 46,
+          "accepted": 466,
+          "forced_active": 18120,
+          "active_fraction_all": 0.002131405801130572,
+          "coverage_all": 0.021592067463627098,
+          "forced_active_fraction_all": 0.8395885460105643
+        },
+        "v17_personal_adaptive": {
+          "active": 234,
+          "accepted": 2867,
+          "forced_active": 18120,
+          "active_fraction_all": 0.010842368640533779,
+          "coverage_all": 0.1328421833008989,
+          "forced_active_fraction_all": 0.8395885460105643
+        },
+        "dual_single": {
+          "active": 1,
+          "accepted": 12717,
+          "forced_active": 369,
+          "active_bouts": 1,
+          "active_fraction_all": 4.633490872022982e-05,
+          "coverage_all": 0.5892410341951626,
+          "forced_active_fraction_all": 0.017097581317764805
+        },
+        "dual_matched_dwell": {
+          "active": 0,
+          "accepted": 12716,
+          "forced_active": 369,
+          "active_bouts": 0,
+          "active_fraction_all": 0.0,
+          "coverage_all": 0.5891946992864424,
+          "forced_active_fraction_all": 0.017097581317764805
+        },
+        "dual_calibrated_dwell": {
+          "active": 7,
+          "accepted": 15079,
+          "forced_active": 369,
+          "active_bouts": 5,
+          "active_fraction_all": 0.00032434436104160873,
+          "coverage_all": 0.6986840885923454,
+          "forced_active_fraction_all": 0.017097581317764805
+        }
+      }
+    }
+  }
+}
