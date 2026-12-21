@@ -2,6 +2,36 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.1.0 — Risk-constrained fusion and personal adaptation
+
+Chronological one-run versus three-run personal heads; separate mixture calibration,
+worst-group risk-constrained policy selection and independent audit veto. Compare
+joint fusion/consensus, quality-only and tight-budget policies against frozen
+v2.0 results. Diagnostic pre-audit predictions are not eligible policies.
+The target is improved correct-active recall without increasing idle false activity;
+empirical budgets are not safety guarantees or constraints on every wrong-direction label.
+No changes to the physical or virtual-command pipeline.
+
+| Method | Original idle false / correct active | White idle false / correct active | Mixed idle false / correct active | EOG idle false / correct active |
+|---|---:|---:|---:|---:|
+| v1.9 consistency + dynamic | 1.47%/5.23% | 2.11%/2.06% | 1.31%/1.75% | — |
+| v2.0 fixed fusion | 1.43%/8.86% | 7.20%/7.03% | 2.78%/6.04% | 0.52%/3.86% |
+| v2.0 quality fusion | 1.19%/6.56% | 5.81%/5.17% | 2.70%/4.82% | 0.52%/2.67% |
+| v2.0 quality + dynamic | 2.59%/11.01% | 6.68%/6.14% | 3.90%/6.17% | 1.07%/5.65% |
+| v2.1 one-run risk | 0.95%/5.11% | 1.79%/1.89% | 0.84%/2.05% | 0.52%/2.54% |
+| v2.1 three-run quality only | 0.99%/7.86% | 1.87%/2.22% | 0.84%/2.80% | 0.32%/3.35% |
+| v2.1 three-run risk | 0.60%/4.85% | 1.55%/1.16% | 1.03%/1.71% | 0.16%/1.10% |
+| v2.1 three-run tight | 0.56%/6.61% | 0.88%/1.60% | 0.40%/1.99% | 0.16%/1.81% |
+| v2.1 pre-audit diagnostic | 1.07%/9.80% | 2.90%/3.30% | 1.67%/4.43% | 0.36%/4.03% |
+
+- v2.1 three-run quality only versus historical v2.0 quality fusion: lower/equal idle false rate and improved correct-active rate in Original, Recorded EOG injection; higher idle false rate in no condition; lower/equal idle false without higher recall in White 10 µV, Mixed simulated artifacts.
+- v2.1 three-run risk versus historical v2.0 quality fusion: lower/equal idle false rate and improved correct-active rate in no condition; higher idle false rate in no condition; lower/equal idle false without higher recall in Original, White 10 µV, Mixed simulated artifacts, Recorded EOG injection.
+- v2.1 three-run tight versus historical v2.0 quality fusion: lower/equal idle false rate and improved correct-active rate in Original; higher idle false rate in no condition; lower/equal idle false without higher recall in White 10 µV, Mixed simulated artifacts, Recorded EOG injection.
+
+Strict risk reduced white-noise idle false activity from 5.81% to 0.88%, at the cost of correct-active recall (5.17% to 1.60%). Three-run quality-only improved original and EOG correct-active output while reducing idle false output, but overall accepted errors rose in those conditions. No policy achieved the full no-increased-error-risk goal across all conditions.
+
+[Protocol and full experiment](benchmarks/v2.1.0/README.md) · [Metrics](benchmarks/v2.1.0/metrics.json) · [Offline report](benchmarks/v2.1.0/report.html)
+
 ## v2.0.0 — Multi-expert decoding and quality-aware fusion
 
 Three parallel geometry, filter-bank CSP and causal TCN experts with independent

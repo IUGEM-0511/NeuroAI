@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.0 — 2026-12-21
+
+- Chronological personal adaptation using one or three labeled T-session runs, with separate mixture calibration, gate selection and one-shot independent audit. Source geometry/CSP/TCN experts remain frozen.
+- Joint risk-constrained expert/policy selection with agreement, margin, dynamic activity threshold, gross-shift abstention and causal confirmation. Empirical worst-group idle-window, idle-trial and external-rest recording limits; failed independent audit vetoes active output.
+- Compare a tighter budget, quality-only ablation and pre-audit diagnostic (not an eligible policy). Report active-window and trial-level outcomes, matched historical controls and disjoint rest results.
+- Reproducible full benchmark, offline aggregate report, tests and manual CI. No hardware or SDK command behavior change.
+
 ## 2.0.0 — 2026-12-21
 
 - Three parallel activity/motor experts: aligned Riemannian tangent-space classifier, source-only multiband CSP with binary/one-vs-rest contrasts, and frozen causal multitask TCN.
