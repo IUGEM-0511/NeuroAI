@@ -107,7 +107,8 @@ class FrameworkTests(unittest.TestCase):
     def test_packaged_dashboard(self):
         from importlib.resources import files
         p=files("neuroai").joinpath("resources","signal_lab.html").read_text()
-        self.assertIn("v1.0.0",p)
+        from neuroai import __version__
+        self.assertIn("v"+__version__,p)
         self.assertIn("NeuroAI Signal Lab",p)
 
 if __name__=="__main__":unittest.main()

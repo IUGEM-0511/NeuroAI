@@ -2,6 +2,22 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.1.0 — Cross-person EEG transfer
+
+CPU-only experimental transfer classification: spatial covariance alignment, equal-weight source ensembles and one-run personalization. Nine fixed conditions were evaluated on all nine held-out participants' E sessions (12,132 matched valid labeled windows).
+
+| Calibration protocol | v1.0 baseline BA | v1.1 exploratory result BA | Change |
+|---|---:|---:|---:|
+| No target data (source ensemble) | 29.67% | 30.61% | +0.94 pp |
+| First run unlabeled (aligned pool) | 29.67% (no-target baseline) | 31.30% | +1.63 pp |
+| First run labeled (aligned ensemble + personal) | 39.44% | 42.25% | +2.80 pp |
+
+Comparison is **retrospective**, not a blind new cohort. BA = mean participant balanced accuracy across five states. Nine predeclared methods are reported, including weaker variants; the table highlights the observed best within each target-data regime and is not independent model selection. Unlabeled target calibration still requires target recording, and differs from true zero-target transfer. The old full-T hybrid reference (50.49%) uses a different architecture and more target labels. No new clinical or command-trigger validation; v1.0 command behavior remains intact.
+
+- [Full transfer benchmark and all nine results](benchmarks/v1.1.0/README.md)
+- [Aggregate metrics](benchmarks/v1.1.0/metrics.json) · [Offline report](benchmarks/v1.1.0/report.html)
+- [Local transfer classifier API](docs/API.md#v11-experimental-cross-person-classifier) · [Reproducible manual workflow](.github/workflows/transfer.yml)
+
 ## v1.0.0 — Installable research framework
 
 An MIT-licensed, local-first research package with standardized timestamped EEG input, explicit consent and metadata, fail-closed session handling, virtual decision records, a packaged Signal Lab, CLI, and developer API. The default preserves v0.8's conservative command policy while retaining v0.9's hybrid state classification; the v0.9 experimental gate is opt-in. No physical actuation or clinical claims.

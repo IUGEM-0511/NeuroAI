@@ -1,4 +1,4 @@
-# NeuroAI v1.0 developer guide
+# NeuroAI v1.1 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -79,3 +79,40 @@ python -m build --wheel
 ```
 
 Benchmark dependencies were pinned in requirements-benchmark.txt; CPU torch 2.8.0 tested. Report raw-data exclusions and all tradeoffs, including failures. Do not commit data, reports, weights, participant traces or private profiles. MIT covers original project code and docs, not the separate dataset or third-party rights.
+
+## v1.1 experimental cross-person classifier
+
+The new CPU-only path is deliberately separate from ResearchSession and virtual
+command policies. For authorized local recordings, use the exact 17-channel montage,
+250 Hz and microvolts, 375-sample windows. Provide a separate reference recording
+(at least 30 quality-valid windows) from each source and the target.
+Source labels must cover the five classes; no target evaluation data may enter fitting.
+
+```python
+from neuroai.transfer_model import (
+    windows_to_features, fit_aligned_ensemble, TransferClassifier,
+)
+
+# Collect locally with authority to process each participant's EEG.
+# Each source tuple contains (labeled_windows, labels, reference_windows).
+# Reference windows need no labels.
+source_model = fit_aligned_ensemble([
+    (windows_to_features(w), y, windows_to_features(ref))
+    for w, y, ref in authorized_source_recordings
+])
+decoder = TransferClassifier.calibrate(
+    source_model, target_reference_windows, consent=True,
+    # Optional, both from the target calibration session:
+    # labeled_windows=target_labeled_windows, labels=target_labels,
+)
+scores = decoder.predict(fresh_target_windows)  # N x 5
+```
+
+The optional personal model is blended 50/50 with the aligned source ensemble.
+Use fit_aligned_pool for the pooled alternative.
+These are experimental scores, not calibrated probabilities or commands. The API
+rejects invalid signal windows instead of emitting a prediction. Never adapt the
+reference on evaluation or future data during a benchmark. Source models and
+reference parameters stay in memory; no automatic serialization or upload.
+The caller must enforce distinct source identities and a disjoint target evaluation
+session. No pretrained transfer profile is distributed.

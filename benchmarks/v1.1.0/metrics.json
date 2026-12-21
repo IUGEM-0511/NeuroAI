@@ -1,0 +1,482 @@
+{
+  "version": "1.1.0",
+  "dataset": "BNCI 2014-001 (BCI Competition IV 2a)",
+  "protocol": "Retrospective fixed leave-one-participant-out fitting. Eight source T sessions, target T first run for specified calibration only. No E fitting or alignment. E labels score only. Historical cohort, not an independent prospective trial.",
+  "labels": [
+    "idle",
+    "left",
+    "right",
+    "feet",
+    "tongue"
+  ],
+  "participants": 9,
+  "source_participants_per_fold": 8,
+  "target_reference_runs": 1,
+  "target_labeled_runs_few_shot": 1,
+  "fixed_personal_weight": 0.5,
+  "fixed_combination_weight": 0.5,
+  "total_target_reference_quality_valid_windows": 6939,
+  "total_target_first_run_labeled_windows": 2023,
+  "mean_source_labeled_windows": 10590.222222222223,
+  "methods": {
+    "v10_zero_target": {
+      "mean_subject_balanced_accuracy": 0.2967222485970594,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.2984668644906034,
+      "pooled_balanced_accuracy": 0.29618918001144373,
+      "confusion_matrix": [
+        [
+          1405,
+          263,
+          418,
+          201,
+          227
+        ],
+        [
+          724,
+          544,
+          581,
+          325,
+          240
+        ],
+        [
+          891,
+          262,
+          766,
+          270,
+          211
+        ],
+        [
+          1002,
+          256,
+          468,
+          432,
+          282
+        ],
+        [
+          794,
+          297,
+          540,
+          259,
+          474
+        ]
+      ],
+      "class_recall": [
+        0.5588703261734288,
+        0.22535211267605634,
+        0.31916666666666665,
+        0.17704918032786884,
+        0.20050761421319796
+      ]
+    },
+    "v10_one_labeled_run": {
+      "mean_subject_balanced_accuracy": 0.394431441457943,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.3973788328387735,
+      "pooled_balanced_accuracy": 0.3951586594250377,
+      "confusion_matrix": [
+        [
+          1647,
+          182,
+          359,
+          138,
+          188
+        ],
+        [
+          652,
+          724,
+          601,
+          257,
+          180
+        ],
+        [
+          784,
+          217,
+          1027,
+          219,
+          153
+        ],
+        [
+          885,
+          199,
+          365,
+          692,
+          299
+        ],
+        [
+          788,
+          190,
+          405,
+          250,
+          731
+        ]
+      ],
+      "class_recall": [
+        0.6551312649164678,
+        0.299917149958575,
+        0.42791666666666667,
+        0.2836065573770492,
+        0.3092216582064298
+      ]
+    },
+    "zero_target_source_ensemble": {
+      "mean_subject_balanced_accuracy": 0.3061122234974166,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.31033630069238377,
+      "pooled_balanced_accuracy": 0.30758222764155224,
+      "confusion_matrix": [
+        [
+          1597,
+          272,
+          323,
+          150,
+          172
+        ],
+        [
+          1062,
+          568,
+          459,
+          174,
+          151
+        ],
+        [
+          1126,
+          252,
+          743,
+          147,
+          132
+        ],
+        [
+          1277,
+          292,
+          291,
+          359,
+          221
+        ],
+        [
+          1027,
+          293,
+          336,
+          210,
+          498
+        ]
+      ],
+      "class_recall": [
+        0.6352426412092284,
+        0.23529411764705882,
+        0.3095833333333333,
+        0.1471311475409836,
+        0.21065989847715735
+      ]
+    },
+    "zero_target_pooled_ensemble": {
+      "mean_subject_balanced_accuracy": 0.3000205764368402,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.3022584899439499,
+      "pooled_balanced_accuracy": 0.2997456318127302,
+      "confusion_matrix": [
+        [
+          1486,
+          266,
+          376,
+          185,
+          201
+        ],
+        [
+          850,
+          529,
+          544,
+          287,
+          204
+        ],
+        [
+          990,
+          235,
+          764,
+          227,
+          184
+        ],
+        [
+          1104,
+          232,
+          424,
+          415,
+          265
+        ],
+        [
+          884,
+          285,
+          489,
+          233,
+          473
+        ]
+      ],
+      "class_recall": [
+        0.5910898965791567,
+        0.2191383595691798,
+        0.31833333333333336,
+        0.17008196721311475,
+        0.20008460236886633
+      ]
+    },
+    "unlabeled_run_aligned_pool": {
+      "mean_subject_balanced_accuracy": 0.31301661919425583,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.31627101879327396,
+      "pooled_balanced_accuracy": 0.31334678763093227,
+      "confusion_matrix": [
+        [
+          1634,
+          170,
+          395,
+          180,
+          135
+        ],
+        [
+          990,
+          525,
+          563,
+          202,
+          134
+        ],
+        [
+          1121,
+          252,
+          703,
+          203,
+          121
+        ],
+        [
+          1139,
+          189,
+          423,
+          460,
+          229
+        ],
+        [
+          993,
+          186,
+          446,
+          224,
+          515
+        ]
+      ],
+      "class_recall": [
+        0.6499602227525855,
+        0.21748135874067936,
+        0.29291666666666666,
+        0.1885245901639344,
+        0.21785109983079526
+      ]
+    },
+    "unlabeled_run_aligned_ensemble": {
+      "mean_subject_balanced_accuracy": 0.30619037382064046,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.31140784701615565,
+      "pooled_balanced_accuracy": 0.30746739629715086,
+      "confusion_matrix": [
+        [
+          2016,
+          110,
+          208,
+          45,
+          135
+        ],
+        [
+          1438,
+          522,
+          263,
+          42,
+          149
+        ],
+        [
+          1579,
+          146,
+          504,
+          65,
+          106
+        ],
+        [
+          1683,
+          107,
+          179,
+          163,
+          308
+        ],
+        [
+          1406,
+          88,
+          194,
+          103,
+          573
+        ]
+      ],
+      "class_recall": [
+        0.801909307875895,
+        0.21623860811930407,
+        0.21,
+        0.06680327868852459,
+        0.24238578680203046
+      ]
+    },
+    "one_labeled_run_aligned_pool": {
+      "mean_subject_balanced_accuracy": 0.39724355355188473,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.4014177382129904,
+      "pooled_balanced_accuracy": 0.3987263471031883,
+      "confusion_matrix": [
+        [
+          1810,
+          112,
+          349,
+          115,
+          128
+        ],
+        [
+          779,
+          722,
+          586,
+          171,
+          156
+        ],
+        [
+          943,
+          181,
+          980,
+          172,
+          124
+        ],
+        [
+          1063,
+          124,
+          358,
+          623,
+          272
+        ],
+        [
+          975,
+          94,
+          346,
+          214,
+          735
+        ]
+      ],
+      "class_recall": [
+        0.7199681782020684,
+        0.2990886495443248,
+        0.4083333333333333,
+        0.255327868852459,
+        0.31091370558375636
+      ]
+    },
+    "one_labeled_run_aligned_ensemble": {
+      "mean_subject_balanced_accuracy": 0.42245910743690235,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.4272172766238048,
+      "pooled_balanced_accuracy": 0.42465782159731064,
+      "confusion_matrix": [
+        [
+          1865,
+          100,
+          283,
+          95,
+          171
+        ],
+        [
+          839,
+          742,
+          474,
+          148,
+          211
+        ],
+        [
+          929,
+          187,
+          996,
+          150,
+          138
+        ],
+        [
+          1001,
+          133,
+          243,
+          705,
+          358
+        ],
+        [
+          967,
+          93,
+          253,
+          176,
+          875
+        ]
+      ],
+      "class_recall": [
+        0.7418456642800318,
+        0.30737365368682684,
+        0.415,
+        0.2889344262295082,
+        0.37013536379018613
+      ]
+    },
+    "one_labeled_run_combined": {
+      "mean_subject_balanced_accuracy": 0.422080612382441,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.42556874381800197,
+      "pooled_balanced_accuracy": 0.4232349935339327,
+      "confusion_matrix": [
+        [
+          1787,
+          130,
+          319,
+          100,
+          178
+        ],
+        [
+          734,
+          750,
+          574,
+          183,
+          173
+        ],
+        [
+          868,
+          175,
+          1054,
+          172,
+          131
+        ],
+        [
+          941,
+          160,
+          300,
+          719,
+          320
+        ],
+        [
+          870,
+          113,
+          322,
+          206,
+          853
+        ]
+      ],
+      "class_recall": [
+        0.7108194112967383,
+        0.3106876553438277,
+        0.43916666666666665,
+        0.294672131147541,
+        0.36082910321489003
+      ]
+    }
+  }
+}

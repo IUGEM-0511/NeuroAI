@@ -18,7 +18,7 @@ jobs:
           cd /tmp
           neuroai-research --version
           neuroai-research doctor
-          python -c "from importlib.resources import files; assert 'v1.0.0' in files('neuroai').joinpath('resources','signal_lab.html').read_text()"
+          python -c "from importlib.resources import files; from neuroai import __version__; assert ('v'+__version__) in files('neuroai').joinpath('resources','signal_lab.html').read_text()"
       - uses: actions/upload-artifact@v4
         with:
           name: NeuroAI-wheel

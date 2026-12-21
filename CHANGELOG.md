@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 — 2026-12-21
+
+- Experimental CPU-only cross-person five-state classification with unlabeled covariance and spectral alignment, source ensembles and fixed one-run personalization.
+- Nine matched held-participant-out transfer conditions, including reproductions of the v1.0 zero-target and one-run baselines; aggregate report and manual workflow.
+- Local in-memory transfer classifier API with explicit consent, signal validation and no command outputs.
+- Existing hybrid classification and conservative virtual-command path unchanged; no clinical, hardware or transfer-gate claim.
+- Versioned package and Signal Lab assets, and seven added automated tests.
+
 ## 1.0.0 — 2026-12-21
 
 - Installable Python research package with MIT license and wheel build CI.
