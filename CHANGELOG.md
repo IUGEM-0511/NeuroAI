@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 — 2026-12-21
+
+- EEGNet-inspired CPU temporal/depthwise spatial neural classifier and log-variance pooling.
+- Unlabeled spatial alignment, source pretraining, and fixed first-run fine-tuning; 50/50 classical–neural fusion.
+- Matched ninefold BNCI 2a five-state replay plus separate BNCI 2a-to-2b two-hand transfer with target T calibration.
+- Local consent-gated neural transfer API and aggregate-only report/workflow. Seven additional automated tests.
+- Existing v1.0 conservative virtual command path unchanged; no physical headset, medical, or transfer-gate validation.
+
 ## 1.1.0 — 2026-12-21
 
 - Experimental CPU-only cross-person five-state classification with unlabeled covariance and spectral alignment, source ensembles and fixed one-run personalization.

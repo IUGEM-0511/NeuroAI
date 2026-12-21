@@ -1,4 +1,4 @@
-# NeuroAI v1.1 developer guide
+# NeuroAI v1.2 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -116,3 +116,41 @@ reference on evaluation or future data during a benchmark. Source models and
 reference parameters stay in memory; no automatic serialization or upload.
 The caller must enforce distinct source identities and a disjoint target evaluation
 session. No pretrained transfer profile is distributed.
+
+## v1.2 experimental neural transfer
+
+The optional CPU Torch branch uses learned temporal filters, depthwise spatial
+filters and log-variance pooling. It is EEGNet-inspired, not an exact EEGNet
+implementation. It uses the same 17-channel 250 Hz montage and 375-sample
+microvolt windows as the classical transfer API. All processing is local.
+Use recordings that you are authorized to process, and maintain distinct source
+participants, target calibration and target evaluation sessions.
+
+```python
+from neuroai.neural_transfer import fit_source_model, NeuralTransferClassifier
+
+# Each source tuple is (labeled_windows, labels, unlabeled_reference_windows).
+# All five labels must be represented in the source training data.
+source_model = fit_source_model(authorized_source_recordings, consent=True)
+decoder = NeuralTransferClassifier.calibrate(
+    source_model, target_reference_windows, consent=True,
+    # Optional first-run labeled personalization:
+    # labeled_windows=target_labeled_windows, labels=target_labels,
+)
+scores = decoder.predict(fresh_target_windows)
+```
+
+For the fixed fusion experiment, independently train the v1.1 aligned pooled
+classifier (unlabeled calibration) or aligned source ensemble plus personal
+classifier (labeled calibration) on the same permitted data. For corresponding
+fresh windows, average its five scores with the neural scores:
+
+```python
+combined = 0.5 * classical_decoder.predict(fresh_target_windows) + 0.5 * scores
+```
+
+No pretrained profile is bundled. The API has no command outputs, and its scores
+are not calibrated probabilities. Target reference needs at least 30 signal-valid
+windows; it must not contain evaluation windows. All labels, fitted parameters,
+and source recordings stay local. The 3-channel binary cross-dataset experiment
+is a separate research benchmark, not a supported real-time command mode.

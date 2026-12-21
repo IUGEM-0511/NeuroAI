@@ -2,6 +2,25 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.2.0 — Neural cross-person transfer
+
+EEGNet-inspired neural classifier with learned temporal/depthwise spatial filters, log-variance pooling, fixed unlabeled alignment, one-run fine-tuning, and 50/50 fusion with the v1.1 classical classifiers. All six predeclared methods were evaluated on the same nine participant-held-out BNCI 2a folds and 12,132 valid labeled E windows. The two v1.1 baselines reproduce exactly.
+
+| Target calibration | v1.1 BA | v1.2 neural BA | v1.2 fixed fusion BA |
+|---|---:|---:|---:|
+| One unlabeled task run | 31.30% | **35.99%** | 35.01% |
+| One labeled task run | 42.25% | 38.73% | **43.96%** |
+
+BA = mean participant balanced accuracy across five states. Unlabeled calibration requires target EEG. Neural-only fine-tuning is worse than the corresponding classical baseline; the one-run fusion improved by 1.71 percentage points. These are retrospective exploratory results, not a blind prospective cohort.
+
+Separate three-channel, two-hand 2a-to-2b experiment (2,241 retained E trials): 66.26% mean participant BA using task-selected B T reference, 68.14% using all labeled B T calibration trials. This is a different task, with different calibration access, not comparable to five-state BA. 2b was used historically and is not a newly acquired blind cohort.
+
+Existing conservative virtual-command mode is unchanged; no transfer command, clinical, or physical headset validation.
+
+- [Full benchmark and reproduction](benchmarks/v1.2.0/README.md)
+- [Aggregate metrics](benchmarks/v1.2.0/metrics.json) · [Offline report](benchmarks/v1.2.0/report.html)
+- [Local neural classifier API](docs/API.md#v12-experimental-neural-transfer) · [Manual benchmark workflow](.github/workflows/neural-transfer.yml)
+
 ## v1.1.0 — Cross-person EEG transfer
 
 CPU-only experimental transfer classification: spatial covariance alignment, equal-weight source ensembles and one-run personalization. Nine fixed conditions were evaluated on all nine held-out participants' E sessions (12,132 matched valid labeled windows).
