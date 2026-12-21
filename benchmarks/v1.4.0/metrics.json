@@ -1,0 +1,817 @@
+{
+  "version": "1.4.0",
+  "dataset": "BNCI 2014-001 (BCI Competition IV 2a)",
+  "protocol": "Historical nine held-user-out T/E folds. Source experts/Transformer trained on eight other T sessions; target first T task run for reference and labels. Candidate choice, temperature and threshold from two trial-grouped out-of-fold target calibration passes, then full first-run refit. E scoring only; post-refit confidence approximate, not guaranteed calibration.",
+  "labels": [
+    "idle",
+    "left",
+    "right",
+    "feet",
+    "tongue"
+  ],
+  "participants": 9,
+  "target_reference_windows_total": 6939,
+  "target_labeled_windows_total": 2023,
+  "transformer_epochs": 8,
+  "methods": {
+    "classic50": {
+      "mean_subject_balanced_accuracy": 0.42245910743690235,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.4272172766238048,
+      "pooled_balanced_accuracy": 0.42465782159731064,
+      "confusion_matrix": [
+        [
+          1865,
+          100,
+          283,
+          95,
+          171
+        ],
+        [
+          839,
+          742,
+          474,
+          148,
+          211
+        ],
+        [
+          929,
+          187,
+          996,
+          150,
+          138
+        ],
+        [
+          1001,
+          133,
+          243,
+          705,
+          358
+        ],
+        [
+          967,
+          93,
+          253,
+          176,
+          875
+        ]
+      ],
+      "class_recall": [
+        0.7418456642800318,
+        0.30737365368682684,
+        0.415,
+        0.2889344262295082,
+        0.37013536379018613
+      ]
+    },
+    "adaptive25": {
+      "mean_subject_balanced_accuracy": 0.38478113047732293,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.39119683481701284,
+      "pooled_balanced_accuracy": 0.38780855586071294,
+      "confusion_matrix": [
+        [
+          2002,
+          96,
+          226,
+          54,
+          136
+        ],
+        [
+          1116,
+          677,
+          367,
+          85,
+          169
+        ],
+        [
+          1207,
+          132,
+          833,
+          131,
+          97
+        ],
+        [
+          1323,
+          89,
+          195,
+          518,
+          315
+        ],
+        [
+          1259,
+          67,
+          180,
+          142,
+          716
+        ]
+      ],
+      "class_recall": [
+        0.7963404932378679,
+        0.28044739022369514,
+        0.34708333333333335,
+        0.2122950819672131,
+        0.30287648054145516
+      ]
+    },
+    "adaptive50": {
+      "mean_subject_balanced_accuracy": 0.42995581583244946,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.434882954170788,
+      "pooled_balanced_accuracy": 0.4324135123248906,
+      "confusion_matrix": [
+        [
+          1833,
+          110,
+          285,
+          113,
+          173
+        ],
+        [
+          775,
+          765,
+          487,
+          170,
+          217
+        ],
+        [
+          868,
+          182,
+          1016,
+          194,
+          140
+        ],
+        [
+          910,
+          139,
+          246,
+          784,
+          361
+        ],
+        [
+          935,
+          92,
+          253,
+          206,
+          878
+        ]
+      ],
+      "class_recall": [
+        0.7291169451073986,
+        0.31690140845070425,
+        0.42333333333333334,
+        0.32131147540983607,
+        0.37140439932318103
+      ]
+    },
+    "adaptive75": {
+      "mean_subject_balanced_accuracy": 0.43981387033560326,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.4434553247609627,
+      "pooled_balanced_accuracy": 0.4418080054214051,
+      "confusion_matrix": [
+        [
+          1620,
+          152,
+          353,
+          173,
+          216
+        ],
+        [
+          538,
+          826,
+          568,
+          232,
+          250
+        ],
+        [
+          645,
+          230,
+          1106,
+          239,
+          180
+        ],
+        [
+          713,
+          176,
+          292,
+          882,
+          377
+        ],
+        [
+          736,
+          139,
+          296,
+          247,
+          946
+        ]
+      ],
+      "class_recall": [
+        0.6443914081145584,
+        0.34217067108533555,
+        0.4608333333333333,
+        0.3614754098360656,
+        0.40016920473773265
+      ]
+    },
+    "raw10": {
+      "mean_subject_balanced_accuracy": 0.39531693875645807,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.3977909660402242,
+      "pooled_balanced_accuracy": 0.3975702886881371,
+      "confusion_matrix": [
+        [
+          1077,
+          298,
+          620,
+          308,
+          211
+        ],
+        [
+          317,
+          835,
+          762,
+          326,
+          174
+        ],
+        [
+          398,
+          330,
+          1194,
+          304,
+          174
+        ],
+        [
+          410,
+          270,
+          525,
+          875,
+          360
+        ],
+        [
+          384,
+          229,
+          526,
+          380,
+          845
+        ]
+      ],
+      "class_recall": [
+        0.42840095465393796,
+        0.34589892294946145,
+        0.4975,
+        0.35860655737704916,
+        0.3574450084602369
+      ]
+    },
+    "raw25": {
+      "mean_subject_balanced_accuracy": 0.40827651316414126,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.4108143752060666,
+      "pooled_balanced_accuracy": 0.4104168317137393,
+      "confusion_matrix": [
+        [
+          1142,
+          261,
+          617,
+          297,
+          197
+        ],
+        [
+          334,
+          825,
+          772,
+          327,
+          156
+        ],
+        [
+          398,
+          310,
+          1237,
+          297,
+          158
+        ],
+        [
+          423,
+          241,
+          505,
+          934,
+          337
+        ],
+        [
+          401,
+          217,
+          519,
+          381,
+          846
+        ]
+      ],
+      "class_recall": [
+        0.45425616547334924,
+        0.34175642087821045,
+        0.5154166666666666,
+        0.38278688524590165,
+        0.35786802030456855
+      ]
+    },
+    "transformer": {
+      "mean_subject_balanced_accuracy": 0.35848938578056344,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.3606989779096604,
+      "pooled_balanced_accuracy": 0.3603897885627342,
+      "confusion_matrix": [
+        [
+          1033,
+          419,
+          485,
+          348,
+          229
+        ],
+        [
+          458,
+          892,
+          645,
+          249,
+          170
+        ],
+        [
+          571,
+          382,
+          1008,
+          257,
+          182
+        ],
+        [
+          642,
+          325,
+          477,
+          673,
+          323
+        ],
+        [
+          516,
+          273,
+          404,
+          401,
+          770
+        ]
+      ],
+      "class_recall": [
+        0.4108989657915672,
+        0.36951118475559236,
+        0.42,
+        0.27581967213114755,
+        0.3257191201353638
+      ]
+    },
+    "transformer_mix": {
+      "mean_subject_balanced_accuracy": 0.4309255486136066,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.43496538081107816,
+      "pooled_balanced_accuracy": 0.432939290686207,
+      "confusion_matrix": [
+        [
+          1716,
+          169,
+          328,
+          138,
+          163
+        ],
+        [
+          656,
+          857,
+          550,
+          182,
+          169
+        ],
+        [
+          807,
+          188,
+          1096,
+          195,
+          114
+        ],
+        [
+          903,
+          171,
+          296,
+          741,
+          329
+        ],
+        [
+          832,
+          117,
+          295,
+          253,
+          867
+        ]
+      ],
+      "class_recall": [
+        0.6825775656324582,
+        0.35501242750621376,
+        0.45666666666666667,
+        0.30368852459016393,
+        0.366751269035533
+      ]
+    },
+    "raw_mix": {
+      "mean_subject_balanced_accuracy": 0.4277174875449149,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.4311737553577316,
+      "pooled_balanced_accuracy": 0.43016335431829517,
+      "confusion_matrix": [
+        [
+          1388,
+          220,
+          518,
+          206,
+          182
+        ],
+        [
+          421,
+          860,
+          671,
+          285,
+          177
+        ],
+        [
+          507,
+          271,
+          1210,
+          271,
+          141
+        ],
+        [
+          572,
+          198,
+          431,
+          889,
+          350
+        ],
+        [
+          555,
+          166,
+          429,
+          330,
+          884
+        ]
+      ],
+      "class_recall": [
+        0.5521081941129674,
+        0.35625517812758906,
+        0.5041666666666667,
+        0.364344262295082,
+        0.3739424703891709
+      ]
+    },
+    "triple": {
+      "mean_subject_balanced_accuracy": 0.43039522795445717,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.43397626112759646,
+      "pooled_balanced_accuracy": 0.432758653223747,
+      "confusion_matrix": [
+        [
+          1473,
+          217,
+          455,
+          190,
+          179
+        ],
+        [
+          498,
+          886,
+          633,
+          234,
+          163
+        ],
+        [
+          606,
+          248,
+          1178,
+          233,
+          135
+        ],
+        [
+          692,
+          175,
+          401,
+          831,
+          341
+        ],
+        [
+          613,
+          154,
+          385,
+          315,
+          897
+        ]
+      ],
+      "class_recall": [
+        0.5859188544152745,
+        0.36702568351284176,
+        0.49083333333333334,
+        0.34057377049180326,
+        0.37944162436548223
+      ]
+    },
+    "selected": {
+      "mean_subject_balanced_accuracy": 0.4381717752819344,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.4415595120342895,
+      "pooled_balanced_accuracy": 0.4404205073683973,
+      "confusion_matrix": [
+        [
+          1441,
+          219,
+          504,
+          158,
+          192
+        ],
+        [
+          456,
+          894,
+          646,
+          193,
+          225
+        ],
+        [
+          579,
+          265,
+          1172,
+          202,
+          182
+        ],
+        [
+          594,
+          180,
+          398,
+          936,
+          332
+        ],
+        [
+          577,
+          180,
+          419,
+          274,
+          914
+        ]
+      ],
+      "class_recall": [
+        0.5731901352426412,
+        0.37033968516984256,
+        0.48833333333333334,
+        0.3836065573770492,
+        0.3866328257191201
+      ]
+    }
+  },
+  "selected_counts": {
+    "triple": 3,
+    "adaptive75": 2,
+    "raw_mix": 2,
+    "raw25": 1,
+    "classic50": 1
+  },
+  "threshold_counts": {
+    "0.4": 3,
+    "0.6": 1,
+    "0.2": 2,
+    "0.3": 1,
+    "0.5": 2
+  },
+  "mean_temperature": 1.2247919160027338,
+  "calibration_before": {
+    "ece_10_bins": 0.07695421087471567,
+    "brier": 0.7108643925221947,
+    "nll": 1.4355951088681345
+  },
+  "calibration_after": {
+    "ece_10_bins": 0.08357762119536345,
+    "brier": 0.6895966250152165,
+    "nll": 1.375808455484298
+  },
+  "selected_threshold": {
+    "n": 12132,
+    "accepted": 9700,
+    "coverage": 0.7995384108143752,
+    "accepted_accuracy": 0.46969072164948455,
+    "correct_fraction_all": 0.3755357731618859,
+    "accepted_macro_class_accuracy": 0.46711880077219836,
+    "class_coverage": [
+      0.847255369928401,
+      0.8015741507870754,
+      0.7754166666666666,
+      0.794672131147541,
+      0.7762267343485617
+    ],
+    "mean_participant_coverage": 0.8044818356040208
+  },
+  "fixed_threshold_curve": {
+    "0.0": {
+      "n": 12132,
+      "accepted": 12132,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.4415595120342895,
+      "correct_fraction_all": 0.4415595120342895,
+      "accepted_macro_class_accuracy": 0.4404205073683973,
+      "class_coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "0.3": {
+      "n": 12132,
+      "accepted": 11287,
+      "coverage": 0.9303494889548302,
+      "accepted_accuracy": 0.45707451049880393,
+      "correct_fraction_all": 0.4252390372568414,
+      "accepted_macro_class_accuracy": 0.45518027223677643,
+      "class_coverage": [
+        0.94351630867144,
+        0.9275062137531068,
+        0.9354166666666667,
+        0.9155737704918033,
+        0.9293570219966159
+      ]
+    },
+    "0.4": {
+      "n": 12132,
+      "accepted": 8290,
+      "coverage": 0.6833168480052753,
+      "accepted_accuracy": 0.5173703256936067,
+      "correct_fraction_all": 0.35352786020441807,
+      "accepted_macro_class_accuracy": 0.5134300552172995,
+      "class_coverage": [
+        0.7211614956245028,
+        0.6859983429991715,
+        0.6704166666666667,
+        0.6762295081967213,
+        0.6607445008460237
+      ]
+    },
+    "0.5": {
+      "n": 12132,
+      "accepted": 5778,
+      "coverage": 0.4762611275964392,
+      "accepted_accuracy": 0.5751124956732433,
+      "correct_fraction_all": 0.2739037256841411,
+      "accepted_macro_class_accuracy": 0.567942270554442,
+      "class_coverage": [
+        0.5258552108194113,
+        0.4618889809444905,
+        0.4766666666666667,
+        0.46762295081967215,
+        0.4467005076142132
+      ]
+    },
+    "0.6": {
+      "n": 12132,
+      "accepted": 3800,
+      "coverage": 0.31322123310253874,
+      "accepted_accuracy": 0.6260526315789474,
+      "correct_fraction_all": 0.19609297725024727,
+      "accepted_macro_class_accuracy": 0.609341222698152,
+      "class_coverage": [
+        0.39498806682577564,
+        0.292046396023198,
+        0.29375,
+        0.28852459016393445,
+        0.29314720812182743
+      ]
+    },
+    "0.7": {
+      "n": 12132,
+      "accepted": 2353,
+      "coverage": 0.1939498846027036,
+      "accepted_accuracy": 0.668083297917552,
+      "correct_fraction_all": 0.12957467853610286,
+      "accepted_macro_class_accuracy": 0.6352541033124016,
+      "class_coverage": [
+        0.2859984089101034,
+        0.15824357912178957,
+        0.17375,
+        0.16967213114754098,
+        0.17808798646362098
+      ]
+    },
+    "0.8": {
+      "n": 12132,
+      "accepted": 1286,
+      "coverage": 0.10600065941312233,
+      "accepted_accuracy": 0.7161741835147745,
+      "correct_fraction_all": 0.07591493570722058,
+      "accepted_macro_class_accuracy": 0.6482807600913321,
+      "class_coverage": [
+        0.2016706443914081,
+        0.0695940347970174,
+        0.08,
+        0.08073770491803278,
+        0.09390862944162437
+      ]
+    }
+  },
+  "synthetic_noise_10uv": {
+    "n": 12132,
+    "accepted": 11407,
+    "coverage": 0.9402406857896473,
+    "accepted_accuracy": 0.2245112650127115,
+    "correct_fraction_all": 0.21109462578305307,
+    "accepted_macro_class_accuracy": 0.2205600087733235,
+    "class_coverage": [
+      0.9459029435163087,
+      0.9685169842584921,
+      0.9383333333333334,
+      0.9262295081967213,
+      0.9217428087986463
+    ],
+    "mean_participant_coverage": 0.9424396023779636,
+    "pre_quality_windows": 12132,
+    "forced_classification": {
+      "mean_subject_balanced_accuracy": 0.22305901557209495,
+      "participant_count": 9,
+      "n_windows": 12132,
+      "pooled_accuracy": 0.22172766238048136,
+      "pooled_balanced_accuracy": 0.22192135404656063,
+      "confusion_matrix": [
+        [
+          382,
+          1661,
+          283,
+          82,
+          106
+        ],
+        [
+          354,
+          1704,
+          212,
+          42,
+          102
+        ],
+        [
+          338,
+          1584,
+          346,
+          47,
+          85
+        ],
+        [
+          325,
+          1619,
+          270,
+          116,
+          110
+        ],
+        [
+          325,
+          1531,
+          282,
+          84,
+          142
+        ]
+      ],
+      "class_recall": [
+        0.15194908512330946,
+        0.7058823529411765,
+        0.14416666666666667,
+        0.047540983606557376,
+        0.06006768189509306
+      ]
+    }
+  },
+  "external_rest_stress": {
+    "eyes_open": {
+      "recordings": 10,
+      "model_windows": 10782,
+      "quality_valid": 10575,
+      "accepted": 8437,
+      "forced_active": 7750,
+      "accepted_active": 6097,
+      "accepted_active_fraction_all": 0.5654795028751624,
+      "forced_active_fraction_all": 0.7187905768874049
+    },
+    "eyes_closed": {
+      "recordings": 10,
+      "model_windows": 10800,
+      "quality_valid": 10602,
+      "accepted": 8712,
+      "forced_active": 8658,
+      "accepted_active": 7164,
+      "accepted_active_fraction_all": 0.6633333333333333,
+      "forced_active_fraction_all": 0.8016666666666666
+    }
+  }
+}

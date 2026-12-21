@@ -1,4 +1,4 @@
-# NeuroAI v1.3 developer guide
+# NeuroAI v1.4 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -189,3 +189,40 @@ first-run target labels. Reference recordings need at least 30 valid windows.
 No source EEG, labels or feature vectors are retained as model fields. Learned
 model parameters may still be sensitive; do not publish individual profiles.
 This remains a classification-only research API, not a command or clinical model.
+
+## v1.4 robust transfer and abstention
+
+The CPU optional Torch experiment uses five frequency-band covariance/power
+tokens, a compact Transformer, and classical expert scores. Source experts
+are weighted according to target calibration performance with shrinkage toward
+equal weights. Ten predeclared candidates are compared in **two trial-grouped
+out-of-fold splits of the labeled target first T run**. Temperature and score
+threshold also come from these calibration-only predictions. The full first-run
+model is refitted after selection; temperature/threshold may not remain perfectly
+calibrated after refitting or distribution shift. No E data is used.
+
+```python
+from neuroai.robust_transfer import RobustTransferClassifier
+
+# Each authorized source is (labeled_windows, labels, reference_windows).
+# 17 CHANNELS-ordered electrodes, 250 Hz, 375 samples, microvolts.
+# Target trial IDs are actual trial identifiers, not window indices.
+decoder = RobustTransferClassifier.fit(
+    authorized_source_recordings,
+    target_reference_windows,
+    target_labeled_windows,
+    target_labels,
+    target_trial_ids,
+    consent=True,
+)
+scores, states, accepted = decoder.predict(fresh_target_windows)
+# states = -1 for a rejected window; 0..4 for a predicted state.
+```
+
+The API also requires the separate raw signal-shift guard to accept a window. This guard was added after the confidence-only noise stress revealed overconfident errors; its standalone diagnostic uses only first-run reference thresholds. The combined guarded classification accuracy has not been benchmarked end-to-end. A rejected window is not a command, nor is an accepted prediction a command.
+The API does not drive devices and rejects malformed or poor-quality inputs.
+Maintain a separate evaluation session, and never treat a high score as
+certainty about a person's thoughts or intentions. The existing conservative
+virtual-command policy is unchanged. No physical headset or clinical validation.
+The stress benchmark uses fixed synthetic 10 µV additive noise and historical
+PhysioNet resting EEG; it is not an experiment measuring emotional state.

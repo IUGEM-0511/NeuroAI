@@ -2,6 +2,34 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.4.0 — Robust transfer, confidence and signal-shift rejection
+
+CPU frequency-band token Transformer, shrinkage-weighted source experts, and calibration-only trial-grouped candidate selection. Nine historical held-out-person folds and 12,132 matched valid labeled E windows. The equal classical baseline reproduces v1.1 exactly.
+
+| Five-state method | Mean participant BA |
+|---|---:|
+| v1.1 classical baseline | 42.25% |
+| Historical v1.2 best fixed fusion (not rerun) | 43.96% |
+| v1.4 fixed adaptive source + 75% personal | 43.98% |
+| v1.4 calibration-selected | 43.82% |
+
+No independent selection of the strongest E-scoring fixed candidate. The calibration-selected model has 44.16% forced pooled accuracy. Confidence-only rejection at T-derived thresholds yields 46.97% accepted pooled accuracy at 79.95% coverage, with 37.55% correct-and-accepted among all windows. At a fixed score threshold of 0.8, accepted accuracy is 71.62% but coverage is only 10.60%. These are distinct metrics, not full-window accuracy.
+
+**Critical stress finding:** 10 µV synthetic additive white noise reduces forced BA to 22.31%, yet confidence-only coverage rises to 94.02% (22.45% accepted accuracy). Confidence alone fails to detect this shift. A post-observation standalone raw signal guard fits only first-run reference upper limits on amplitude and spectral ratios:
+
+| Synthetic noise SD | Original quality coverage | Signal guard coverage |
+|---|---:|---:|
+| 0 µV | 100.00% | 76.47% |
+| 5 µV | 100.00% | 58.64% |
+| 10 µV | 100.00% | 25.98% |
+| 15 µV | 100.00% | 16.96% |
+
+The independent guard coverage diagnostic does not measure combined guarded classifier accuracy; it sacrifices some clean windows and is not a guarantee against artifacts. The developer API combines both checks. Historical external resting EEG also shows substantial unwanted-active proxy classifications despite confidence rejection; guard-only coverage is 18.03% eyes open and 23.23% eyes closed. No actual command-event or emotion validation. Both datasets were used historically, and no new independent cohort or physical headset was tested.
+
+- [Protocol, all candidate results, risk/coverage and rest diagnostics](benchmarks/v1.4.0/README.md)
+- [Aggregate metrics](benchmarks/v1.4.0/metrics.json) · [Follow-up guard metrics](benchmarks/v1.4.0/guard_metrics.json) · [Offline report](benchmarks/v1.4.0/report.html)
+- [Local rejection API](docs/API.md#v14-robust-transfer-and-abstention) · [Manual workflow](.github/workflows/robust-transfer.yml)
+
 ## v1.3.0 — Self-supervised descriptor transfer and trial budgets
 
 CPU masked covariance/power descriptor reconstruction, fixed class-balanced source/target weighting, and classical–SSL fusion. Nine matched historical BNCI 2a folds, 12,132 valid labeled E windows, 16 fixed conditions. Source-only self-supervision reconstructs masked descriptor entries, not raw EEG. All target access is confined to the first T run.

@@ -1,0 +1,51 @@
+{
+  "version": "1.4.0",
+  "protocol": "Follow-up diagnostic after observing confidence-only failure on noisy E. Fixed raw amplitude and band-ratio upper limits fitted only on first T reference, no E labels or features in thresholds. 0/5/10/15 \u00b5V synthetic noise on matched E windows; 10 \u00b5V uses same seed as main benchmark. Historical E and rest, no independent prospective validation. Guard-only coverage, NOT combined classification accuracy.",
+  "upper_quantile": 0.995,
+  "noise_levels_uv": {
+    "0": {
+      "windows": 12132,
+      "quality_valid": 12132,
+      "guard_accepted": 9277,
+      "guard_coverage_all": 0.7646719419716452,
+      "quality_coverage_all": 1.0
+    },
+    "5": {
+      "windows": 12132,
+      "quality_valid": 12132,
+      "guard_accepted": 7114,
+      "guard_coverage_all": 0.5863831190240686,
+      "quality_coverage_all": 1.0
+    },
+    "10": {
+      "windows": 12132,
+      "quality_valid": 12132,
+      "guard_accepted": 3152,
+      "guard_coverage_all": 0.25980877019452686,
+      "quality_coverage_all": 1.0
+    },
+    "15": {
+      "windows": 12132,
+      "quality_valid": 12132,
+      "guard_accepted": 2057,
+      "guard_coverage_all": 0.16955159907682163,
+      "quality_coverage_all": 1.0
+    }
+  },
+  "external_rest": {
+    "eyes_open": {
+      "recordings": 10,
+      "model_windows": 10782,
+      "quality_valid": 10575,
+      "guard_accepted": 1944,
+      "guard_coverage_all": 0.18030050083472454
+    },
+    "eyes_closed": {
+      "recordings": 10,
+      "model_windows": 10800,
+      "quality_valid": 10602,
+      "guard_accepted": 2509,
+      "guard_coverage_all": 0.2323148148148148
+    }
+  }
+}

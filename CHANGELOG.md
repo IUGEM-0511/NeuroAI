@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.0 — 2026-12-21
+
+- CPU five-band token Transformer, shrinkage-weighted source experts and trial-grouped calibration-only model selection.
+- Temperature scaling, learned abstention threshold and fixed threshold coverage/accuracy curves; report quality and per-class coverage.
+- Matched ninefold five-state benchmark, seeded synthetic additive noise and historical external resting EEG replay.
+- Follow-up raw signal-shift guard using unlabeled calibration amplitude and spectral ratio limits; standalone diagnostics after confidence-only stress failure.
+- Local classification/rejection API, aggregate report and manual workflow; nine new automated tests.
+- No change to conservative virtual-command policy or clinical/hardware claims.
+
 ## 1.3.0 — 2026-12-21
 
 - CPU masked descriptor autoencoder, fixed source/target weighted adaptation and classical–SSL score fusion.
