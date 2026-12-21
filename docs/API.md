@@ -1,4 +1,4 @@
-# NeuroAI v1.9 developer guide
+# NeuroAI v2.0 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -412,3 +412,29 @@ sparse shifted groups are disabled, and no feasible calibration policy
 disables acceptance. Actual test risk is not guaranteed by calibration.
 See [v1.9 benchmark](../benchmarks/v1.9.0/README.md) for full data protocol.
 No change to the existing virtual-command pipeline.
+
+## v2.0 multi-expert quality-aware research API
+
+`neuroai.expert_fusion.FilterBankCSP.fit(cov, y)` fits five-band
+generalized-eigenvector filters on source-only aligned covariances and
+cue labels (binary idle/active and four active one-vs-rest contrasts).
+`transform(cov)` returns log trace-normalized spatial variances.
+The geometry expert uses existing aligned Riemannian tangent coordinates;
+`fit_tcn(streams, epochs=8)` trains a causal temporal convolutional
+encoder with independent binary activity and four-class active-only
+losses, freezing its features for separate personal heads. Inference
+history resets at invalid windows/recording boundaries; all inputs are
+completed windows, not future samples or explicit cue timing.
+`fit_quality_weights(a, q, severity, y, group, dynamic=...)` accepts
+T-trial-held-out probabilities plus distinct validation-rest predictions
+only: three activity values and three four-class motor score vectors per
+valid window, continuous [0,1] reference-deviation severity, task groups
+0/1/2 and rest groups 3/4 (rest label -1). It fits separate regularized
+simplex mixtures for activity and motor; minimum expert weight .05.
+A quality-aware mixture interpolates low/high severity endpoints and
+falls back to matched global weights if calibration support is sparse.
+`QualityWeights.fuse` returns two fused scores and both per-window weight
+vectors. It does not learn weights from evaluation data, identify emotions,
+or guarantee risk. Classification and rejection use the v1.9 dynamic
+policy; no change to the existing virtual-command pipeline. See the
+[v2.0 benchmark](../benchmarks/v2.0.0/README.md).

@@ -2,6 +2,58 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.0.0 — Multi-expert decoding and quality-aware fusion
+
+Three parallel geometry, filter-bank CSP and causal TCN experts with independent
+activity and four-class motor heads. Equal, learned fixed and continuously
+quality-conditioned mixtures; static and dynamic rejection ablations.
+Original, white and mixed conditions match the historical protocol; new
+held-session recorded EOG waveform injection as an out-of-distribution
+stress test (artificial mixing, not measured EEG artifact ground truth).
+No physical commands or clinical validation.
+
+| Method | Original | White 10 µV | Mixed simulated artifacts | Recorded EOG waveform injection |
+|---|---|---|---|---|
+| v1.6 combined (historical) | 45.91% | 30.46% | — | — |
+| v1.7 fixed (historical) | 45.49% | 30.32% | — | — |
+| v1.7 adaptive (historical) | 45.49% | 30.32% | — | — |
+| v1.8 dual single (historical) | 42.39% | 27.81% | — | — |
+| v1.8 matched dwell (historical) | 42.39% | 27.81% | — | — |
+| v1.8 calibrated dwell (historical) | 42.39% | 27.81% | — | — |
+| v1.9 matched legacy + static | 41.42% | 29.15% | 31.90% | — |
+| v1.9 robust features + static | 40.01% | 29.62% | 31.89% | — |
+| v1.9 consistency + static | 40.00% | 29.73% | 31.78% | — |
+| v1.9 consistency + dynamic | 40.00% | 29.73% | 31.78% | — |
+| v2.0 Riemannian geometry | 40.25% | 27.10% | 30.77% | 33.84% |
+| v2.0 filter-bank CSP | 35.54% | 26.72% | 28.55% | 29.34% |
+| v2.0 causal TCN | 37.80% | 31.08% | 33.95% | 34.20% |
+| v2.0 equal fusion | 42.88% | 31.41% | 34.90% | 34.68% |
+| v2.0 learned fixed fusion | 41.82% | 31.86% | 35.57% | 35.75% |
+| v2.0 quality-aware fusion | 41.72% | 32.05% | 35.52% | 35.45% |
+| v2.0 quality fusion + dynamic gate | 41.72% | 32.05% | 35.52% | 35.45% |
+
+| Method | 10 µV idle as active / correct active | Mixed idle as active / correct active | EOG idle as active / correct active |
+|---|---|---|---|
+| v2.0 Riemannian geometry | 9.82%/5.94% | 6.13%/6.23% | 1.59%/5.92% |
+| v2.0 filter-bank CSP | 1.35%/1.02% | 0.48%/1.30% | 0.12%/1.19% |
+| v2.0 causal TCN | 0.76%/0.91% | 0.84%/1.04% | 0.16%/0.44% |
+| v2.0 equal fusion | 7.76%/6.89% | 3.50%/5.98% | 0.68%/4.01% |
+| v2.0 learned fixed fusion | 7.20%/7.03% | 2.78%/6.04% | 0.52%/3.86% |
+| v2.0 quality-aware fusion | 5.81%/5.17% | 2.70%/4.82% | 0.52%/2.67% |
+| v2.0 quality fusion + dynamic gate | 6.68%/6.14% | 3.90%/6.17% | 1.07%/5.65% |
+
+| Condition | Mean severity | Activity geometry/CSP/TCN | Motor geometry/CSP/TCN |
+|---|---|---|---|
+| Original | 0.367 | 30.6%/12.3%/57.1% | 30.9%/17.9%/51.2% |
+| White 10 µV | 0.884 | 22.9%/9.8%/67.2% | 28.7%/19.8%/51.5% |
+| Mixed simulated artifacts | 0.911 | 22.9%/9.9%/67.3% | 28.6%/19.8%/51.6% |
+| Recorded EOG waveform injection | 0.424 | 29.6%/11.9%/58.6% | 30.8%/17.9%/51.3% |
+
+All three fusions outperform the new individual experts in forced BA across conditions. Quality-aware fusion leads white noise (32.05%), learned fixed leads mixed/EOG and equal leads original among v2.0 candidates. Higher correct-active output also increases white-noise task-idle false activity above calibration budget. No universal winner. Calibration budgets are not test guarantees. Quality fusion and quality + dynamic gate share identical forced classification. Historical controls from v1.9, not refit.
+
+- [Protocol and complete experimental results](benchmarks/v2.0.0/README.md)
+- [Aggregate metrics](benchmarks/v2.0.0/metrics.json) · [Offline report](benchmarks/v2.0.0/report.html)
+
 ## v1.9.0 — Noise-robust activity and dynamic thresholds
 
 Noise-floor corrected multi-band spectral features, causal multiband covariance

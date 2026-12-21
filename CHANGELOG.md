@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0 — 2026-12-21
+
+- Three parallel activity/motor experts: aligned Riemannian tangent-space classifier, source-only multiband CSP with binary/one-vs-rest contrasts, and frozen causal multitask TCN.
+- OOF learned separate activity and motor mixture weights; equal, fixed and continuous quality-conditioned mixtures, sparse-endpoint fallback, plus dynamic threshold ablation. Same T/E and disjoint rest protocol, no E fitting.
+- New held-session EOG-waveform stress condition using a separate eye-motion calibration block artificially mixed into EEG. Real EOG waveform, simulated mixing; not naturally measured artifact ground truth.
+- Thirteen new automated tests, reproducible full experiment, offline report; existing virtual-command pipeline unchanged.
+
 ## 1.9.0 — 2026-12-21
 
 - Noise-floor corrected spectral and multiband log-covariance causal features; source-only paired perturbation regularization of the activity head, with matched legacy and unpenalized feature ablations.
