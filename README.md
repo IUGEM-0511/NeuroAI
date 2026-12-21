@@ -2,6 +2,33 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v1.3.0 — Self-supervised descriptor transfer and trial budgets
+
+CPU masked covariance/power descriptor reconstruction, fixed class-balanced source/target weighting, and classical–SSL fusion. Nine matched historical BNCI 2a folds, 12,132 valid labeled E windows, 16 fixed conditions. Source-only self-supervision reconstructs masked descriptor entries, not raw EEG. All target access is confined to the first T run.
+
+| Target labels | Total trials | Total labeled windows | Traditional BA | Weighted raw BA | Weighted SSL BA | Fixed fusion BA |
+|---|---:|---:|---:|---:|---:|---:|
+| None | 0 | 0 | 31.30% | 34.48% | 34.36% | 33.48% |
+| 2 trials/class | 72 | 374 | 34.66% | 36.58% | 36.37% | 37.76% |
+| 4 trials/class | 144 | 736 | 37.64% | 38.02% | 38.17% | 39.80% |
+| Full first run | 395 | 2,023 | 42.25% | 40.83% | 40.78% | 43.11% |
+
+The 2- and 4-trial-per-imagery-class conditions use 18.5% and 36.4% of the full first-run labeled windows respectively; every condition still uses the complete first-run unlabeled reference. Consequently the saving is labeling effort, not demonstrated shorter EEG recording time. Fixed fusion improves the matched traditional low-label controls, but the SSL head does not consistently beat raw weighted features, and the historical v1.2 best full-run fusion (43.96%) and unlabeled neural (35.99%) remain higher than corresponding v1.3 results. No independent model selection from E.
+
+Separate 2b two-hand evaluation (2,241 retained E trials):
+
+| Separate 2b method | Mean participant BA | Pooled accuracy |
+|---|---:|---:|
+| 2a T source only | 66.56% | 66.40% |
+| 2a T + other 2b T users | 68.23% | 68.23% |
+| Joint source + 4 labels/hand | 62.81% | 62.83% |
+
+Inter-dataset joint training improves the A-only result, while fixed adaptation using only eight target labels degrades the joint classifier. The target B calibration reference uses task/artifact-selected T epochs. Both datasets were used historically, not a blind new cohort. No new command, physical headset, or clinical validation; existing conservative command mode remains unchanged.
+
+- [Full benchmark and reproduction](benchmarks/v1.3.0/README.md)
+- [Aggregate metrics](benchmarks/v1.3.0/metrics.json) · [Offline report](benchmarks/v1.3.0/report.html)
+- [Local low-label classifier API](docs/API.md#v13-sample-efficient-transfer) · [Manual workflow](.github/workflows/sample-efficient.yml)
+
 ## v1.2.0 — Neural cross-person transfer
 
 EEGNet-inspired neural classifier with learned temporal/depthwise spatial filters, log-variance pooling, fixed unlabeled alignment, one-run fine-tuning, and 50/50 fusion with the v1.1 classical classifiers. All six predeclared methods were evaluated on the same nine participant-held-out BNCI 2a folds and 12,132 valid labeled E windows. The two v1.1 baselines reproduce exactly.

@@ -1,4 +1,4 @@
-# NeuroAI v1.2 developer guide
+# NeuroAI v1.3 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -154,3 +154,38 @@ are not calibrated probabilities. Target reference needs at least 30 signal-vali
 windows; it must not contain evaluation windows. All labels, fitted parameters,
 and source recordings stay local. The 3-channel binary cross-dataset experiment
 is a separate research benchmark, not a supported real-time command mode.
+
+## v1.3 sample-efficient transfer
+
+CPU-only optional Torch self-supervised masked **descriptor** reconstruction:
+frequency-band covariance tangent vectors and power descriptors, not raw EEG
+waveform reconstruction. The source encoder learns from signal-valid source
+windows without class labels; a class-balanced, source-scaled logistic head
+then learns supervised classification. Optional target labels receive a fixed
+25% total training weight. Reference fit and model training never use evaluation
+recordings. Keep recordings local and obtain processing authority.
+
+```python
+from neuroai.sample_efficient import SampleEfficientClassifier
+
+# Each authorized source tuple:
+# (labeled_windows, labels, reference_windows, unlabeled_training_windows).
+# Distinct people, exactly 17 channels in CHANNELS order, 250 Hz, 375 samples,
+# microvolts. Drop invalid windows before passing them to the model.
+decoder = SampleEfficientClassifier.fit(
+    authorized_source_recordings, target_reference_windows,
+    # Optional supervised calibration; both or neither:
+    # target_labeled=target_labeled_windows, target_labels=target_labels,
+    consent=True,
+)
+scores = decoder.predict(fresh_target_windows)  # N x 5
+```
+
+For controlled trial-budget experiments use `valid_budget(y, trial_ids, 2, 5)`
+or `valid_budget(y, trial_ids, 4, 5)` only on the target's labeled calibration
+session, never on E data. This selects the earliest eligible complete trials of
+each motor-imagery class and their own idle windows. The model can also use all
+first-run target labels. Reference recordings need at least 30 valid windows.
+No source EEG, labels or feature vectors are retained as model fields. Learned
+model parameters may still be sensitive; do not publish individual profiles.
+This remains a classification-only research API, not a command or clinical model.

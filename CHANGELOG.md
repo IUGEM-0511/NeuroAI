@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 — 2026-12-21
+
+- CPU masked descriptor autoencoder, fixed source/target weighted adaptation and classical–SSL score fusion.
+- Whole-trial label budgets with 0, 2/4 trials per motor-imagery class, and full first-run controls; all methods share held-out E evaluation.
+- Three-channel 2a + 2b joint-source binary transfer experiment with held-out B participants and an eight-trial target-label budget.
+- Local classification API, aggregate report, reproducible manual workflow, and seven additional tests.
+- No new command, headset or clinical validation; prior conservative command path unchanged.
+
 ## 1.2.0 — 2026-12-21
 
 - EEGNet-inspired CPU temporal/depthwise spatial neural classifier and log-variance pooling.
