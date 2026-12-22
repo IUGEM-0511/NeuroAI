@@ -2,6 +2,46 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.7.0 — Cross-dataset hand transfer and class-specific statistical risk
+
+108 real unilateral motor-imagery recordings from 36 new-to-movement
+PhysioNet people (18 train / 12 audit / 6 held test, disjoint from previous
+rest participants). Harmonized 17-channel spectral features, participant-
+and class-balanced source/pooled hand heads, causal source and crossfit
+agreement, strictly additive right recovery anchored to fresh stable v2.6.
+One T5-selected policy; T6 addition audit; simultaneous one-sided exact
+source subject-event bounds at six frozen cutoffs. No physical commands,
+same SDK, no E-based retuning. Source bounds do not certify target safety.
+
+New T5-selected policies: 2/9; after independent addition audit: 1/9; source statistical screen: 0/9. Source training people: 18; independent source audit: 12; external test: 6. The 0/12 exact simultaneous zero-event upper bound is 36.66%; at least 53 independent people with zero events would be needed for the fixed 10% upper-bound screen under exchangeability and this multiplicity correction. Not a guarantee of no increased target risk.
+
+| Condition | Method | Correct all | False idle | Wrong direction | Correct right / true right | False right | Added correct / incorrect |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Original real EEG | v2.6 Stable | 274 | 2 | 32 | 103/2400 | 9 | 0/0 |
+| Original real EEG | Transfer candidate | 501 | 9 | 92 | 330/2400 | 76 | 227/67 |
+| Original real EEG | Transfer empirical | 296 | 2 | 32 | 125/2400 | 9 | 22/0 |
+| Original real EEG | Transfer statistical | 274 | 2 | 32 | 103/2400 | 9 | 0/0 |
+| White 10 µV | v2.6 Stable | 47 | 3 | 9 | 19/2400 | 5 | 0/0 |
+| White 10 µV | Transfer candidate | 124 | 14 | 57 | 96/2400 | 64 | 77/59 |
+| White 10 µV | Transfer empirical | 55 | 3 | 12 | 27/2400 | 8 | 8/3 |
+| White 10 µV | Transfer statistical | 47 | 3 | 9 | 19/2400 | 5 | 0/0 |
+| Mixed noise | v2.6 Stable | 48 | 2 | 12 | 19/2400 | 7 | 0/0 |
+| Mixed noise | Transfer candidate | 200 | 14 | 63 | 171/2400 | 70 | 152/63 |
+| Mixed noise | Transfer empirical | 77 | 3 | 13 | 48/2400 | 9 | 29/2 |
+| Mixed noise | Transfer statistical | 48 | 2 | 12 | 19/2400 | 7 | 0/0 |
+| EOG contamination | v2.6 Stable | 97 | 1 | 15 | 28/2400 | 3 | 0/0 |
+| EOG contamination | Transfer candidate | 255 | 8 | 52 | 186/2400 | 47 | 158/44 |
+| EOG contamination | Transfer empirical | 113 | 1 | 16 | 44/2400 | 4 | 16/1 |
+| EOG contamination | Transfer statistical | 97 | 1 | 15 | 28/2400 | 3 | 0/0 |
+
+- Transfer candidate: positive strict empirical improvement in no condition.
+- Transfer empirical: positive strict empirical improvement in Original real EEG.
+- Transfer statistical: positive strict empirical improvement in no condition.
+
+**Result interpretation:** The independent movement training contributes 7,952 labeled EEG windows from 18 source people (overlapping windows, not independent trials). Empirical transfer adds 22 correct right windows on original BNCI E (103 → 125, +21.36%) and no additional evaluated errors there; however, it adds 3/2/1 incorrect right outputs under white/mixed/EOG contamination and 9/11 false right outputs on held eyes-open/closed rest, despite passing T6 addition audit for one person. Thus it is not an all-condition risk-neutral improvement. The statistical arm falls back exactly to Stable and achieves no incremental recall. On the completely new held PhysioNet test at fixed threshold .70, combining domains reduces false right from 76 (BNCI-only) to 16 but also reduces correct right from 104 to 40 (616 true right). This is a risk/coverage trade-off, not better recall at equal risk. Source audit and E-window outcomes cannot establish deployment safety; transition windows remain unscored. Retain Stable as research reference.
+
+[Protocol and full results](benchmarks/v2.7.0/README.md) · [Metrics](benchmarks/v2.7.0/metrics.json) · [Offline report](benchmarks/v2.7.0/report.html) · [New data provenance](benchmarks/v2.7.0/imagery_manifest.json)
+
 ## v2.6.0 — Group-exclusive cross-fitted correctness and risk/coverage stability
 
 Six other source-donor participants per target, entirely excluding its

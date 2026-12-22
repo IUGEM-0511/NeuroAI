@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.7.0 — 2026-12-22
+
+- Newly download 108 real unilateral hand-imagery EDFs from 36 PhysioNet EEGMMIDB participants; source train S001–018, independent source risk audit S019–030, final external test S031–036, three imagery-only runs/person. Harmonize explicit 17 shared electrodes, 160→250 Hz per complete 1.5 s window and fixed spectral feature extraction.
+- Per-class balanced source, BNCI-only and domain-balanced pooled one-v-rest heads; target personalized pooled head uses own T1–3, other subjects' T1–3 and independent source participants. Crossfit correctness agreement, previous completed window, quality continuity, no conflict rescue or overwrite.
+- Compare fixed exploratory right-only recovery, T5 selected/T6 audited empirical recovery and additional class-conditional simultaneous subject-level source risk upper-bound screen. Retain fresh v2.6 Stable as exact anchor. Missing or insufficient evidence fails closed; no same-subject window independence assumption.
+- New independent held-subject external hand-imagery test, matched four-condition BNCI E replay and real held-out rest, data provenance, regression tests and reproducible workflow. No hardware, physical commands or SDK changes.
+
 ## 2.6.0 — 2026-12-22
 
 - Group-exclusive reciprocal crossfit: train source encoders and donor personal heads without the outer target group; score six donor participants on separate T4–6, plus 20 disjoint additional real rest recordings S050–059 as detector-only negatives.

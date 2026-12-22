@@ -1,4 +1,4 @@
-# NeuroAI v2.6 developer guide
+# NeuroAI v2.7 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -580,3 +580,11 @@ evaluates fixed trust cutoffs on reference-positive E outputs, reports
 coverage/error fractions and worst subject risk among folds with ≥5
 retained outputs. No E threshold selection. No SDK/device path change.
 See [protocol](../benchmarks/v2.6.0/README.md).
+
+## v2.7 offline cross-dataset hand transfer and risk analysis
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m neuroai.transfer_risk_benchmark --workers 3
+```
+
+This downloads the public PhysioNet EEGMMIDB unilateral imagery sessions R04/R08/R12 for 36 people and the existing BNCI/rest references if needed. To reuse verified local files pass `--preloaded`. It produces aggregate JSON and a source/size/SHA-256 manifest in the ignored `reports/v2.7.0/` directory. See [protocol](../benchmarks/v2.7.0/README.md). No saved per-person scores, EEG or weights are uploaded. Fit/class-specific score, audit and additive-only utilities are in `neuroai.transfer_risk`; they are research functions, not a live SDK or physical command profile. The statistical source screen uses independent subject any-event indicators and a multiplicity-corrected one-sided Clopper-Pearson bound; it is not a guarantee of risk under distribution shift.

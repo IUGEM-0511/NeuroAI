@@ -28,7 +28,7 @@ MIX_REST=VALID_REST[:4];GATE_REST=VALID_REST[4:7];AUDIT_REST=VALID_REST[7:]
 METHODS=("one_run_risk","three_run_quality","three_run_risk","three_run_tight","three_run_pre_audit")
 MODEL_BUDGET={m:(1 if m=="one_run_risk" else 3) for m in METHODS}
 
-def prep(cache,s):
+def prep(cache,s,extra_features=False):
     start=perf_counter();streams=[];labeled=[];records=[];rng=np.random.default_rng(17100+s);mixrng=np.random.default_rng(19100+s)
     for run,(_,signal,starts,y,bad) in enumerate(runs(Path(cache)/"bnci2a"/f"A{s:02d}T.mat","a"),1):
         ends,w,ok=full_grid(signal);truth=stream_truth(ends,starts,y,bad);truth[~ok]=-1;clean=pack_raw(w,ok)
@@ -40,6 +40,7 @@ def prep(cache,s):
         raw=(clean,make_perturbed(signal,ends,sd,rng),make_perturbed(signal,ends,0,mixrng,True))
         for g,r in enumerate(raw):
             q=vector(r,ref,guard,rob);q.update(truth=truth,group=g,trial=trial,inside=inside,run=run)
+            if extra_features:q["hand"]=r["spectral"]
             m=truth[q["ok"]]>=0
             labeled.append(dict(geometry=q["geometry"][m],cv=q["cv"][m],y=truth[q["ok"]][m]))
             streams.append({k:q[k] for k in ("tx","ok","truth")})
@@ -55,18 +56,18 @@ def target_features(local,csp,enc):
     for r in local["records"]:
         if r["run"]<=3:
             ok=r["ok"]&r["inside"];ix=ok[r["ok"]]
-            q={k:r[k][ix] for k in ("geometry","cv","tx","strata","severity")}
+            q={k:r[k][ix] for k in ("geometry","cv","tx","strata","severity","hand") if k in r}
             q.update(ok=ok,truth=r["truth"],trial=r["trial"],group=r["group"],run=r["run"])
         else:q=r
         f=feature(q,csp,enc)
-        out.append({k:f[k] for k in (*EXPERTS,"ok","truth","trial","group","run","severity","strata")})
+        out.append({k:f[k] for k in (*EXPERTS,"ok","truth","trial","group","run","severity","strata","hand") if k in f})
     return out
 
 def rest_features(raw,v,csp,enc):
     out=[]
     for r in raw:
         q=feature(v(r),csp,enc);q.update(truth=np.full(len(q["ok"]),-1,int),trial=np.full(len(q["ok"]),-1,int),group=r["eye"]+2)
-        out.append({k:q[k] for k in (*EXPERTS,"ok","truth","trial","group","severity","strata")})
+        out.append({k:q[k] for k in (*EXPERTS,"ok","truth","trial","group","severity","strata","hand") if k in q})
     return out
 
 def fit_personal_calibration(src,ts,rt,mix,budget):

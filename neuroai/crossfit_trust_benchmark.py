@@ -121,21 +121,26 @@ def changes(y,b,d,valid):
     return np.array([np.count_nonzero(removed&(b==y)),np.count_nonzero(removed&(b!=y)),
         np.count_nonzero(added&(d==y)),np.count_nonzero(added&(d!=y))],int)
 
-def fold(cache,rows,s,rt_raw,rm_raw,rg_raw,ra_raw,re_raw,extra_raw,donors,epochs):
+def fold(cache,rows,s,rt_raw,rm_raw,rg_raw,ra_raw,re_raw,extra_raw,donors,epochs,extension=None):
     start=perf_counter();local=next(r for r in rows if r["subject"]==s);others=[r for r in rows if r["subject"]!=s]
     src={k:stack(others,k) for k in ("geometry","cv","y")}
     csp=FilterBankCSP.fit(src["cv"],src["y"]);src["fbcsp"]=csp.transform(src.pop("cv"))
     enc,src["tcn"],sy=fit_tcn([r for p in others for r in p["source"]],seed=20000+s,epochs=epochs)
     if not np.array_equal(sy,src["y"]):raise ValueError("Source row mismatch.")
     print("Source experts trained",s,round(perf_counter()-start,1),flush=True)
-    v=lambda r:vector(r,local["ref"],local["guard"],local["rob"])
+    def v(r):
+        q=vector(r,local["ref"],local["guard"],local["rob"])
+        if extension is not None:q["hand"]=r["spectral"]
+        return q
     rr=rest_features(rt_raw,v,csp,enc);rt={k:np.concatenate([r[k][::4] for r in rr]) for k in EXPERTS}
     ts=target_features(local,csp,enc)
     rm,rg,ra=[rest_features(r,v,csp,enc) for r in (rm_raw,rg_raw,ra_raw)]
     extra=rest_features(extra_raw,v,csp,enc)
     pairs=donor_pairs(s);model,policies=calibrate(src,ts,rt,rm,rg,ra,extra,[donors[p] for p in pairs])
+    ext=extension.calibrate(s,local,others,ts,rg,ra,model,policies) if extension is not None else None
+    methods=(*METHODS,*extension.METHODS) if extension is not None else METHODS
     print("Audited",s,{k:sum(r["selected"] is not None for r in p.values()) for k,p in {**policies["baseline"],**policies["recovery"],**policies["gain"],**policies["cross"]}.items()},round(perf_counter()-start,1),flush=True)
-    by={k:dict(y=[],trust={m:[] for m in DIAGNOSTICS},n=0,methods={m:dict(d=[],conflicts=0,pair_trials=np.zeros((5,4),int),changes=np.zeros(4,int),**{t:0 for t in TRIAL_KEYS}) for m in METHODS}) for k in CONDITIONS}
+    by={k:dict(y=[],trust={m:[] for m in DIAGNOSTICS},n=0,methods={m:dict(d=[],conflicts=0,pair_trials=np.zeros((5,4),int),changes=np.zeros(4,int),**{t:0 for t in TRIAL_KEYS}) for m in methods}) for k in CONDITIONS}
     white=np.random.default_rng(161000+s);mixed=np.random.default_rng(19500+s);erng=np.random.default_rng(20300+s)
     path=Path(cache)/"bnci2a"/f"A{s:02d}E.mat";eog=eog_block(path)
     for _,signal,starts,y,bad in runs(path,"a"):
@@ -145,6 +150,7 @@ def fold(cache,rows,s,rt_raw,rm_raw,rg_raw,ra_raw,re_raw,extra_raw,donors,epochs
         raws=(pack_raw(w0,ok),make_perturbed(signal,ends,10,white),make_perturbed(signal,ends,0,mixed,True),pack_raw(ew,quality(ew)))
         for k,raw in zip(CONDITIONS,raws):
             q=feature(v(raw),csp,enc);z,trust=score(q,model,policies);o=by[k]
+            if extension is not None:z.update(extension.decisions(q,model,policies,z,ext))
             valid=original&q["ok"];o["n"]+=int(original.sum());o["y"].append(truth[valid]);
             for m in DIAGNOSTICS:o["trust"][m].append(trust[m][valid])
             for m,p in z.items():
@@ -152,6 +158,7 @@ def fold(cache,rows,s,rt_raw,rm_raw,rg_raw,ra_raw,re_raw,extra_raw,donors,epochs
                 if (d[q["ok"]][q["strata"]==-1]>=0).any():raise ValueError("Gross shift acceptance.")
                 dst["d"].append(d[valid]);dst["conflicts"]+=p["conflicts"];dst["pair_trials"]+=pair_trials(truth,d,trial,original)
                 if m in VARIANTS:dst["changes"]+=changes(truth,z[REFERENCE]["d"],d,valid)
+                elif extension is not None and m in extension.METHODS:dst["changes"]+=changes(truth,z["stable"]["d"],d,valid)
                 for key,val in trial_counts(truth,d,trial,original).items():dst[key]+=val
     for o in by.values():
         o["y"]=np.concatenate(o["y"]);o["trust"]={m:np.concatenate(a) for m,a in o["trust"].items()}
@@ -160,14 +167,15 @@ def fold(cache,rows,s,rt_raw,rm_raw,rg_raw,ra_raw,re_raw,extra_raw,donors,epochs
     rest={}
     for r in re_raw:
         q=feature(v(r),csp,enc);z,_=score(q,model,policies)
-        o=rest.setdefault(str(r["eye"]),dict(n=0,valid=0,methods={m:dict(active=0,accepted=0,active_bouts=0,recordings_with_active=0,by_class=[0]*4,conflicts=0) for m in METHODS}))
+        if extension is not None:z.update(extension.decisions(q,model,policies,z,ext))
+        o=rest.setdefault(str(r["eye"]),dict(n=0,valid=0,methods={m:dict(active=0,accepted=0,active_bouts=0,recordings_with_active=0,by_class=[0]*4,conflicts=0) for m in methods}))
         o["n"]+=len(q["ok"]);o["valid"]+=int(q["ok"].sum())
         for m,p in z.items():
             d=p["d"];t=o["methods"][m];t["active"]+=int((d>0).sum());t["accepted"]+=int((d>=0).sum());t["active_bouts"]+=int(((d>0)&(d!=np.r_[-1,d[:-1]])).sum());t["recordings_with_active"]+=int((d>0).any());t["conflicts"]+=p["conflicts"]
             t["by_class"]=[a+int((d==c).sum()) for a,c in zip(t["by_class"],CLASSES)]
     print("Scored v2.6",s,round(perf_counter()-start,1),flush=True)
     # Only aggregate policy tiers/risk statistics are written, not individual EEG or parameters.
-    return by,rest,dict(policies=policies,n_train=model["n_train"],detector_n=model["detector"]["n"],detector_counts=model["detector"]["counts"],cross_counts=model["cross"]["block_counts"],hard_negatives=model["cross"]["right_hard_negatives"],wall_seconds=perf_counter()-start)
+    return by,rest,dict(policies=policies,n_train=model["n_train"],detector_n=model["detector"]["n"],detector_counts=model["detector"]["counts"],cross_counts=model["cross"]["block_counts"],hard_negatives=model["cross"]["right_hard_negatives"],wall_seconds=perf_counter()-start,extension=extension.summary(ext) if extension is not None else None)
 
 def approved_summary(rows):
     def negatives(c):
