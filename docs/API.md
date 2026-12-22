@@ -1,4 +1,4 @@
-# NeuroAI v2.4 developer guide
+# NeuroAI v2.5 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -498,3 +498,42 @@ observed incremental error in finite calibration/audit samples does
 not establish a prospective zero-error guarantee. The same T/E
 cohort is reused; no new hardware or SDK virtual command path.
 See [protocol](../benchmarks/v2.4.0/README.md).
+
+## v2.5 independent candidate correctness scoring and category-level net gain (offline research)
+
+`neuroai.trust_gain.fit_detector(records)` accepts chronological pairs of
+raw frozen-head predictions (`a`, `p`, `l` of shapes valid×3,
+valid×3×4, valid×3×4) and labeled quality records exclusively from T4 and
+mixture-rest; personal heads were fit on T1–3. The detector does not use
+the T4-fitted fusion/motor temperature, nor T5/T6/E labels. Fit separate
+L2-regularized balanced logistic models for the four candidate classes
+on raw expert activity, class probability, rival margins, joint scores,
+severity and trailing causal evidence from the previous two complete
+windows. Retain one row every three full-window strides in training,
+not a claim of independent trials. Sparse classes have no fitted model.
+`trust_scores(detector, raw, record)` returns full-chronology candidate
+scores and raw expert support counts; balanced scores are confidence
+rankings, not calibrated probabilities of correct intent. No future
+samples. History resets on invalid/gross/stratum and record boundaries.
+
+`reference(p, base, rescue, audited)` reproduces v2.4 separated
+spatial/time evidence decisions and original occupied/conflict mask.
+`select_policies(p, base, occupied, score, support)` compares veto-only,
+additive rescue and joint net-gain policies on T5 primary reference
+outputs, using three frozen gate-ranked distinct masks per class at most.
+Each policy checks exact wrong output counts for every true/emitted
+pair, condition and quality stratum; no new wrong trial identities for
+each exact pair (idle and active states may share a trial), no higher
+rest counts in any recording/stratum, and nonnegative correct gains
+per condition. Rank worst-condition gain, total gain, reduced errors and
+fewer altered labels. `audit_policies` checks unchanged candidates against
+the actual approved v2.4 reference on independent T6, first passing or
+unchanged; no search after T5. `decisions` may suppress a reference
+positive but cannot relabel it or resolve conflicts. Only originally
+unoccupied windows can be rescued; only the detector's top candidate
+with sufficient expert support and supported stratum is eligible.
+
+Same data cohort and overlapping windows, same audit evaluates a finite
+family; zero observed incremental risk on T5/T6 does not establish
+prospective safety, especially under drift. No physical or existing
+virtual command integration. See [protocol](../benchmarks/v2.5.0/README.md).

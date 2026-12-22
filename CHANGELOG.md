@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.5.0 — 2026-12-22
+
+- Separate candidate correctness detector: balanced class-specific regularized logistic regression trained on raw frozen expert scores from T4 and mixture-rest, causal history with boundary reset.
+- Category-level net gain: exact true/output error-cell protection by condition and quality stratum, no new wrong trial identities per pair, no rest increase per recording/stratum, and nonnegative correct counts per condition in T5 and T6.
+- Compare veto-only, additive and joint net-gain policies anchored to fresh v2.4 separated evidence reference; freeze up to three gate-ranked alternatives per class; first audit pass or unchanged. No relabel or conflict rescue.
+- Exact window, trial, per-pair and external-rest risk comparisons; independent E trust ranking discrimination and recovery/removal accounting. Full regression tests, report and reproducible manual workflow. No hardware or SDK command path changes.
+
 ## 2.4.0 — 2026-12-22
 
 - Additive recovery anchored to the frozen uniform v2.2 baseline: never overwrite an approved label or resolve a baseline conflict.

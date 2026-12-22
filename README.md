@@ -2,6 +2,36 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.5.0 — Independent error detection and class-level empirical net gain
+
+Separate class-specific correctness model trained on raw frozen expert
+scores from T4; compare veto-only, additive recovery and net gain vs
+fresh v2.4 separated evidence reference. Require no incremental error
+counts per true/emitted pair, condition and quality stratum, no new
+wrong trial identities per pair, no rest increase per recording/stratum
+and nonnegative correct gain per condition on T5 and T6. Frozen class
+candidates or unchanged reference. No relabel, E tuning or SDK changes.
+
+| Method | Original idle false / wrong / correct | White idle false / wrong / correct | Mixed idle false / wrong / correct | EOG idle false / wrong / correct |
+|---|---:|---:|---:|---:|
+| Separated spatial/time rescue | 0.08%/0.33%/2.74% | 0.12%/0.09%/0.42% | 0.04%/0.12%/0.46% | 0.04%/0.16%/1.01% |
+| Trust veto only | 0.08%/0.33%/2.74% | 0.12%/0.09%/0.42% | 0.04%/0.12%/0.46% | 0.04%/0.16%/1.01% |
+| Trust additive recovery | 0.08%/0.34%/2.79% | 0.16%/0.11%/0.48% | 0.04%/0.14%/0.49% | 0.04%/0.18%/1.02% |
+| Trust net gain | 0.08%/0.34%/2.79% | 0.16%/0.11%/0.48% | 0.04%/0.14%/0.49% | 0.04%/0.18%/1.02% |
+
+Idle false denominator: valid idle; wrong and correct: valid active.
+
+- **Trust veto only:** strict task improvement (more correct windows, no exact wrong-pair window/trial or pooled false/wrong trial count increase) in no condition. Each rest emitted-class count no higher in both eye conditions: True. Audit-approved participant-class pairs: 0/36.
+- **Trust additive recovery:** strict task improvement (more correct windows, no exact wrong-pair window/trial or pooled false/wrong trial count increase) in no condition. Each rest emitted-class count no higher in both eye conditions: True. Audit-approved participant-class pairs: 1/36.
+- **Trust net gain:** strict task improvement (more correct windows, no exact wrong-pair window/trial or pooled false/wrong trial count increase) in no condition. Each rest emitted-class count no higher in both eye conditions: True. Audit-approved participant-class pairs: 1/36.
+
+All five fresh v2.4 controls reproduced their historical entire confusion matrices and task-trial outcomes. The E diagnostics are descriptive, not confidence bounds or proof of prospective safety. Gates were not selected using E.
+
+
+The correctness detector ranked reference positives with AUROC 0.7625–0.9266 across the four E conditions, but only one of 36 participant/class pairs received audit approval in each recovery arm (the same pair). The veto-only arm stayed unchanged. Additive and net-gain arms produced identical E outcomes: +4/+6/+3/+1 correct windows and +1/+3/+1/+2 negative windows (idle plus wrong direction) in original/white/mixed/EOG, respectively. Every new erroneous output was right-hand; all arms retained zero external-rest positives. No strict risk-preserving net-gain improvement was demonstrated. Retain v2.4 as the research reference; v2.5 is an offline experimental method, not a recommended replacement or a safety guarantee.
+
+[Full protocol and results](benchmarks/v2.5.0/README.md) · [Metrics](benchmarks/v2.5.0/metrics.json) · [Offline report](benchmarks/v2.5.0/report.html)
+
 ## v2.4.0 — Category risk protection and independent evidence verification
 
 An additive recovery channel cannot overwrite the audited uniform v2.2
