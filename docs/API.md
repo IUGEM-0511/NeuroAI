@@ -1,4 +1,4 @@
-# NeuroAI v2.5 developer guide
+# NeuroAI v2.6 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -537,3 +537,46 @@ Same data cohort and overlapping windows, same audit evaluates a finite
 family; zero observed incremental risk on T5/T6 does not establish
 prospective safety, especially under drift. No physical or existing
 virtual command integration. See [protocol](../benchmarks/v2.5.0/README.md).
+
+## v2.6 grouped cross-fitted error detection and risk/coverage stability (offline research)
+
+`neuroai.crossfit_trust.donor_pairs(subject)` identifies two reciprocal
+source/donor groups of three BCI IV 2a participants, excluding the target's
+entire three-person group. Source encoders use only their own group; a
+donor's personal heads use that donor's T1–3 and source features, and the
+detector consumes that donor's T4–6 raw head scores. Thus six other
+participants per outer target contribute out-of-sample detector examples;
+the target group is absent from both crossfit encoder training and donor
+head training/scoring. Group-source models are deliberately smaller than
+the eight-person outer model; transfer mismatch is possible.
+
+`training_rows(records)` extracts causal raw expert features, labels and
+expert support, taking one of every three full timeline windows. Additional
+real rest S050–059 (20 EDFs, eyes open/closed), disjoint from all previous
+rest splits, contributes detector-only negative examples; not used by
+outer or inner expert heads, gate, audit or test. Rest is a background
+proxy, not verified absence of intention. `fit_crossfit(donor1, donor2,
+local, extra)` fits pooled class-specific regularized logistic models
+with fixed block weights .35/.35/.20/.10 and two separate group models.
+Right-hand specialist balances each negative true state within each
+block and triples weight for negatives with at least one active agreeing
+expert (normalized within negative state). Scores are rankings, not
+calibrated probabilities. `trust_views` returns pooled, right-specific
+guarded and all-class stable score/support/eligibility views. Right-hand
+score can only be lowered by specialist; right-hand rescue requires
+two-group winner agreement, same previous completed winner and quality
+stratum, two active agreeing experts, and margin ≥.05. Stable rescues
+extend group/previous-window and two-expert checks to all classes.
+
+`select_policies` uses T5 only, fixed thresholds plus T5 eligible-score
+quantiles, up to three frozen gate-ranked candidates per class. Existing
+v2.5 exact wrong-pair/condition/quality, wrong trial identity, rest and
+correct-gain constraints remain. Right guard for right outputs and
+stable all classes additionally require positive net correct gain in at
+least two conditions and new correct windows in at least two distinct
+trials in one condition. T6 first passing fixed candidate or reference;
+no relabel or conflict resolution. `coverage_curve` descriptively
+evaluates fixed trust cutoffs on reference-positive E outputs, reports
+coverage/error fractions and worst subject risk among folds with ≥5
+retained outputs. No E threshold selection. No SDK/device path change.
+See [protocol](../benchmarks/v2.6.0/README.md).

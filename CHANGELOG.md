@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.6.0 — 2026-12-22
+
+- Group-exclusive reciprocal crossfit: train source encoders and donor personal heads without the outer target group; score six donor participants on separate T4–6, plus 20 disjoint additional real rest recordings S050–059 as detector-only negatives.
+- Group-balanced pooled correctness score and two group models; right-hand hard-negative specialist with true-class balancing, group agreement, causal temporal support, two-expert support and score margin.
+- Gate-only score quantiles, strict existing risk-pair/identity/rest constraints, two-condition and two-trial stability support. Compare pooled, right-specific and all-class stable variants with all eight fresh prior controls. Fixed-cutoff risk/coverage and right-hand-specific held-E diagnostics, per-fold support and worst risk.
+- New regression tests, aggregate-only results, offline report and manual reproducible workflow; no actual hardware or existing virtual command path changes.
+
 ## 2.5.0 — 2026-12-22
 
 - Separate candidate correctness detector: balanced class-specific regularized logistic regression trained on raw frozen expert scores from T4 and mixture-rest, causal history with boundary reset.

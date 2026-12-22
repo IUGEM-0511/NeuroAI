@@ -2,6 +2,39 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.6.0 — Group-exclusive cross-fitted correctness and risk/coverage stability
+
+Six other source-donor participants per target, entirely excluding its
+three-person group; extra independent 20 real detector-rest recordings.
+Group-weighted pooled correctness rankings, right-hand hard-negative
+specialist, group/causal agreement, T5 score quantiles and separate T6
+audit. Stability gate requires correct benefit in two conditions and
+new correct windows in two distinct trials within one condition (right
+for right-guard, all classes for stable); existing directional, trial
+identity and rest risk protection unchanged. No physical or SDK commands.
+
+Mean detector training rows per target: 532.1 local v2.5 vs 5138.9 v2.6 (3878.7 donor, 532.1 local, 728.1 additional rest); not independent physical trials. New rest manifest records 20 real files.
+
+| Method | Original idle false / wrong / correct | White idle false / wrong / correct | Mixed idle false / wrong / correct | EOG idle false / wrong / correct |
+|---|---:|---:|---:|---:|
+| Separated spatial/time rescue | 0.08%/0.33%/2.74% | 0.12%/0.09%/0.42% | 0.04%/0.12%/0.46% | 0.04%/0.16%/1.01% |
+| Trust net gain | 0.08%/0.34%/2.79% | 0.16%/0.11%/0.48% | 0.04%/0.14%/0.49% | 0.04%/0.18%/1.02% |
+| Group crossfit pooled | 0.08%/0.40%/3.39% | 0.20%/0.12%/0.64% | 0.08%/0.20%/0.66% | 0.04%/0.19%/1.32% |
+| Right-hand specialist guard | 0.08%/0.38%/3.30% | 0.12%/0.09%/0.56% | 0.08%/0.15%/0.58% | 0.04%/0.18%/1.27% |
+| All-class stability guard | 0.08%/0.33%/2.85% | 0.12%/0.09%/0.49% | 0.08%/0.12%/0.50% | 0.04%/0.16%/1.01% |
+
+Idle false denominator: valid idle; wrong and correct: valid active.
+
+- **Group crossfit pooled:** strict task improvement (more correct windows, no increased exact wrong-pair window/trial or pooled false/wrong trial counts) in no condition. Each held-rest emitted-class count no higher in both eye conditions: True. Audit-approved participant-class pairs: 3/36.
+- **Right-hand specialist guard:** strict task improvement (more correct windows, no increased exact wrong-pair window/trial or pooled false/wrong trial counts) in White 10 µV. Each held-rest emitted-class count no higher in both eye conditions: True. Audit-approved participant-class pairs: 2/36.
+- **All-class stability guard:** strict task improvement (more correct windows, no increased exact wrong-pair window/trial or pooled false/wrong trial counts) in Original, White 10 µV. Each held-rest emitted-class count no higher in both eye conditions: True. Audit-approved participant-class pairs: 1/36.
+
+All eight fresh prior controls reproduced historical complete confusion matrices and trial outcomes, including wrong pair trials. No E-based threshold selection, statistical bounds or safety guarantee.
+
+**Interpretation:** The stable arm adds 10 correct windows (264 → 274) on original data and 7 (40 → 47) with white noise, without increased protected error counts, but adds one false idle activation under mixed noise. The right-guard arm holds false right outputs at the reference counts in all four conditions, yet adds no correct right-hand windows; wrong directions on true right-hand windows increase under original and EOG conditions. No new arm meets the all-condition risk-neutral improvement objective. Cross-fitted correctness discrimination improves overall AUROC in all four conditions (right subset improves in three), but this does not establish calibrated or uniform subject-level risk.
+
+[Full protocol and results](benchmarks/v2.6.0/README.md) · [Metrics](benchmarks/v2.6.0/metrics.json) · [Offline report](benchmarks/v2.6.0/report.html) · [New data provenance](benchmarks/v2.6.0/extra_rest_manifest.json)
+
 ## v2.5.0 — Independent error detection and class-level empirical net gain
 
 Separate class-specific correctness model trained on raw frozen expert
