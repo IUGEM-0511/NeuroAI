@@ -2,6 +2,36 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.4.0 — Category risk protection and independent evidence verification
+
+An additive recovery channel cannot overwrite the audited uniform v2.2
+output or resolve its conflicts. Require zero candidate negatives in every
+known task class and external rest on T5 and independent T6; fixed nested
+fallback or off. Compare risk-only, separate held-out expert, and separated
+spatial/time-window evidence with fresh v2.2 and v2.3 temporal controls.
+No E tuning or changes to virtual commands.
+
+| Method | Original idle false / wrong / correct | White idle false / wrong / correct | Mixed idle false / wrong / correct | EOG idle false / wrong / correct |
+|---|---:|---:|---:|---:|
+| v2.2 matched | 0.04%/0.26%/2.11% | 0.04%/0.04%/0.26% | 0.04%/0.10%/0.27% | 0.04%/0.16%/0.88% |
+| v2.3 temporal | 0.28%/0.41%/2.70% | 0.20%/0.18%/0.32% | 0.04%/0.10%/0.55% | 0.08%/0.14%/0.99% |
+| Zero-negative rescue (no separate verifier) | 0.20%/0.40%/3.86% | 0.08%/0.07%/0.40% | 0.08%/0.11%/0.42% | 0.08%/0.19%/1.49% |
+| Separate expert rescue | 0.12%/0.45%/3.44% | 0.04%/0.07%/0.42% | 0.20%/0.20%/0.70% | 0.04%/0.26%/1.33% |
+| Separated spatial/time rescue | 0.08%/0.33%/2.74% | 0.12%/0.09%/0.42% | 0.04%/0.12%/0.46% | 0.04%/0.16%/1.01% |
+
+Idle false denominator: valid idle; wrong and correct: valid active.
+
+- **Zero-negative rescue (no separate verifier):** strict task improvement (more correct windows, neither idle false nor any true-class wrong nor emitted-class false nor pooled false/wrong trial counts increase) in no condition. Rest active counts no higher in both eye conditions: True. Approved participant-class pairs: 13/36.
+- **Separate expert rescue:** strict task improvement (more correct windows, neither idle false nor any true-class wrong nor emitted-class false nor pooled false/wrong trial counts increase) in no condition. Rest active counts no higher in both eye conditions: True. Approved participant-class pairs: 11/36.
+- **Separated spatial/time rescue:** strict task improvement (more correct windows, neither idle false nor any true-class wrong nor emitted-class false nor pooled false/wrong trial counts increase) in Recorded EOG waveform injection. Rest active counts no higher in both eye conditions: True. Approved participant-class pairs: 9/36.
+
+The matched_v22 and temporal_only controls reproduced the entire confusion matrices of v2.3.0. These comparisons are descriptive, not independent confidence intervals or evidence of future safety.
+
+
+The separated spatial/time verifier achieved a strict improvement under EOG injection: 85 to 97 correct windows (+14.1%), 64 to 73 clean-correct trials, unchanged 1 idle false and 15 wrong-direction windows, unchanged wrong counts for all four true and emitted classes, and zero positives on all held-out rest records. No strict class-protected recall improvement was demonstrated in the other three E conditions. All recovery methods added some E errors in those conditions despite zero observed candidate negatives in T5/T6.
+
+[Full protocol and results](benchmarks/v2.4.0/README.md) · [Metrics](benchmarks/v2.4.0/metrics.json) · [Offline report](benchmarks/v2.4.0/report.html)
+
 ## v2.3.0 — Adaptive risk allocation and causal evidence
 
 Shared empirical risk caps with gate-only class-specific allocations; quality-weighted

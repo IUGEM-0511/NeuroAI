@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.4.0 — 2026-12-22
+
+- Additive recovery anchored to the frozen uniform v2.2 baseline: never overwrite an approved label or resolve a baseline conflict.
+- Per-emitted-class zero incremental observed errors across every known negative class and rest record on T5 selection and separate T6 audit; frozen stricter tiers or off.
+- Compare risk-only rescue, verifier excluded from proposer, and separated spatial-expert/time-window evidence. Causal verification resets at gaps and quality changes.
+- Matched fresh v2.2 and v2.3 temporal controls, exact true-class and emitted-class false-positive counts, trial and held-out rest metrics. Full offline report and regression tests; no hardware or virtual command changes.
+
 ## 2.3.0 — 2026-12-22
 
 - Discrete per-person class risk allocations under a fixed shared empirical cap; gate-only optimization and half-budget ablation, no audit/E reallocation.

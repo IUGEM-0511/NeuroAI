@@ -1,4 +1,4 @@
-# NeuroAI v2.3 developer guide
+# NeuroAI v2.4 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -464,3 +464,37 @@ The four emitted classes receive equal shares of full empirical idle-window, idl
 `neuroai.adaptive_evidence.select_policies` searches five prespecified variants with shared source/personal heads: matched v2.2, adaptive budget only, temporal evidence only, combined, and half-budget combined. The full 16-unit joint budget is split among classes in two-unit steps (minimum 2 and maximum 10 units per class); half-budget uses eight units and one-unit steps. The same class share applies to each empirical risk type. Allocation and one-to-three-window history are learned on T5 only. A one-window view is identical to v2.2; longer views use quality-weighted trailing average on a contiguous, same non-gross stratum history, with unsupported histories prohibited from emitting. Current motor votes are retained only if the pooled winner matches the current winner; current activity votes are not fabricated. All decisions use completed windows only.
 
 `audit_policies` checks the already frozen tiers on T6, selects first passing tier or off, and never reallocates risk after audit. `decisions` returns labels 1–4 or -1 and conflict counts for each variant, rejects gross shift and conflicts, and requires synchronized chronology. There is no online risk reallocation, hidden adaptation on E, or physical command integration. The empirical budget and same-audit tier choice do not establish a statistical risk bound. See [protocol](../benchmarks/v2.3.0/README.md).
+
+## v2.4 category-protected and verified recovery (offline research)
+
+`neuroai.protected_evidence.select_recovery(records, baseline)` takes
+synchronized T5 records for three distinct experts (`geometry`, `fbcsp`,
+`tcn`) plus three existing fusions (`equal`, `fixed`, `quality`), and
+the gate-frozen v2.2 uniform baseline tier family. Proposals for each
+emitted class must have zero observed candidate positives on *all* valid
+labeled negatives (idle and each other true class) and external rest,
+regardless of baseline output. Search ranks worst-condition incremental
+recall vs the primary baseline on T5, then mean, then total correct
+support. The three recovery families are risk-only, held-out expert and
+separated spatial evidence. In the latter two a verifier does not
+participate in its proposal; this is structural separation, not
+statistical independence. The separated variant uses geometry and FBCSP
+and a verifier lag of history + 2 strides (0.5 s each) to exclude sample
+overlap with the current pooled 1.5-s proposal windows; preceding dwell
+checks can overlap, and temporal correlation remains. No future samples,
+labels, gaps, or gross/quality transitions are bridged by verification.
+
+`audit_recovery(policies, records)` requires independent T6 records.
+It checks the three frozen nested tiers, each with zero negative
+candidate windows, supported shift and at least one correct labeled
+candidate; first pass or off. Audit does not refit or adjust thresholds.
+`decisions(records, baseline, recovery)` returns research labels 1–4 or
+-1 and conflict counts. The audited v2.2 label is immutable; its conflicts
+continue to abstain; only unoccupied windows can be recovered; conflicting
+recovery labels abstain. Missing/failed approval never emits.
+The fresh v2.3 uniform temporal-only comparator stays separate.
+Unlabeled task intervals are not counted as known negatives. Zero
+observed incremental error in finite calibration/audit samples does
+not establish a prospective zero-error guarantee. The same T/E
+cohort is reused; no new hardware or SDK virtual command path.
+See [protocol](../benchmarks/v2.4.0/README.md).
