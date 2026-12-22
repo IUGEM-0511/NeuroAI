@@ -1,0 +1,802 @@
+[
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-1/ses-1/sub-1_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3246,
+    "sha256": "6277f29a45049282f9ef179bbcaf963fc39042f41f2812fc7f4da1efede5cd34"
+  },
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-1/ses-1/sub-1_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-1/ses-1/sub-1_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-1/ses-1/sub-1_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "1519dc5d375aeb006b36e68e5c2532d18768fca310d4def6c067f6b555e578b9"
+  },
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-1/ses-1/sub-1_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 280828202,
+    "sha256": "2d42c06367c5904a00336ec3622fc8ddfc6b5fa61cf12c739cd3bc4e5fb5dfb8"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-2/ses-1/sub-2_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3249,
+    "sha256": "a1b9f01b90bc93df03524777ecfe1fa81597f46940c2c661cae8adb80b905e1e"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-2/ses-1/sub-2_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-2/ses-1/sub-2_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-2/ses-1/sub-2_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "d3bdfd16a4c08be610b608063d9e5044530ab28be3a47f0d8d9bfb7d230c91ce"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-2/ses-1/sub-2_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 283996730,
+    "sha256": "49ca099118bb95da434d19296533b13ecfef823fabd840ebdac094ae620698e4"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-3/ses-1/sub-3_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3232,
+    "sha256": "8fdc28f2ded1a4824af26e30c16a06120fb26fa60bfe66d6f3f378b792797748"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-3/ses-1/sub-3_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-3/ses-1/sub-3_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-3/ses-1/sub-3_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "1e84a917d96a26cd88bcb290ed36de7bdecd800a383f57060124a96b72b147e7"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-3/ses-1/sub-3_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 265579661,
+    "sha256": "f4dd50d8d9a34ba05f114fad29e159c6a7b16d361f24a9b21105674491ff5be2"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-4/ses-1/sub-4_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3234,
+    "sha256": "9aca7ec1674d5c0b45ebc820ab76020e9d316ac4d111888994c79e2c3454e440"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-4/ses-1/sub-4_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-4/ses-1/sub-4_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-4/ses-1/sub-4_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "24c9548589ee1a4e04d25e9945c3f667135a2b3ad7c33d04d827bc43c8f1032c"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-4/ses-1/sub-4_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 274095080,
+    "sha256": "dbd804e187e2396cb39264267ba4056687dabb7c41860fa9b562c2a4c730dcd9"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-5/ses-1/sub-5_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3242,
+    "sha256": "7ed161f21054deefe20da9ff1246603c1335adee5b6267ed1977993d9adb93b8"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-5/ses-1/sub-5_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-5/ses-1/sub-5_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-5/ses-1/sub-5_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "bd1aff4c449421366f2535f50cc19feb2e3de653cd14898697a7ed621f3643e7"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-5/ses-1/sub-5_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 282016400,
+    "sha256": "61cf80cc46c27a07046fb91bd9c1510e0bcdead6250f94aa19860924fe006699"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-5/ses-2/sub-5_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3243,
+    "sha256": "67380561956fb9ff5b79659b61b29fabdaf0a0d969225babe7a31cbd7ca5c60c"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-5/ses-2/sub-5_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-5/ses-2/sub-5_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-5/ses-2/sub-5_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b2f0d6200b7d27734eee2fe27ed4e2b5a1e51622d40d113d3398b28036468a09"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-5/ses-2/sub-5_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 283204598,
+    "sha256": "85ea781a40e1c9eaa9b55283e9a1734fe2af00efa6025a3d8dec26067fa70220"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-6/ses-1/sub-6_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3252,
+    "sha256": "cf0ac62d5d731c4f62af314026a9362d5cee833204c65f087d52a17006860975"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-6/ses-1/sub-6_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-6/ses-1/sub-6_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-6/ses-1/sub-6_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "5c72ec8e810dfbe7c9294978fd5fc39da20228bf9eae44eba8e848cac6f3cf80"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-6/ses-1/sub-6_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 289937720,
+    "sha256": "ac6b43148b633fd2c2fe6c7065f7054728ba9cc6a8dc245e378177cac5c38ff9"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-6/ses-2/sub-6_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3234,
+    "sha256": "37bf2ed877756ceb242aea2aaea1d908db76bbf69bdaeebe9dd52498176fd8cd"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-6/ses-2/sub-6_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-6/ses-2/sub-6_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-6/ses-2/sub-6_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b92d5a3e07d90078897148dc59527d51c8e4e567925674c8baf8c0d8ab3baa26"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-6/ses-2/sub-6_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 276075410,
+    "sha256": "3e1c3bf8b81dbb58224e6982cc48b6dbd2d6ded33d48c43a1be5dcfb6f46dabd"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-7/ses-1/sub-7_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3243,
+    "sha256": "abd82d2be511335b67c0e8cb392cf660c8d32720aaa359e1c47684e3ebe30638"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-7/ses-1/sub-7_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-7/ses-1/sub-7_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-7/ses-1/sub-7_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "1553d9cbda30bf1d1a5336dbea075f253dbf8a077860f37c11913e6f390053a1"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-7/ses-1/sub-7_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 281224268,
+    "sha256": "91d7b0fd4ceda7cfae015baa7e81d585a0bd662b861fc35b1e80d13408cdbc79"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-7/ses-2/sub-7_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3238,
+    "sha256": "75a90e3759d994e9dad14904fb62fe86aee8f3c0fc89b57412f7361c2faf39f5"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-7/ses-2/sub-7_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-7/ses-2/sub-7_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-7/ses-2/sub-7_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "43084b271534f514a35b355c5b2ebd500d9f2c338c3ac3c425dd28c24faee7f8"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-7/ses-2/sub-7_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 274491146,
+    "sha256": "682d843fbf251f5e5c20d31857d1a83494606db714c28562019c268422338a63"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-8/ses-1/sub-8_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3244,
+    "sha256": "b055b839d3fef669f5928035a8c6f7d8cbc6736946de6b43e89196d0d50a1707"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-8/ses-1/sub-8_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-8/ses-1/sub-8_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-8/ses-1/sub-8_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "39c0961ec3278eff8d56512a07760b6dc86c353ac5726ba93d170e49806c4fa4"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-8/ses-1/sub-8_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 281422301,
+    "sha256": "16d5ca1c763aa5561b60b0a789fcb94deaa058d192e66a2db8de5ee5fa503b18"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-8/ses-2/sub-8_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3235,
+    "sha256": "eaf6ec83ee1287f8021ef817e99fb04cc2f4985ff0207f6f7d4705d4e02662c8"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-8/ses-2/sub-8_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-8/ses-2/sub-8_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-8/ses-2/sub-8_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "d72e5fd2efebcb47d352dfbd1100f69fdc3475cb4e756e0f23cdb0c36f05241f"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-8/ses-2/sub-8_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 266965892,
+    "sha256": "f3f2662e0733a3c9f558d491d0155ef7b9e3755da8b2b4c436502e7156c05739"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-9/ses-1/sub-9_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3279,
+    "sha256": "f575864aa9c5945e1e1616f74cff2df6d51bb0ad9bce49ebc7411ce17374f8b7"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-9/ses-1/sub-9_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-9/ses-1/sub-9_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-9/ses-1/sub-9_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "4f09db1544a61de44af611293b27315421b1b96e31a16ad352652c21e319c88a"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-9/ses-1/sub-9_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 321623000,
+    "sha256": "4684cc606601c6c337bda78bcc7fa962e0e9fb9c144e561fa73aeeb7511cd2e6"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-9/ses-2/sub-9_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3232,
+    "sha256": "5eb7113f8869f7dcb8f6166667695224ab7a310c47c3130d7a95cdcfb16a893d"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-9/ses-2/sub-9_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-9/ses-2/sub-9_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-9/ses-2/sub-9_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "f7e51c2df53f396f9f3bcc8c64d74242430b509c80ce9d15a6bf9c631e795dbe"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-9/ses-2/sub-9_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 269738354,
+    "sha256": "f6d720db0c05ada122127abcd6a62d2d50b8a0ab1a28b57777134124da4b5abc"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-10/ses-1/sub-10_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3262,
+    "sha256": "d91ccc744a6584c4b8ec25063fa4f6e5aa8e59c75cd6b02bc06013b7625aa734"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-10/ses-1/sub-10_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-10/ses-1/sub-10_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-10/ses-1/sub-10_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "58e9f9ef0f8668f86e8d9c00fe24343b0a6f4b54b111a9acc48513ee0bf787ae"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-10/ses-1/sub-10_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 301225601,
+    "sha256": "8ac2b97a5459f0d5d0d6a7e9efd4843e36798f2aadd559fad5acad5e24182261"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-10/ses-2/sub-10_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3254,
+    "sha256": "0cba85b253693c5bd229f05c4550fa5814b3fcbef08deb1d7476734e640cadea"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-10/ses-2/sub-10_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-10/ses-2/sub-10_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-10/ses-2/sub-10_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b310271b0cb839f8e50792357171bdc01235ed4feea9234461e462a9efa4ea23"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-10/ses-2/sub-10_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 291918050,
+    "sha256": "c52348c62a4c4f84ebab80b5c27bd08f265b87ba555a6bee91a9c55b2fda69ec"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-11/ses-1/sub-11_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3277,
+    "sha256": "a423f77c5c8a143f2fa588eda33456ad330a870367bea5a3fa47b65425aef897"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-11/ses-1/sub-11_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-11/ses-1/sub-11_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-11/ses-1/sub-11_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "6bc97bdaaa625eb8dcfe413e78e3af9608dfb7675723d6d7903a4f3f36ca35ee"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-11/ses-1/sub-11_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 327365957,
+    "sha256": "47173d2bb2fc153a88d6a054a558750be9c9c0af9649c5e42ddd6396ec3ac09d"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-11/ses-2/sub-11_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3231,
+    "sha256": "ca772df75d4f256cd8519b850bd5fc5f818430505b31276801bb3c4809239b4c"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-11/ses-2/sub-11_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-11/ses-2/sub-11_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-11/ses-2/sub-11_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "676e323b280bc62779f3882e1c071df4b5b234f0e30c56b3e06d56de0ccdefe6"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-11/ses-2/sub-11_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 267956057,
+    "sha256": "f74ea077b1ed481b59edafae032db8dc7e1cb377c93f104891c66c0c99c4b306"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-12/ses-1/sub-12_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3241,
+    "sha256": "dc708976d2520329b7fb42253d81c2f9963a301c9044fccce980c0c3f7291eca"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-12/ses-1/sub-12_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-12/ses-1/sub-12_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-12/ses-1/sub-12_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "ce84c9b69af1ecbd65b1feb7a8c1c2c8b43c1889798c4723d4ded959c5deccad"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-12/ses-1/sub-12_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 275679344,
+    "sha256": "907a4405464b3fc178e3fbe2e70f18171193dc0832851f73242aad780c6e206d"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "path": "data/openbmi/sub-12/ses-2/sub-12_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3235,
+    "sha256": "3fc60d9e1312d71bd11dcdb53b669c766c5a73e613bd8b5561afb07414951753"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_events.json",
+    "path": "data/openbmi/sub-12/ses-2/sub-12_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "path": "data/openbmi/sub-12/ses-2/sub-12_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "path": "data/openbmi/sub-12/ses-2/sub-12_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "093fed8a35ed170bf02c648a1ff6f11ee86c389148581c4eb1d1d25550a9a53f"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "path": "data/openbmi/sub-12/ses-2/sub-12_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 272510816,
+    "sha256": "2e92a4ea2f7b855a08caaf25287e325da01e0a90b291a6183aa6c58dcb267669"
+  }
+]

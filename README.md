@@ -2,6 +2,25 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.9.0 — OpenBMI cross-date adaptation and hard-negative recognition
+
+New real OpenBMI cohort: 12 people, 20 BDF recordings, 5.67 GB, two separate dates for each of eight personalized participants. Four distinct donor people, three policy-development, two independent audit and three held-out test people. Cue-segmented nine-channel EEG only. Day-one personalized heads, first-day disjoint mining block, earlier unlabeled 60-second day-two reference, quality rejection, right-specific weighted difficult negatives. No test labels used for any training, reference or cutoff selection.
+
+**Independent day-two test (3 people; 150 right, 150 left and 300 protocol fixation segments):**
+
+| Method | Correct right | Left → right | Fixation → right |
+|---|---:|---:|---:|
+| Day-1 frozen baseline | 38/150 | 29 | 14 |
+| Day-2 reference alignment | 27/150 | 18 | 6 |
+| Aligned uniform verifier, fixed rescue/veto | 33/150 | 24 | 10 |
+| Aligned hard-negative verifier, fixed rescue/veto | 33/150 | 23 | 8 |
+| Development-selected candidate, diagnostic only | 40/150 | 29 | 14 |
+| **Selected fallback** | **38/150** | **29** | **14** |
+
+Development candidate recovered two correct right segments without more false right; independent audit recovered one but added one left and two fixation false-right outputs. Empirical audit failed and upper bounds (98.74% for each negative class, two independent people) exceeded research budget. Exact fallback retained. Hard-negative weighting reduced false right from 34 to 31 compared with uniform weighting at the same fixed cutoffs and correct right count, but remains exploratory and did not establish risk-controlled recall improvement. No physical hardware, free-running rest/intent or medical validation.
+
+[Protocol and data attribution](benchmarks/v2.9.0/README.md) · [Metrics](benchmarks/v2.9.0/metrics.json) · [Offline report](benchmarks/v2.9.0/report.html) · [SHA-256 data manifest](benchmarks/v2.9.0/openbmi_manifest.json).
+
 ## v2.8.0 — Fresh external EEG cohorts and portable domain alignment
 
 21 new independent people, 47 real files (238 MB): 13 PhysioNet S037–049 and eight AlexMI right/feet/rest people. All fresh data reserved for test. Exact old standalone v2.7 hand-head control reproduction; not a rerun of its full personalized command stack. New portable C3/Cz/C4 covariance heads with or without log-Euclidean prefix alignment; fixed first 60 s unlabeled, excluded from scoring, no target label fit.

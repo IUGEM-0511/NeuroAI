@@ -1,0 +1,1894 @@
+{
+  "version": "2.9.0",
+  "protocol": {
+    "dataset": "NEMAR nm000338 v1.0.5 OpenBMI BIDS",
+    "run": "acq-train_run-1 only",
+    "source": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "dev": [
+      5,
+      6,
+      7
+    ],
+    "audit": [
+      8,
+      9
+    ],
+    "test": [
+      10,
+      11,
+      12
+    ],
+    "channels": [
+      "FC3",
+      "FC4",
+      "C1",
+      "C2",
+      "C3",
+      "Cz",
+      "C4",
+      "CP3",
+      "CP4"
+    ],
+    "baseline_threshold": 0.7,
+    "prefix_seconds": 60,
+    "audit_alpha_per_negative_class": 0.025,
+    "risk_budget": 0.1,
+    "grid_size": 60
+  },
+  "data": {
+    "files": 100,
+    "bdf": 20,
+    "bytes": 5668055390,
+    "days": [
+      {
+        "person": 1,
+        "day": 1,
+        "samples": 1418000,
+        "n_segments": 200,
+        "valid_segments": 147,
+        "prefix_good": 34,
+        "reference_available": true
+      },
+      {
+        "person": 2,
+        "day": 1,
+        "samples": 1434000,
+        "n_segments": 200,
+        "valid_segments": 200,
+        "prefix_good": 40,
+        "reference_available": true
+      },
+      {
+        "person": 3,
+        "day": 1,
+        "samples": 1341000,
+        "n_segments": 200,
+        "valid_segments": 115,
+        "prefix_good": 24,
+        "reference_available": false
+      },
+      {
+        "person": 4,
+        "day": 1,
+        "samples": 1384000,
+        "n_segments": 200,
+        "valid_segments": 196,
+        "prefix_good": 32,
+        "reference_available": true
+      },
+      {
+        "person": 5,
+        "day": 1,
+        "samples": 1424000,
+        "n_segments": 200,
+        "valid_segments": 186,
+        "prefix_good": 37,
+        "reference_available": true
+      },
+      {
+        "person": 5,
+        "day": 2,
+        "samples": 1430000,
+        "n_segments": 200,
+        "valid_segments": 174,
+        "prefix_good": 38,
+        "reference_available": true
+      },
+      {
+        "person": 6,
+        "day": 1,
+        "samples": 1464000,
+        "n_segments": 200,
+        "valid_segments": 184,
+        "prefix_good": 39,
+        "reference_available": true
+      },
+      {
+        "person": 6,
+        "day": 2,
+        "samples": 1394000,
+        "n_segments": 200,
+        "valid_segments": 196,
+        "prefix_good": 36,
+        "reference_available": true
+      },
+      {
+        "person": 7,
+        "day": 1,
+        "samples": 1420000,
+        "n_segments": 200,
+        "valid_segments": 183,
+        "prefix_good": 40,
+        "reference_available": true
+      },
+      {
+        "person": 7,
+        "day": 2,
+        "samples": 1386000,
+        "n_segments": 200,
+        "valid_segments": 170,
+        "prefix_good": 40,
+        "reference_available": true
+      },
+      {
+        "person": 8,
+        "day": 1,
+        "samples": 1421000,
+        "n_segments": 200,
+        "valid_segments": 179,
+        "prefix_good": 33,
+        "reference_available": true
+      },
+      {
+        "person": 8,
+        "day": 2,
+        "samples": 1348000,
+        "n_segments": 200,
+        "valid_segments": 179,
+        "prefix_good": 31,
+        "reference_available": true
+      },
+      {
+        "person": 9,
+        "day": 1,
+        "samples": 1624000,
+        "n_segments": 200,
+        "valid_segments": 187,
+        "prefix_good": 37,
+        "reference_available": true
+      },
+      {
+        "person": 9,
+        "day": 2,
+        "samples": 1362000,
+        "n_segments": 200,
+        "valid_segments": 186,
+        "prefix_good": 36,
+        "reference_available": true
+      },
+      {
+        "person": 10,
+        "day": 1,
+        "samples": 1521000,
+        "n_segments": 200,
+        "valid_segments": 199,
+        "prefix_good": 33,
+        "reference_available": true
+      },
+      {
+        "person": 10,
+        "day": 2,
+        "samples": 1474000,
+        "n_segments": 200,
+        "valid_segments": 193,
+        "prefix_good": 39,
+        "reference_available": true
+      },
+      {
+        "person": 11,
+        "day": 1,
+        "samples": 1653000,
+        "n_segments": 200,
+        "valid_segments": 172,
+        "prefix_good": 39,
+        "reference_available": true
+      },
+      {
+        "person": 11,
+        "day": 2,
+        "samples": 1353000,
+        "n_segments": 200,
+        "valid_segments": 182,
+        "prefix_good": 34,
+        "reference_available": true
+      },
+      {
+        "person": 12,
+        "day": 1,
+        "samples": 1392000,
+        "n_segments": 200,
+        "valid_segments": 195,
+        "prefix_good": 40,
+        "reference_available": true
+      },
+      {
+        "person": 12,
+        "day": 2,
+        "samples": 1376000,
+        "n_segments": 200,
+        "valid_segments": 196,
+        "prefix_good": 40,
+        "reference_available": true
+      }
+    ]
+  },
+  "frozen": {
+    "params": [
+      0.5,
+      0.9,
+      0.0
+    ],
+    "eligible": 3,
+    "development": {
+      "0": {
+        "added": 0,
+        "removed": 0,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "1": {
+        "added": 0,
+        "removed": 0,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "2": {
+        "added": 2,
+        "removed": 0,
+        "people": 3,
+        "people_new": 1,
+        "people_net_increase": 1
+      }
+    }
+  },
+  "audit": {
+    "empirical": false,
+    "statistical": false,
+    "comparison": {
+      "0": {
+        "added": 2,
+        "removed": 0,
+        "people": 2,
+        "people_new": 1,
+        "people_net_increase": 1
+      },
+      "1": {
+        "added": 1,
+        "removed": 0,
+        "people": 2,
+        "people_new": 1,
+        "people_net_increase": 1
+      },
+      "2": {
+        "added": 1,
+        "removed": 0,
+        "people": 2,
+        "people_new": 1,
+        "people_net_increase": 1
+      }
+    },
+    "bounds": {
+      "0": {
+        "people": 2,
+        "people_new": 1,
+        "upper": 0.9874208829065749
+      },
+      "1": {
+        "people": 2,
+        "people_new": 1,
+        "upper": 0.9874208829065749
+      }
+    }
+  },
+  "development": {
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 14,
+          "left": 28,
+          "rejected": 258
+        },
+        "left": {
+          "total": 150,
+          "right": 7,
+          "left": 64,
+          "rejected": 79
+        },
+        "right": {
+          "total": 150,
+          "right": 25,
+          "left": 26,
+          "rejected": 99
+        }
+      },
+      "day2_aligned": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 22,
+          "left": 17,
+          "rejected": 261
+        },
+        "left": {
+          "total": 150,
+          "right": 14,
+          "left": 42,
+          "rejected": 94
+        },
+        "right": {
+          "total": 150,
+          "right": 38,
+          "left": 20,
+          "rejected": 92
+        }
+      },
+      "aligned_hard_fixed": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 13,
+          "left": 28,
+          "rejected": 259
+        },
+        "left": {
+          "total": 150,
+          "right": 5,
+          "left": 64,
+          "rejected": 81
+        },
+        "right": {
+          "total": 150,
+          "right": 27,
+          "left": 26,
+          "rejected": 97
+        }
+      },
+      "aligned_uniform_fixed": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 15,
+          "left": 28,
+          "rejected": 257
+        },
+        "left": {
+          "total": 150,
+          "right": 7,
+          "left": 64,
+          "rejected": 79
+        },
+        "right": {
+          "total": 150,
+          "right": 28,
+          "left": 26,
+          "rejected": 96
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 14,
+          "left": 28,
+          "rejected": 258
+        },
+        "left": {
+          "total": 150,
+          "right": 7,
+          "left": 64,
+          "rejected": 79
+        },
+        "right": {
+          "total": 150,
+          "right": 27,
+          "left": 26,
+          "rejected": 97
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 14,
+          "left": 28,
+          "rejected": 258
+        },
+        "left": {
+          "total": 150,
+          "right": 7,
+          "left": 64,
+          "rejected": 79
+        },
+        "right": {
+          "total": 150,
+          "right": 25,
+          "left": 26,
+          "rejected": 99
+        }
+      }
+    },
+    "by_person": [
+      {
+        "person": 5,
+        "quality_rejects": 26,
+        "methods": {
+          "day1_frozen": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 4,
+              "left": 4,
+              "rejected": 92
+            },
+            "left": {
+              "total": 50,
+              "right": 1,
+              "left": 21,
+              "rejected": 28
+            },
+            "right": {
+              "total": 50,
+              "right": 14,
+              "left": 5,
+              "rejected": 31
+            }
+          },
+          "day2_aligned": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 6,
+              "left": 2,
+              "rejected": 92
+            },
+            "left": {
+              "total": 50,
+              "right": 3,
+              "left": 12,
+              "rejected": 35
+            },
+            "right": {
+              "total": 50,
+              "right": 19,
+              "left": 5,
+              "rejected": 26
+            }
+          },
+          "aligned_hard_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 3,
+              "left": 4,
+              "rejected": 93
+            },
+            "left": {
+              "total": 50,
+              "right": 0,
+              "left": 21,
+              "rejected": 29
+            },
+            "right": {
+              "total": 50,
+              "right": 13,
+              "left": 5,
+              "rejected": 32
+            }
+          },
+          "aligned_uniform_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 3,
+              "left": 4,
+              "rejected": 93
+            },
+            "left": {
+              "total": 50,
+              "right": 0,
+              "left": 21,
+              "rejected": 29
+            },
+            "right": {
+              "total": 50,
+              "right": 13,
+              "left": 5,
+              "rejected": 32
+            }
+          },
+          "frozen_candidate": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 4,
+              "left": 4,
+              "rejected": 92
+            },
+            "left": {
+              "total": 50,
+              "right": 1,
+              "left": 21,
+              "rejected": 28
+            },
+            "right": {
+              "total": 50,
+              "right": 16,
+              "left": 5,
+              "rejected": 29
+            }
+          },
+          "selected_policy": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 4,
+              "left": 4,
+              "rejected": 92
+            },
+            "left": {
+              "total": 50,
+              "right": 1,
+              "left": 21,
+              "rejected": 28
+            },
+            "right": {
+              "total": 50,
+              "right": 14,
+              "left": 5,
+              "rejected": 31
+            }
+          }
+        }
+      },
+      {
+        "person": 6,
+        "quality_rejects": 4,
+        "methods": {
+          "day1_frozen": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 5,
+              "left": 10,
+              "rejected": 85
+            },
+            "left": {
+              "total": 50,
+              "right": 5,
+              "left": 16,
+              "rejected": 29
+            },
+            "right": {
+              "total": 50,
+              "right": 4,
+              "left": 14,
+              "rejected": 32
+            }
+          },
+          "day2_aligned": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 6,
+              "left": 8,
+              "rejected": 86
+            },
+            "left": {
+              "total": 50,
+              "right": 6,
+              "left": 13,
+              "rejected": 31
+            },
+            "right": {
+              "total": 50,
+              "right": 6,
+              "left": 12,
+              "rejected": 32
+            }
+          },
+          "aligned_hard_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 5,
+              "left": 10,
+              "rejected": 85
+            },
+            "left": {
+              "total": 50,
+              "right": 3,
+              "left": 16,
+              "rejected": 31
+            },
+            "right": {
+              "total": 50,
+              "right": 5,
+              "left": 14,
+              "rejected": 31
+            }
+          },
+          "aligned_uniform_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 6,
+              "left": 10,
+              "rejected": 84
+            },
+            "left": {
+              "total": 50,
+              "right": 4,
+              "left": 16,
+              "rejected": 30
+            },
+            "right": {
+              "total": 50,
+              "right": 5,
+              "left": 14,
+              "rejected": 31
+            }
+          },
+          "frozen_candidate": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 5,
+              "left": 10,
+              "rejected": 85
+            },
+            "left": {
+              "total": 50,
+              "right": 5,
+              "left": 16,
+              "rejected": 29
+            },
+            "right": {
+              "total": 50,
+              "right": 4,
+              "left": 14,
+              "rejected": 32
+            }
+          },
+          "selected_policy": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 5,
+              "left": 10,
+              "rejected": 85
+            },
+            "left": {
+              "total": 50,
+              "right": 5,
+              "left": 16,
+              "rejected": 29
+            },
+            "right": {
+              "total": 50,
+              "right": 4,
+              "left": 14,
+              "rejected": 32
+            }
+          }
+        }
+      },
+      {
+        "person": 7,
+        "quality_rejects": 30,
+        "methods": {
+          "day1_frozen": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 5,
+              "left": 14,
+              "rejected": 81
+            },
+            "left": {
+              "total": 50,
+              "right": 1,
+              "left": 27,
+              "rejected": 22
+            },
+            "right": {
+              "total": 50,
+              "right": 7,
+              "left": 7,
+              "rejected": 36
+            }
+          },
+          "day2_aligned": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 10,
+              "left": 7,
+              "rejected": 83
+            },
+            "left": {
+              "total": 50,
+              "right": 5,
+              "left": 17,
+              "rejected": 28
+            },
+            "right": {
+              "total": 50,
+              "right": 13,
+              "left": 3,
+              "rejected": 34
+            }
+          },
+          "aligned_hard_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 5,
+              "left": 14,
+              "rejected": 81
+            },
+            "left": {
+              "total": 50,
+              "right": 2,
+              "left": 27,
+              "rejected": 21
+            },
+            "right": {
+              "total": 50,
+              "right": 9,
+              "left": 7,
+              "rejected": 34
+            }
+          },
+          "aligned_uniform_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 6,
+              "left": 14,
+              "rejected": 80
+            },
+            "left": {
+              "total": 50,
+              "right": 3,
+              "left": 27,
+              "rejected": 20
+            },
+            "right": {
+              "total": 50,
+              "right": 10,
+              "left": 7,
+              "rejected": 33
+            }
+          },
+          "frozen_candidate": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 5,
+              "left": 14,
+              "rejected": 81
+            },
+            "left": {
+              "total": 50,
+              "right": 1,
+              "left": 27,
+              "rejected": 22
+            },
+            "right": {
+              "total": 50,
+              "right": 7,
+              "left": 7,
+              "rejected": 36
+            }
+          },
+          "selected_policy": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 5,
+              "left": 14,
+              "rejected": 81
+            },
+            "left": {
+              "total": 50,
+              "right": 1,
+              "left": 27,
+              "rejected": 22
+            },
+            "right": {
+              "total": 50,
+              "right": 7,
+              "left": 7,
+              "rejected": 36
+            }
+          }
+        }
+      }
+    ],
+    "paired_frozen_candidate": {
+      "0": {
+        "added": 0,
+        "removed": 0,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "1": {
+        "added": 0,
+        "removed": 0,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "2": {
+        "added": 2,
+        "removed": 0,
+        "people": 3,
+        "people_new": 1,
+        "people_net_increase": 1
+      }
+    },
+    "paired_hard_fixed": {
+      "0": {
+        "added": 1,
+        "removed": 2,
+        "people": 3,
+        "people_new": 1,
+        "people_net_increase": 0
+      },
+      "1": {
+        "added": 1,
+        "removed": 3,
+        "people": 3,
+        "people_new": 1,
+        "people_net_increase": 1
+      },
+      "2": {
+        "added": 6,
+        "removed": 4,
+        "people": 3,
+        "people_new": 3,
+        "people_net_increase": 2
+      }
+    },
+    "paired_uniform_fixed": {
+      "0": {
+        "added": 2,
+        "removed": 1,
+        "people": 3,
+        "people_new": 2,
+        "people_net_increase": 2
+      },
+      "1": {
+        "added": 3,
+        "removed": 3,
+        "people": 3,
+        "people_new": 2,
+        "people_net_increase": 1
+      },
+      "2": {
+        "added": 6,
+        "removed": 3,
+        "people": 3,
+        "people_new": 3,
+        "people_net_increase": 2
+      }
+    }
+  },
+  "independent_audit": {
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 200,
+          "right": 2,
+          "left": 18,
+          "rejected": 180
+        },
+        "left": {
+          "total": 100,
+          "right": 6,
+          "left": 32,
+          "rejected": 62
+        },
+        "right": {
+          "total": 100,
+          "right": 19,
+          "left": 14,
+          "rejected": 67
+        }
+      },
+      "day2_aligned": {
+        "fixation_proxy": {
+          "total": 200,
+          "right": 16,
+          "left": 25,
+          "rejected": 159
+        },
+        "left": {
+          "total": 100,
+          "right": 13,
+          "left": 33,
+          "rejected": 54
+        },
+        "right": {
+          "total": 100,
+          "right": 36,
+          "left": 17,
+          "rejected": 47
+        }
+      },
+      "aligned_hard_fixed": {
+        "fixation_proxy": {
+          "total": 200,
+          "right": 8,
+          "left": 18,
+          "rejected": 174
+        },
+        "left": {
+          "total": 100,
+          "right": 8,
+          "left": 32,
+          "rejected": 60
+        },
+        "right": {
+          "total": 100,
+          "right": 25,
+          "left": 14,
+          "rejected": 61
+        }
+      },
+      "aligned_uniform_fixed": {
+        "fixation_proxy": {
+          "total": 200,
+          "right": 11,
+          "left": 18,
+          "rejected": 171
+        },
+        "left": {
+          "total": 100,
+          "right": 9,
+          "left": 32,
+          "rejected": 59
+        },
+        "right": {
+          "total": 100,
+          "right": 24,
+          "left": 14,
+          "rejected": 62
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 200,
+          "right": 4,
+          "left": 18,
+          "rejected": 178
+        },
+        "left": {
+          "total": 100,
+          "right": 7,
+          "left": 32,
+          "rejected": 61
+        },
+        "right": {
+          "total": 100,
+          "right": 20,
+          "left": 14,
+          "rejected": 66
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 200,
+          "right": 2,
+          "left": 18,
+          "rejected": 180
+        },
+        "left": {
+          "total": 100,
+          "right": 6,
+          "left": 32,
+          "rejected": 62
+        },
+        "right": {
+          "total": 100,
+          "right": 19,
+          "left": 14,
+          "rejected": 67
+        }
+      }
+    },
+    "by_person": [
+      {
+        "person": 8,
+        "quality_rejects": 21,
+        "methods": {
+          "day1_frozen": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 2,
+              "left": 1,
+              "rejected": 97
+            },
+            "left": {
+              "total": 50,
+              "right": 4,
+              "left": 9,
+              "rejected": 37
+            },
+            "right": {
+              "total": 50,
+              "right": 11,
+              "left": 3,
+              "rejected": 36
+            }
+          },
+          "day2_aligned": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 9,
+              "left": 14,
+              "rejected": 77
+            },
+            "left": {
+              "total": 50,
+              "right": 6,
+              "left": 16,
+              "rejected": 28
+            },
+            "right": {
+              "total": 50,
+              "right": 13,
+              "left": 10,
+              "rejected": 27
+            }
+          },
+          "aligned_hard_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 6,
+              "left": 1,
+              "rejected": 93
+            },
+            "left": {
+              "total": 50,
+              "right": 5,
+              "left": 9,
+              "rejected": 36
+            },
+            "right": {
+              "total": 50,
+              "right": 13,
+              "left": 3,
+              "rejected": 34
+            }
+          },
+          "aligned_uniform_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 7,
+              "left": 1,
+              "rejected": 92
+            },
+            "left": {
+              "total": 50,
+              "right": 5,
+              "left": 9,
+              "rejected": 36
+            },
+            "right": {
+              "total": 50,
+              "right": 13,
+              "left": 3,
+              "rejected": 34
+            }
+          },
+          "frozen_candidate": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 4,
+              "left": 1,
+              "rejected": 95
+            },
+            "left": {
+              "total": 50,
+              "right": 5,
+              "left": 9,
+              "rejected": 36
+            },
+            "right": {
+              "total": 50,
+              "right": 12,
+              "left": 3,
+              "rejected": 35
+            }
+          },
+          "selected_policy": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 2,
+              "left": 1,
+              "rejected": 97
+            },
+            "left": {
+              "total": 50,
+              "right": 4,
+              "left": 9,
+              "rejected": 37
+            },
+            "right": {
+              "total": 50,
+              "right": 11,
+              "left": 3,
+              "rejected": 36
+            }
+          }
+        }
+      },
+      {
+        "person": 9,
+        "quality_rejects": 14,
+        "methods": {
+          "day1_frozen": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 0,
+              "left": 17,
+              "rejected": 83
+            },
+            "left": {
+              "total": 50,
+              "right": 2,
+              "left": 23,
+              "rejected": 25
+            },
+            "right": {
+              "total": 50,
+              "right": 8,
+              "left": 11,
+              "rejected": 31
+            }
+          },
+          "day2_aligned": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 7,
+              "left": 11,
+              "rejected": 82
+            },
+            "left": {
+              "total": 50,
+              "right": 7,
+              "left": 17,
+              "rejected": 26
+            },
+            "right": {
+              "total": 50,
+              "right": 23,
+              "left": 7,
+              "rejected": 20
+            }
+          },
+          "aligned_hard_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 2,
+              "left": 17,
+              "rejected": 81
+            },
+            "left": {
+              "total": 50,
+              "right": 3,
+              "left": 23,
+              "rejected": 24
+            },
+            "right": {
+              "total": 50,
+              "right": 12,
+              "left": 11,
+              "rejected": 27
+            }
+          },
+          "aligned_uniform_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 4,
+              "left": 17,
+              "rejected": 79
+            },
+            "left": {
+              "total": 50,
+              "right": 4,
+              "left": 23,
+              "rejected": 23
+            },
+            "right": {
+              "total": 50,
+              "right": 11,
+              "left": 11,
+              "rejected": 28
+            }
+          },
+          "frozen_candidate": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 0,
+              "left": 17,
+              "rejected": 83
+            },
+            "left": {
+              "total": 50,
+              "right": 2,
+              "left": 23,
+              "rejected": 25
+            },
+            "right": {
+              "total": 50,
+              "right": 8,
+              "left": 11,
+              "rejected": 31
+            }
+          },
+          "selected_policy": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 0,
+              "left": 17,
+              "rejected": 83
+            },
+            "left": {
+              "total": 50,
+              "right": 2,
+              "left": 23,
+              "rejected": 25
+            },
+            "right": {
+              "total": 50,
+              "right": 8,
+              "left": 11,
+              "rejected": 31
+            }
+          }
+        }
+      }
+    ],
+    "paired_frozen_candidate": {
+      "0": {
+        "added": 2,
+        "removed": 0,
+        "people": 2,
+        "people_new": 1,
+        "people_net_increase": 1
+      },
+      "1": {
+        "added": 1,
+        "removed": 0,
+        "people": 2,
+        "people_new": 1,
+        "people_net_increase": 1
+      },
+      "2": {
+        "added": 1,
+        "removed": 0,
+        "people": 2,
+        "people_new": 1,
+        "people_net_increase": 1
+      }
+    },
+    "paired_hard_fixed": {
+      "0": {
+        "added": 6,
+        "removed": 0,
+        "people": 2,
+        "people_new": 2,
+        "people_net_increase": 2
+      },
+      "1": {
+        "added": 3,
+        "removed": 1,
+        "people": 2,
+        "people_new": 2,
+        "people_net_increase": 2
+      },
+      "2": {
+        "added": 6,
+        "removed": 0,
+        "people": 2,
+        "people_new": 2,
+        "people_net_increase": 2
+      }
+    },
+    "paired_uniform_fixed": {
+      "0": {
+        "added": 9,
+        "removed": 0,
+        "people": 2,
+        "people_new": 2,
+        "people_net_increase": 2
+      },
+      "1": {
+        "added": 3,
+        "removed": 0,
+        "people": 2,
+        "people_new": 2,
+        "people_net_increase": 2
+      },
+      "2": {
+        "added": 5,
+        "removed": 0,
+        "people": 2,
+        "people_new": 2,
+        "people_net_increase": 2
+      }
+    }
+  },
+  "test": {
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 14,
+          "left": 14,
+          "rejected": 272
+        },
+        "left": {
+          "total": 150,
+          "right": 29,
+          "left": 29,
+          "rejected": 92
+        },
+        "right": {
+          "total": 150,
+          "right": 38,
+          "left": 21,
+          "rejected": 91
+        }
+      },
+      "day2_aligned": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 6,
+          "left": 11,
+          "rejected": 283
+        },
+        "left": {
+          "total": 150,
+          "right": 18,
+          "left": 18,
+          "rejected": 114
+        },
+        "right": {
+          "total": 150,
+          "right": 27,
+          "left": 11,
+          "rejected": 112
+        }
+      },
+      "aligned_hard_fixed": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 8,
+          "left": 14,
+          "rejected": 278
+        },
+        "left": {
+          "total": 150,
+          "right": 23,
+          "left": 29,
+          "rejected": 98
+        },
+        "right": {
+          "total": 150,
+          "right": 33,
+          "left": 21,
+          "rejected": 96
+        }
+      },
+      "aligned_uniform_fixed": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 10,
+          "left": 14,
+          "rejected": 276
+        },
+        "left": {
+          "total": 150,
+          "right": 24,
+          "left": 29,
+          "rejected": 97
+        },
+        "right": {
+          "total": 150,
+          "right": 33,
+          "left": 21,
+          "rejected": 96
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 14,
+          "left": 14,
+          "rejected": 272
+        },
+        "left": {
+          "total": 150,
+          "right": 29,
+          "left": 29,
+          "rejected": 92
+        },
+        "right": {
+          "total": 150,
+          "right": 40,
+          "left": 21,
+          "rejected": 89
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 300,
+          "right": 14,
+          "left": 14,
+          "rejected": 272
+        },
+        "left": {
+          "total": 150,
+          "right": 29,
+          "left": 29,
+          "rejected": 92
+        },
+        "right": {
+          "total": 150,
+          "right": 38,
+          "left": 21,
+          "rejected": 91
+        }
+      }
+    },
+    "by_person": [
+      {
+        "person": 10,
+        "quality_rejects": 7,
+        "methods": {
+          "day1_frozen": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 10,
+              "left": 3,
+              "rejected": 87
+            },
+            "left": {
+              "total": 50,
+              "right": 15,
+              "left": 3,
+              "rejected": 32
+            },
+            "right": {
+              "total": 50,
+              "right": 20,
+              "left": 3,
+              "rejected": 27
+            }
+          },
+          "day2_aligned": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 2,
+              "left": 6,
+              "rejected": 92
+            },
+            "left": {
+              "total": 50,
+              "right": 4,
+              "left": 11,
+              "rejected": 35
+            },
+            "right": {
+              "total": 50,
+              "right": 8,
+              "left": 5,
+              "rejected": 37
+            }
+          },
+          "aligned_hard_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 5,
+              "left": 3,
+              "rejected": 92
+            },
+            "left": {
+              "total": 50,
+              "right": 11,
+              "left": 3,
+              "rejected": 36
+            },
+            "right": {
+              "total": 50,
+              "right": 15,
+              "left": 3,
+              "rejected": 32
+            }
+          },
+          "aligned_uniform_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 7,
+              "left": 3,
+              "rejected": 90
+            },
+            "left": {
+              "total": 50,
+              "right": 11,
+              "left": 3,
+              "rejected": 36
+            },
+            "right": {
+              "total": 50,
+              "right": 15,
+              "left": 3,
+              "rejected": 32
+            }
+          },
+          "frozen_candidate": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 10,
+              "left": 3,
+              "rejected": 87
+            },
+            "left": {
+              "total": 50,
+              "right": 15,
+              "left": 3,
+              "rejected": 32
+            },
+            "right": {
+              "total": 50,
+              "right": 20,
+              "left": 3,
+              "rejected": 27
+            }
+          },
+          "selected_policy": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 10,
+              "left": 3,
+              "rejected": 87
+            },
+            "left": {
+              "total": 50,
+              "right": 15,
+              "left": 3,
+              "rejected": 32
+            },
+            "right": {
+              "total": 50,
+              "right": 20,
+              "left": 3,
+              "rejected": 27
+            }
+          }
+        }
+      },
+      {
+        "person": 11,
+        "quality_rejects": 18,
+        "methods": {
+          "day1_frozen": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 0,
+              "left": 3,
+              "rejected": 97
+            },
+            "left": {
+              "total": 50,
+              "right": 2,
+              "left": 17,
+              "rejected": 31
+            },
+            "right": {
+              "total": 50,
+              "right": 1,
+              "left": 11,
+              "rejected": 38
+            }
+          },
+          "day2_aligned": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 0,
+              "left": 0,
+              "rejected": 100
+            },
+            "left": {
+              "total": 50,
+              "right": 2,
+              "left": 1,
+              "rejected": 47
+            },
+            "right": {
+              "total": 50,
+              "right": 1,
+              "left": 2,
+              "rejected": 47
+            }
+          },
+          "aligned_hard_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 0,
+              "left": 3,
+              "rejected": 97
+            },
+            "left": {
+              "total": 50,
+              "right": 1,
+              "left": 17,
+              "rejected": 32
+            },
+            "right": {
+              "total": 50,
+              "right": 0,
+              "left": 11,
+              "rejected": 39
+            }
+          },
+          "aligned_uniform_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 0,
+              "left": 3,
+              "rejected": 97
+            },
+            "left": {
+              "total": 50,
+              "right": 1,
+              "left": 17,
+              "rejected": 32
+            },
+            "right": {
+              "total": 50,
+              "right": 0,
+              "left": 11,
+              "rejected": 39
+            }
+          },
+          "frozen_candidate": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 0,
+              "left": 3,
+              "rejected": 97
+            },
+            "left": {
+              "total": 50,
+              "right": 2,
+              "left": 17,
+              "rejected": 31
+            },
+            "right": {
+              "total": 50,
+              "right": 1,
+              "left": 11,
+              "rejected": 38
+            }
+          },
+          "selected_policy": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 0,
+              "left": 3,
+              "rejected": 97
+            },
+            "left": {
+              "total": 50,
+              "right": 2,
+              "left": 17,
+              "rejected": 31
+            },
+            "right": {
+              "total": 50,
+              "right": 1,
+              "left": 11,
+              "rejected": 38
+            }
+          }
+        }
+      },
+      {
+        "person": 12,
+        "quality_rejects": 4,
+        "methods": {
+          "day1_frozen": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 4,
+              "left": 8,
+              "rejected": 88
+            },
+            "left": {
+              "total": 50,
+              "right": 12,
+              "left": 9,
+              "rejected": 29
+            },
+            "right": {
+              "total": 50,
+              "right": 17,
+              "left": 7,
+              "rejected": 26
+            }
+          },
+          "day2_aligned": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 4,
+              "left": 5,
+              "rejected": 91
+            },
+            "left": {
+              "total": 50,
+              "right": 12,
+              "left": 6,
+              "rejected": 32
+            },
+            "right": {
+              "total": 50,
+              "right": 18,
+              "left": 4,
+              "rejected": 28
+            }
+          },
+          "aligned_hard_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 3,
+              "left": 8,
+              "rejected": 89
+            },
+            "left": {
+              "total": 50,
+              "right": 11,
+              "left": 9,
+              "rejected": 30
+            },
+            "right": {
+              "total": 50,
+              "right": 18,
+              "left": 7,
+              "rejected": 25
+            }
+          },
+          "aligned_uniform_fixed": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 3,
+              "left": 8,
+              "rejected": 89
+            },
+            "left": {
+              "total": 50,
+              "right": 12,
+              "left": 9,
+              "rejected": 29
+            },
+            "right": {
+              "total": 50,
+              "right": 18,
+              "left": 7,
+              "rejected": 25
+            }
+          },
+          "frozen_candidate": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 4,
+              "left": 8,
+              "rejected": 88
+            },
+            "left": {
+              "total": 50,
+              "right": 12,
+              "left": 9,
+              "rejected": 29
+            },
+            "right": {
+              "total": 50,
+              "right": 19,
+              "left": 7,
+              "rejected": 24
+            }
+          },
+          "selected_policy": {
+            "fixation_proxy": {
+              "total": 100,
+              "right": 4,
+              "left": 8,
+              "rejected": 88
+            },
+            "left": {
+              "total": 50,
+              "right": 12,
+              "left": 9,
+              "rejected": 29
+            },
+            "right": {
+              "total": 50,
+              "right": 17,
+              "left": 7,
+              "rejected": 26
+            }
+          }
+        }
+      }
+    ],
+    "paired_frozen_candidate": {
+      "0": {
+        "added": 0,
+        "removed": 0,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "1": {
+        "added": 0,
+        "removed": 0,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "2": {
+        "added": 2,
+        "removed": 0,
+        "people": 3,
+        "people_new": 1,
+        "people_net_increase": 1
+      }
+    },
+    "paired_hard_fixed": {
+      "0": {
+        "added": 0,
+        "removed": 6,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "1": {
+        "added": 0,
+        "removed": 6,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "2": {
+        "added": 1,
+        "removed": 6,
+        "people": 3,
+        "people_new": 1,
+        "people_net_increase": 1
+      }
+    },
+    "paired_uniform_fixed": {
+      "0": {
+        "added": 0,
+        "removed": 4,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "1": {
+        "added": 0,
+        "removed": 5,
+        "people": 3,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "2": {
+        "added": 1,
+        "removed": 6,
+        "people": 3,
+        "people_new": 1,
+        "people_net_increase": 1
+      }
+    }
+  },
+  "seconds": 9.89
+}

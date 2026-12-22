@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.9.0 — 2026-12-22
+
+- New OpenBMI pinned BIDS cohort: 12 participants, 20 real recordings, daily calibration and independently held subject groups; named BIDS label validation and file SHA-256 provenance.
+- Causal prefix-only cross-date log-covariance alignment, nine central EEG channels, first-day grouped personal learning, first-day held-block hard-negative verifier, fixed quality rejection.
+- Class-protected right recovery/veto, uniform-verifier ablation, separate development and audit groups, paired segment-level and person-level evidence; conservative fallback on insufficient independent support. Cue-segmented offline benchmark only; no command or SDK changes.
+
 ## 2.8.0 — 2026-12-22
 
 - New truly unused external test subjects: PhysioNet S037–049 (39 imagined left/right hand EDF records), AlexMI/NEMAR nm000138 v1.0.2 (8 original FIF recordings of right hand, feet, rest). Freeze model and policies before fresh test labels; no tuning on fresh cohorts.

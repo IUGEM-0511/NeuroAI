@@ -597,3 +597,7 @@ python -m neuroai.fresh_cohort_report
 ```
 
 Downloads the original source EEG (if missing), including 13 disjoint new PhysioNet people and eight AlexMI (NEMAR pinned original FIF source) people. Use `--preloaded` for verified local data. Refit and exactly verify the v2.7 standalone hand-head historical scores; assess those heads on new PhysioNet participants. Separately evaluate portable C3/Cz/C4 log-covariance models on both cohorts, with earlier 60-second unlabeled reference excluded from scoring. No changes to live SDK or earlier command stack. Output aggregate metrics and file hashes only; see [research protocol](../benchmarks/v2.8.0/README.md).
+
+## v2.9.0 — OpenBMI cross-date offline experiment
+
+Run `python -m neuroai.openbmi_benchmark --workers 4` after installing the benchmark extra. It downloads the pinned OpenBMI NEMAR BIDS subset (~6 GB), verifies the versioned file manifest, and writes aggregate scores only. Use `--preloaded` to avoid downloads. The experiment is cue-segmented, not a streaming command decoder: first-day personalized heads, chronological held-out hard-negative fitting, first-60-second unlabeled day-two covariance alignment, and a separate policy-development and independent audit cohort. The existing SDK and command policies remain unchanged. See [protocol and actual results](../benchmarks/v2.9.0/README.md).
