@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.8.0 — 2026-12-22
+
+- New truly unused external test subjects: PhysioNet S037–049 (39 imagined left/right hand EDF records), AlexMI/NEMAR nm000138 v1.0.2 (8 original FIF recordings of right hand, feet, rest). Freeze model and policies before fresh test labels; no tuning on fresh cohorts.
+- Exact deterministic replay of all historical v2.7 standalone source/pooled hand-head cutoff results before scoring new PhysioNet people; not a rerun of full personalized command stack.
+- Portable explicitly ordered C3/Cz/C4 filter-band cross-spectral covariance, SPD shrinkage, log-Euclidean reference alignment from a fixed earlier 60 s unlabeled prefix, same scored windows for aligned and unaligned heads. Zero target label training; no target future reference.
+- Paired class-level screening on known development cohort and separate source audit, no candidate accepted; fixed cutoffs remain diagnostic. Unknown transition output and false right from feet/rest independently reported. No physical command changes.
+
 ## 2.7.0 — 2026-12-22
 
 - Newly download 108 real unilateral hand-imagery EDFs from 36 PhysioNet EEGMMIDB participants; source train S001–018, independent source risk audit S019–030, final external test S031–036, three imagery-only runs/person. Harmonize explicit 17 shared electrodes, 160→250 Hz per complete 1.5 s window and fixed spectral feature extraction.

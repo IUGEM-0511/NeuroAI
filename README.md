@@ -2,6 +2,27 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.8.0 — Fresh external EEG cohorts and portable domain alignment
+
+21 new independent people, 47 real files (238 MB): 13 PhysioNet S037–049 and eight AlexMI right/feet/rest people. All fresh data reserved for test. Exact old standalone v2.7 hand-head control reproduction; not a rerun of its full personalized command stack. New portable C3/Cz/C4 covariance heads with or without log-Euclidean prefix alignment; fixed first 60 s unlabeled, excluded from scoring, no target label fit.
+
+| Model | Correct right / total | Rest false right | Left false right | Total false right |
+|---|---:|---:|---:|---:|
+| bnci_only | 154/1257 | 230 | 102 | 332 |
+| physionet_only | 86/1257 | 74 | 34 | 108 |
+| combined | 24/1257 | 30 | 19 | 49 |
+
+| Cohort | Method | Correct right / total | False right from rest | From left | From feet | Total false right | Unknown transition right outputs |
+|---|---|---:|---:|---:|---:|---:|---:|
+| physionet | raw | 6/1066 | 8 | 3 | — | 11 | 4 |
+| physionet | aligned | 30/1066 | 35 | 8 | — | 43 | 49 |
+| alexmi | raw | 0/286 | 1 | — | 0 | 1 | 9 |
+| alexmi | aligned | 3/286 | 10 | — | 1 | 11 | 104 |
+
+**Finding:** v2.7 combined standalone generalization on new 13-person PhysioNet cohort reduces false right (332 to 49 relative to BNCI only) but also reduces correct right (154 to 24). Portable alignment at the fixed .70 cutoff recovers 24 additional correct right windows on PhysioNet and 3 on AlexMI, while adding 32 and 10 net false right outputs, respectively. AlexMI additionally demonstrates 1 feet→right output and increased unknown-transition outputs after alignment. No aligned cutoff qualified on historical development set, so no new policy is approved; no adjustment using fresh EEG results. This is not a general claim that alignment worsens every possible threshold; full fixed-cutoff curves are provided. Keep prior stable command strategy unchanged; portable comparator is research only. New data now consumed as test, and cannot be reused as a new blind test in a future release.
+
+[Full protocol/results](benchmarks/v2.8.0/README.md) · [Metrics](benchmarks/v2.8.0/metrics.json) · [Data provenance](benchmarks/v2.8.0/fresh_manifest.json) · [Offline report](benchmarks/v2.8.0/report.html)
+
 ## v2.7.0 — Cross-dataset hand transfer and class-specific statistical risk
 
 108 real unilateral motor-imagery recordings from 36 new-to-movement

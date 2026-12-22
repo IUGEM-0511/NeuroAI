@@ -1,4 +1,4 @@
-# NeuroAI v2.7 developer guide
+# NeuroAI v2.8 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -588,3 +588,12 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m neuroai.tra
 ```
 
 This downloads the public PhysioNet EEGMMIDB unilateral imagery sessions R04/R08/R12 for 36 people and the existing BNCI/rest references if needed. To reuse verified local files pass `--preloaded`. It produces aggregate JSON and a source/size/SHA-256 manifest in the ignored `reports/v2.7.0/` directory. See [protocol](../benchmarks/v2.7.0/README.md). No saved per-person scores, EEG or weights are uploaded. Fit/class-specific score, audit and additive-only utilities are in `neuroai.transfer_risk`; they are research functions, not a live SDK or physical command profile. The statistical source screen uses independent subject any-event indicators and a multiplicity-corrected one-sided Clopper-Pearson bound; it is not a guarantee of risk under distribution shift.
+
+## v2.8 genuinely new external motor imagery evaluation
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m neuroai.fresh_cohort_benchmark --workers 4
+python -m neuroai.fresh_cohort_report
+```
+
+Downloads the original source EEG (if missing), including 13 disjoint new PhysioNet people and eight AlexMI (NEMAR pinned original FIF source) people. Use `--preloaded` for verified local data. Refit and exactly verify the v2.7 standalone hand-head historical scores; assess those heads on new PhysioNet participants. Separately evaluate portable C3/Cz/C4 log-covariance models on both cohorts, with earlier 60-second unlabeled reference excluded from scoring. No changes to live SDK or earlier command stack. Output aggregate metrics and file hashes only; see [research protocol](../benchmarks/v2.8.0/README.md).
