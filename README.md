@@ -2,6 +2,39 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v2.3.0 — Adaptive risk allocation and causal evidence
+
+Shared empirical risk caps with gate-only class-specific allocations; quality-weighted
+one-to-three completed-window evidence; reset on invalid/gross shift or stratum
+transition. Frozen audit tiers, conflict abstention. Matched v2.2 refit and
+prespecified allocation-only, temporal-only, combined and half-budget ablations.
+No E tuning, no virtual-command pipeline changes, no real-world safety claim.
+
+| Method | Original idle false / wrong / correct | White idle false / wrong / correct | Mixed idle false / wrong / correct | EOG idle false / wrong / correct |
+|---|---:|---:|---:|---:|
+| v2.2 matched | 0.04%/0.26%/2.11% | 0.04%/0.04%/0.26% | 0.04%/0.10%/0.27% | 0.04%/0.16%/0.88% |
+| Adaptive allocation only | 0.28%/0.75%/3.55% | 0.68%/0.32%/0.64% | 0.36%/0.31%/0.83% | 0.12%/0.41%/1.32% |
+| Temporal evidence only | 0.28%/0.41%/2.70% | 0.20%/0.18%/0.32% | 0.04%/0.10%/0.55% | 0.08%/0.14%/0.99% |
+| Adaptive + temporal | 0.44%/0.61%/3.59% | 0.60%/0.37%/0.62% | 0.28%/0.30%/1.07% | 0.12%/0.21%/1.28% |
+| Combined half-budget | 0.28%/0.41%/2.70% | 0.20%/0.18%/0.32% | 0.04%/0.10%/0.55% | 0.08%/0.14%/0.99% |
+
+Idle false denominator: valid idle; wrong/correct denominator: valid active. Same label set for all methods.
+
+- Adaptive allocation only: better correct-active recall with neither idle nor wrong-direction window rate higher in no condition; also neither trial risk higher in no condition; not demonstrated in Original, White 10 µV, Mixed simulated artifacts, EOG injection. Rest active counts no higher in both eye conditions: True. Descriptive comparison only.
+- Temporal evidence only: better correct-active recall with neither idle nor wrong-direction window rate higher in Mixed simulated artifacts; also neither trial risk higher in Mixed simulated artifacts; not demonstrated in Original, White 10 µV, EOG injection. Rest active counts no higher in both eye conditions: True. Descriptive comparison only.
+- Adaptive + temporal: better correct-active recall with neither idle nor wrong-direction window rate higher in no condition; also neither trial risk higher in no condition; not demonstrated in Original, White 10 µV, Mixed simulated artifacts, EOG injection. Rest active counts no higher in both eye conditions: False. Descriptive comparison only.
+- Combined half-budget: better correct-active recall with neither idle nor wrong-direction window rate higher in Mixed simulated artifacts; also neither trial risk higher in Mixed simulated artifacts; not demonstrated in Original, White 10 µV, EOG injection. Rest active counts no higher in both eye conditions: True. Descriptive comparison only.
+
+In mixed synthetic artifacts, temporal-only and combined half-budget recovered 53
+correct movement windows versus 26 for v2.2, with the same 1 idle false and 10
+wrong-direction windows, and wrong-direction trials falling from 10 to 9.
+Correct movement precision rose from 70.27% to 82.81%. Other conditions did
+not meet the same-risk recall criterion; some per-class errors rose even in
+mixed. Full-budget combined also produced two false active rest windows.
+No global safety or recall breakthrough is claimed.
+
+[Full protocol and results](benchmarks/v2.3.0/README.md) · [Metrics](benchmarks/v2.3.0/metrics.json) · [Offline report](benchmarks/v2.3.0/report.html)
+
 ## v2.2.0 — Class-specific risk budgets and precommitted fallback
 
 Four independent emitted-class policies, two nested backup tiers fixed before

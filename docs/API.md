@@ -1,4 +1,4 @@
-# NeuroAI v2.2 developer guide
+# NeuroAI v2.3 developer guide
 
 Research only. Non-invasive 250 Hz EEG with an explicit 17-electrode montage. Virtual commands are not physical control signals, medical decisions, or calibrated probabilities. No profile is inferred automatically. Obtain authority to process each recording or live source; do not upload EEG or individual model parameters.
 
@@ -457,3 +457,10 @@ Use `--preloaded` only when all BNCI2a and PhysioNet rest files are already cach
 `neuroai.tiered_risk.select_tiers` uses independent gate-selection records to choose each emitted movement class's primary fusion and thresholds. Two fixed, nested tighter alternatives are derived before the audit. `audit_tiers` evaluates the family on separate held-out records and selects the first passing tier per class, or disables that class. The same audit records are used for all tiers, so this is empirical selection, not a statistical guarantee. `decisions` accepts synchronized expert-fusion records and returns labels 1–4 or -1 (abstention), plus conflicting-window count; no explicit idle label. Missing/failed audit is a veto. Conflicting positive classes abstain. No threshold change on E, no substitution of a runner-up, no physical command integration.
 
 The four emitted classes receive equal shares of full empirical idle-window, idle-trial, rest-recording, wrong-direction-window and wrong-direction-trial budgets. Direction risk is checked per other true movement class, condition, and supported shift strata. Selection uses 80% of each allocation; audit checks the allocation itself. `direction_metrics` reports exact wrong positive labels, correct positive labels, and missing/idle classifications. See [benchmark protocol](../benchmarks/v2.2.0/README.md). The existing research/virtual SDK is unchanged.
+
+
+## v2.3 adaptive allocation and causal evidence (offline research)
+
+`neuroai.adaptive_evidence.select_policies` searches five prespecified variants with shared source/personal heads: matched v2.2, adaptive budget only, temporal evidence only, combined, and half-budget combined. The full 16-unit joint budget is split among classes in two-unit steps (minimum 2 and maximum 10 units per class); half-budget uses eight units and one-unit steps. The same class share applies to each empirical risk type. Allocation and one-to-three-window history are learned on T5 only. A one-window view is identical to v2.2; longer views use quality-weighted trailing average on a contiguous, same non-gross stratum history, with unsupported histories prohibited from emitting. Current motor votes are retained only if the pooled winner matches the current winner; current activity votes are not fabricated. All decisions use completed windows only.
+
+`audit_policies` checks the already frozen tiers on T6, selects first passing tier or off, and never reallocates risk after audit. `decisions` returns labels 1–4 or -1 and conflict counts for each variant, rejects gross shift and conflicts, and requires synchronized chronology. There is no online risk reallocation, hidden adaptation on E, or physical command integration. The empirical budget and same-audit tier choice do not establish a statistical risk bound. See [protocol](../benchmarks/v2.3.0/README.md).

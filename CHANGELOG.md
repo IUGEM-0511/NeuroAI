@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.0 — 2026-12-22
+
+- Discrete per-person class risk allocations under a fixed shared empirical cap; gate-only optimization and half-budget ablation, no audit/E reallocation.
+- Causal one-to-three-window quality-weighted trailing evidence, reset on gaps/gross shift/stratum transition; conservative expert vote handling and class-level fallback.
+- Matched v2.2 refit, adaptive-only, temporal-only, combined and half-budget combined; exact movement-window/trial/rest metrics and allocation/history distributions.
+- Fifteen new tests, offline aggregate report and manual reproducible workflow. No hardware or virtual command pipeline changes.
+
 ## 2.2.0 — 2026-12-22
 
 - Per-emitted-class risk allocation, exact wrong-direction window/trial constraints, independent class-specific expert fusion and gate selection.
