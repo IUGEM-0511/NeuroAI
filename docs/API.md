@@ -605,3 +605,7 @@ Run `python -m neuroai.openbmi_benchmark --workers 4` after installing the bench
 ## v3.0.0 — Large-scale OpenBMI cross-date drift diagnostics
 
 The offline experiment is exposed as `python -m neuroai.openbmi_scale_benchmark --workers 12` (install benchmark dependencies first). It uses the version-pinned OpenBMI BIDS recordings, bounded-disk checksum-verified caching, exact prior baseline replay, drift routing, half/full alignment, independent subject-level risk audit and final one-time veto. Generate the aggregate report with `python -m neuroai.openbmi_scale_report`. See [v3.0 protocol](../benchmarks/v3.0.0/README.md). Neither the candidates nor the baseline are validated for real-world actuation, and the existing live SDK policy is unchanged.
+
+## v3.1.0 — Personalized spatial conflict decoder
+
+Run `python -m neuroai.openbmi_spatial_benchmark --workers 12` from repository root with benchmark dependencies (or `--preloaded` with verified v3.0 and v3.1 caches). Covariance-space CSP-style filters, conditional left/right classifier, matched tangent controls, separate bilateral verifier, fixed chronological split and new online-run retrospective challenge. `python -m neuroai.openbmi_spatial_report` generates an aggregate report. See [protocol](../benchmarks/v3.1.0/README.md). No change to live SDK or physical command behavior.

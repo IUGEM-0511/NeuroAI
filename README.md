@@ -2,6 +2,24 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v3.1.0 — Personalized spatial separation and bilateral conflict
+
+122 real BDFs cumulatively (104 previous offline-run recordings, 18 newly acquired online-feedback run-4 recordings of previously evaluated people), verified 5.70 GB new recordings, 3,600 novel run segments. Exact v3.0 control replay, four-band covariance-space CSP-style filters, movement/conditional-hand heads, matched tangent control, separate chronological bilateral verifier and four-error-pair strict no-new-error screen.
+
+| Model | Retrospective 42-person hand AUC | New 18-run hand AUC | Correct left / 900 (new run) | Correct right / 900 (new run) | Total wrong |
+|---|---:|---:|---:|---:|---:|
+| Baseline | .629 | .666 | 264 | 211 | 452 |
+| Source CSP | .645 | .666 | 97 | 171 | 230 |
+| Personal CSP | .663 | .659 | 176 | 208 | 329 |
+| Aligned personal CSP | .651 | .663 | 189 | 231 | 367 |
+| Fixed fusion | .654 | .669 | 180 | 164 | 227 |
+| Frozen conflict candidate | — | — | 265 | 211 | 449 |
+| **Selected fallback** | — | — | **264** | **211** | **452** |
+
+AUC is the per-person median on valid left/right imagery only; recall and errors include rejected segments in denominator. Personal spatial separation improves the old cohort's hand-only AUC but not the new online cohort median, so no universal improvement. Frozen conflict candidate recovered three correct-left outputs with no new wrong in 12-person online audit, then final six runs lost two correct-left outputs and removed three wrong; no statistical promotion (known people and insufficient support). Existing live path unchanged. 372 tests passed locally.
+
+[Protocol and results](benchmarks/v3.1.0/README.md) · [Metrics](benchmarks/v3.1.0/metrics.json) · [Report](benchmarks/v3.1.0/report.html) · [Frozen policy](benchmarks/v3.1.0/frozen_policy.json).
+
 ## v3.0.0 — Large-scale cross-date validation and individual drift awareness
 
 Complete pinned OpenBMI offline-training-run study: 54 people, 104 real original BDFs, 520 files, 29.50 GB of verified source data. Four day-one donors; eight previously evaluated people now development only; 36 entirely new independent audit people and six entirely new final test people. 50 two-date pairs, 42 newly evaluated, 8,400 scored fresh day-two segments. Exact v2.9 reproduction. Partial/full unlabeled reference alignment, individual drift routing, stringent no-new-error person-level screen, final one-time test veto, and pipeline failure decomposition. The live SDK/command path is unchanged.

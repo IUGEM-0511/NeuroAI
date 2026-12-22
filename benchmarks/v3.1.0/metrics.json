@@ -1,0 +1,5501 @@
+{
+  "version": "3.1.0",
+  "protocol": {
+    "dataset": "NEMAR OpenBMI nm000338 v1.0.5",
+    "online_run": "ses-2/acq-test_run-4",
+    "grid": 81,
+    "risk_budget": 0.1,
+    "alpha_per_wrong_pair": 0.0125,
+    "channels": [
+      "FC3",
+      "FC4",
+      "C1",
+      "C2",
+      "C3",
+      "Cz",
+      "C4",
+      "CP3",
+      "CP4"
+    ],
+    "bands": [
+      [
+        4,
+        8
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        13,
+        20
+      ],
+      [
+        20,
+        30
+      ]
+    ],
+    "fresh_recordings": true,
+    "fresh_subjects": false,
+    "release": false,
+    "source_people": 4,
+    "development_people": 8,
+    "retrospective_audit_people": 36,
+    "retrospective_test_people": 6,
+    "online_audit_people": 12,
+    "online_test_people": 6
+  },
+  "data": {
+    "reused_original_recordings": 104,
+    "new_original_recordings": 18,
+    "new_files": 90,
+    "new_bytes": 5699290171,
+    "segments": 3600,
+    "quality_rejected": 294
+  },
+  "v30_replay_exact": true,
+  "frozen": {
+    "params": [
+      0.75,
+      0.6,
+      0.9,
+      0.25
+    ],
+    "eligible": 6,
+    "development": {
+      "0->1": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      },
+      "0->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      },
+      "1->1": {
+        "added": 1,
+        "removed": 0,
+        "people": 8,
+        "people_new": 1
+      },
+      "1->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      },
+      "2->1": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      },
+      "2->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      }
+    }
+  },
+  "retrospective_screen": {
+    "empirical": true,
+    "statistical": false,
+    "reason": "previously_evaluated_subjects_and_insufficient_new_recording_support",
+    "comparison": {
+      "0->1": {
+        "added": 0,
+        "removed": 1,
+        "people": 36,
+        "people_new": 0
+      },
+      "0->2": {
+        "added": 0,
+        "removed": 1,
+        "people": 36,
+        "people_new": 0
+      },
+      "1->1": {
+        "added": 4,
+        "removed": 0,
+        "people": 36,
+        "people_new": 1
+      },
+      "1->2": {
+        "added": 0,
+        "removed": 1,
+        "people": 36,
+        "people_new": 0
+      },
+      "2->1": {
+        "added": 0,
+        "removed": 0,
+        "people": 36,
+        "people_new": 0
+      },
+      "2->2": {
+        "added": 3,
+        "removed": 0,
+        "people": 36,
+        "people_new": 3
+      }
+    },
+    "bounds": {
+      "0->1": {
+        "people": 36,
+        "people_new": 0,
+        "upper": 0.11460637785869263
+      },
+      "0->2": {
+        "people": 36,
+        "people_new": 0,
+        "upper": 0.11460637785869263
+      },
+      "1->2": {
+        "people": 36,
+        "people_new": 0,
+        "upper": 0.11460637785869263
+      },
+      "2->1": {
+        "people": 36,
+        "people_new": 0,
+        "upper": 0.11460637785869263
+      }
+    }
+  },
+  "online_screen": {
+    "empirical": true,
+    "statistical": false,
+    "reason": "previously_evaluated_subjects_and_insufficient_new_recording_support",
+    "comparison": {
+      "0->1": {
+        "added": 0,
+        "removed": 0,
+        "people": 12,
+        "people_new": 0
+      },
+      "0->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 12,
+        "people_new": 0
+      },
+      "1->1": {
+        "added": 3,
+        "removed": 0,
+        "people": 12,
+        "people_new": 1
+      },
+      "1->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 12,
+        "people_new": 0
+      },
+      "2->1": {
+        "added": 0,
+        "removed": 0,
+        "people": 12,
+        "people_new": 0
+      },
+      "2->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 12,
+        "people_new": 0
+      }
+    },
+    "bounds": {
+      "0->1": {
+        "people": 12,
+        "people_new": 0,
+        "upper": 0.3059205794727106
+      },
+      "0->2": {
+        "people": 12,
+        "people_new": 0,
+        "upper": 0.3059205794727106
+      },
+      "1->2": {
+        "people": 12,
+        "people_new": 0,
+        "upper": 0.3059205794727106
+      },
+      "2->1": {
+        "people": 12,
+        "people_new": 0,
+        "upper": 0.3059205794727106
+      }
+    }
+  },
+  "online_final_test_screen": {
+    "empirical": false,
+    "statistical": false,
+    "reason": "previously_evaluated_subjects_and_insufficient_new_recording_support",
+    "comparison": {
+      "0->1": {
+        "added": 0,
+        "removed": 0,
+        "people": 6,
+        "people_new": 0
+      },
+      "0->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 6,
+        "people_new": 0
+      },
+      "1->1": {
+        "added": 0,
+        "removed": 2,
+        "people": 6,
+        "people_new": 0
+      },
+      "1->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 6,
+        "people_new": 0
+      },
+      "2->1": {
+        "added": 0,
+        "removed": 3,
+        "people": 6,
+        "people_new": 0
+      },
+      "2->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 6,
+        "people_new": 0
+      }
+    },
+    "bounds": {
+      "0->1": {
+        "people": 6,
+        "people_new": 0,
+        "upper": 0.5182537580005022
+      },
+      "0->2": {
+        "people": 6,
+        "people_new": 0,
+        "upper": 0.5182537580005022
+      },
+      "1->2": {
+        "people": 6,
+        "people_new": 0,
+        "upper": 0.5182537580005022
+      },
+      "2->1": {
+        "people": 6,
+        "people_new": 0,
+        "upper": 0.5182537580005022
+      }
+    }
+  },
+  "development": {
+    "people": 8,
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 30,
+          "left": 60,
+          "rejected": 710
+        },
+        "left": {
+          "total": 400,
+          "right": 42,
+          "left": 125,
+          "rejected": 233
+        },
+        "right": {
+          "total": 400,
+          "right": 82,
+          "left": 61,
+          "rejected": 257
+        }
+      },
+      "v30_hard_fixed": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 29,
+          "left": 60,
+          "rejected": 711
+        },
+        "left": {
+          "total": 400,
+          "right": 36,
+          "left": 125,
+          "rejected": 239
+        },
+        "right": {
+          "total": 400,
+          "right": 85,
+          "left": 61,
+          "rejected": 254
+        }
+      },
+      "v30_candidate": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 30,
+          "left": 60,
+          "rejected": 710
+        },
+        "left": {
+          "total": 400,
+          "right": 42,
+          "left": 125,
+          "rejected": 233
+        },
+        "right": {
+          "total": 400,
+          "right": 86,
+          "left": 61,
+          "rejected": 253
+        }
+      },
+      "source_csp": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 15,
+          "left": 4,
+          "rejected": 781
+        },
+        "left": {
+          "total": 400,
+          "right": 22,
+          "left": 35,
+          "rejected": 343
+        },
+        "right": {
+          "total": 400,
+          "right": 45,
+          "left": 19,
+          "rejected": 336
+        }
+      },
+      "personal_csp": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 14,
+          "left": 12,
+          "rejected": 774
+        },
+        "left": {
+          "total": 400,
+          "right": 26,
+          "left": 67,
+          "rejected": 307
+        },
+        "right": {
+          "total": 400,
+          "right": 62,
+          "left": 32,
+          "rejected": 306
+        }
+      },
+      "aligned_personal_csp": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 10,
+          "left": 17,
+          "rejected": 773
+        },
+        "left": {
+          "total": 400,
+          "right": 21,
+          "left": 59,
+          "rejected": 320
+        },
+        "right": {
+          "total": 400,
+          "right": 53,
+          "left": 23,
+          "rejected": 324
+        }
+      },
+      "tangent_two_stage": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 18,
+          "left": 16,
+          "rejected": 766
+        },
+        "left": {
+          "total": 400,
+          "right": 30,
+          "left": 91,
+          "rejected": 279
+        },
+        "right": {
+          "total": 400,
+          "right": 57,
+          "left": 48,
+          "rejected": 295
+        }
+      },
+      "fusion_two_stage": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 17,
+          "left": 11,
+          "rejected": 772
+        },
+        "left": {
+          "total": 400,
+          "right": 19,
+          "left": 63,
+          "rejected": 318
+        },
+        "right": {
+          "total": 400,
+          "right": 54,
+          "left": 32,
+          "rejected": 314
+        }
+      },
+      "conflict_agreement": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 3,
+          "left": 6,
+          "rejected": 791
+        },
+        "left": {
+          "total": 400,
+          "right": 9,
+          "left": 38,
+          "rejected": 353
+        },
+        "right": {
+          "total": 400,
+          "right": 28,
+          "left": 17,
+          "rejected": 355
+        }
+      },
+      "conflict_fixed": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 31,
+          "left": 60,
+          "rejected": 709
+        },
+        "left": {
+          "total": 400,
+          "right": 42,
+          "left": 125,
+          "rejected": 233
+        },
+        "right": {
+          "total": 400,
+          "right": 83,
+          "left": 61,
+          "rejected": 256
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 30,
+          "left": 60,
+          "rejected": 710
+        },
+        "left": {
+          "total": 400,
+          "right": 42,
+          "left": 126,
+          "rejected": 232
+        },
+        "right": {
+          "total": 400,
+          "right": 82,
+          "left": 61,
+          "rejected": 257
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 800,
+          "right": 30,
+          "left": 60,
+          "rejected": 710
+        },
+        "left": {
+          "total": 400,
+          "right": 42,
+          "left": 125,
+          "rejected": 233
+        },
+        "right": {
+          "total": 400,
+          "right": 82,
+          "left": 61,
+          "rejected": 257
+        }
+      }
+    },
+    "paired": {
+      "v30_hard_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 7,
+          "removed": 8,
+          "people": 8,
+          "people_new": 3
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 4,
+          "removed": 10,
+          "people": 8,
+          "people_new": 3
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 13,
+          "removed": 10,
+          "people": 8,
+          "people_new": 6
+        }
+      },
+      "v30_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 4,
+          "removed": 0,
+          "people": 8,
+          "people_new": 2
+        }
+      },
+      "source_csp": {
+        "0->1": {
+          "added": 3,
+          "removed": 59,
+          "people": 8,
+          "people_new": 3
+        },
+        "0->2": {
+          "added": 13,
+          "removed": 28,
+          "people": 8,
+          "people_new": 7
+        },
+        "1->1": {
+          "added": 8,
+          "removed": 98,
+          "people": 8,
+          "people_new": 5
+        },
+        "1->2": {
+          "added": 9,
+          "removed": 29,
+          "people": 8,
+          "people_new": 5
+        },
+        "2->1": {
+          "added": 10,
+          "removed": 52,
+          "people": 8,
+          "people_new": 4
+        },
+        "2->2": {
+          "added": 17,
+          "removed": 54,
+          "people": 8,
+          "people_new": 6
+        }
+      },
+      "personal_csp": {
+        "0->1": {
+          "added": 5,
+          "removed": 53,
+          "people": 8,
+          "people_new": 3
+        },
+        "0->2": {
+          "added": 9,
+          "removed": 25,
+          "people": 8,
+          "people_new": 5
+        },
+        "1->1": {
+          "added": 24,
+          "removed": 82,
+          "people": 8,
+          "people_new": 7
+        },
+        "1->2": {
+          "added": 16,
+          "removed": 32,
+          "people": 8,
+          "people_new": 6
+        },
+        "2->1": {
+          "added": 13,
+          "removed": 42,
+          "people": 8,
+          "people_new": 5
+        },
+        "2->2": {
+          "added": 24,
+          "removed": 44,
+          "people": 8,
+          "people_new": 8
+        }
+      },
+      "aligned_personal_csp": {
+        "0->1": {
+          "added": 12,
+          "removed": 55,
+          "people": 8,
+          "people_new": 3
+        },
+        "0->2": {
+          "added": 8,
+          "removed": 28,
+          "people": 8,
+          "people_new": 4
+        },
+        "1->1": {
+          "added": 18,
+          "removed": 84,
+          "people": 8,
+          "people_new": 6
+        },
+        "1->2": {
+          "added": 14,
+          "removed": 35,
+          "people": 8,
+          "people_new": 8
+        },
+        "2->1": {
+          "added": 12,
+          "removed": 50,
+          "people": 8,
+          "people_new": 4
+        },
+        "2->2": {
+          "added": 26,
+          "removed": 55,
+          "people": 8,
+          "people_new": 5
+        }
+      },
+      "tangent_two_stage": {
+        "0->1": {
+          "added": 2,
+          "removed": 46,
+          "people": 8,
+          "people_new": 2
+        },
+        "0->2": {
+          "added": 5,
+          "removed": 17,
+          "people": 8,
+          "people_new": 4
+        },
+        "1->1": {
+          "added": 9,
+          "removed": 43,
+          "people": 8,
+          "people_new": 5
+        },
+        "1->2": {
+          "added": 8,
+          "removed": 20,
+          "people": 8,
+          "people_new": 5
+        },
+        "2->1": {
+          "added": 8,
+          "removed": 21,
+          "people": 8,
+          "people_new": 5
+        },
+        "2->2": {
+          "added": 11,
+          "removed": 36,
+          "people": 8,
+          "people_new": 6
+        }
+      },
+      "fusion_two_stage": {
+        "0->1": {
+          "added": 2,
+          "removed": 51,
+          "people": 8,
+          "people_new": 2
+        },
+        "0->2": {
+          "added": 9,
+          "removed": 22,
+          "people": 8,
+          "people_new": 5
+        },
+        "1->1": {
+          "added": 11,
+          "removed": 73,
+          "people": 8,
+          "people_new": 6
+        },
+        "1->2": {
+          "added": 4,
+          "removed": 27,
+          "people": 8,
+          "people_new": 3
+        },
+        "2->1": {
+          "added": 4,
+          "removed": 33,
+          "people": 8,
+          "people_new": 3
+        },
+        "2->2": {
+          "added": 12,
+          "removed": 40,
+          "people": 8,
+          "people_new": 7
+        }
+      },
+      "conflict_agreement": {
+        "0->1": {
+          "added": 0,
+          "removed": 54,
+          "people": 8,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 1,
+          "removed": 28,
+          "people": 8,
+          "people_new": 1
+        },
+        "1->1": {
+          "added": 3,
+          "removed": 90,
+          "people": 8,
+          "people_new": 3
+        },
+        "1->2": {
+          "added": 2,
+          "removed": 35,
+          "people": 8,
+          "people_new": 1
+        },
+        "2->1": {
+          "added": 1,
+          "removed": 45,
+          "people": 8,
+          "people_new": 1
+        },
+        "2->2": {
+          "added": 4,
+          "removed": 58,
+          "people": 8,
+          "people_new": 4
+        }
+      },
+      "conflict_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 1,
+          "removed": 0,
+          "people": 8,
+          "people_new": 1
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 1,
+          "removed": 0,
+          "people": 8,
+          "people_new": 1
+        }
+      },
+      "frozen_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 1,
+          "removed": 0,
+          "people": 8,
+          "people_new": 1
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        }
+      },
+      "selected_policy": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 8,
+          "people_new": 0
+        }
+      }
+    },
+    "hand_discrimination": {
+      "baseline_margin": {
+        "auc": {
+          "people": 8,
+          "median": 0.6317224952741021,
+          "mean": 0.6686398682027781
+        },
+        "balanced_accuracy": {
+          "people": 8,
+          "median": 0.6093478260869566,
+          "mean": 0.6234840400691168
+        }
+      },
+      "source_csp": {
+        "auc": {
+          "people": 8,
+          "median": 0.638,
+          "mean": 0.6528471893343946
+        },
+        "balanced_accuracy": {
+          "people": 8,
+          "median": 0.6159237379162191,
+          "mean": 0.6049736141596227
+        }
+      },
+      "personal_csp": {
+        "auc": {
+          "people": 8,
+          "median": 0.626598865784499,
+          "mean": 0.6817351411881039
+        },
+        "balanced_accuracy": {
+          "people": 8,
+          "median": 0.5900000000000001,
+          "mean": 0.6402081679353664
+        }
+      },
+      "aligned_personal_csp": {
+        "auc": {
+          "people": 8,
+          "median": 0.6219625708884688,
+          "mean": 0.6769464452719701
+        },
+        "balanced_accuracy": {
+          "people": 8,
+          "median": 0.567608695652174,
+          "mean": 0.612073389996731
+        }
+      },
+      "tangent_two_stage": {
+        "auc": {
+          "people": 8,
+          "median": 0.6285379962192816,
+          "mean": 0.6637627832746869
+        },
+        "balanced_accuracy": {
+          "people": 8,
+          "median": 0.5839130434782609,
+          "mean": 0.613751225890814
+        }
+      },
+      "fusion_two_stage": {
+        "auc": {
+          "people": 8,
+          "median": 0.6334676748582231,
+          "mean": 0.6842417424197815
+        },
+        "balanced_accuracy": {
+          "people": 8,
+          "median": 0.5889130434782609,
+          "mean": 0.6229148181011535
+        }
+      }
+    },
+    "active_hand_conflict": {
+      "conflicting": 3,
+      "both_active": 104
+    }
+  },
+  "retrospective_audit": {
+    "people": 36,
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 137,
+          "left": 318,
+          "rejected": 3145
+        },
+        "left": {
+          "total": 1800,
+          "right": 177,
+          "left": 616,
+          "rejected": 1007
+        },
+        "right": {
+          "total": 1800,
+          "right": 467,
+          "left": 289,
+          "rejected": 1044
+        }
+      },
+      "v30_hard_fixed": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 132,
+          "left": 318,
+          "rejected": 3150
+        },
+        "left": {
+          "total": 1800,
+          "right": 166,
+          "left": 616,
+          "rejected": 1018
+        },
+        "right": {
+          "total": 1800,
+          "right": 498,
+          "left": 289,
+          "rejected": 1013
+        }
+      },
+      "v30_candidate": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 142,
+          "left": 318,
+          "rejected": 3140
+        },
+        "left": {
+          "total": 1800,
+          "right": 181,
+          "left": 616,
+          "rejected": 1003
+        },
+        "right": {
+          "total": 1800,
+          "right": 481,
+          "left": 289,
+          "rejected": 1030
+        }
+      },
+      "source_csp": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 99,
+          "left": 103,
+          "rejected": 3398
+        },
+        "left": {
+          "total": 1800,
+          "right": 168,
+          "left": 278,
+          "rejected": 1354
+        },
+        "right": {
+          "total": 1800,
+          "right": 361,
+          "left": 102,
+          "rejected": 1337
+        }
+      },
+      "personal_csp": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 98,
+          "left": 133,
+          "rejected": 3369
+        },
+        "left": {
+          "total": 1800,
+          "right": 118,
+          "left": 468,
+          "rejected": 1214
+        },
+        "right": {
+          "total": 1800,
+          "right": 409,
+          "left": 185,
+          "rejected": 1206
+        }
+      },
+      "aligned_personal_csp": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 87,
+          "left": 102,
+          "rejected": 3411
+        },
+        "left": {
+          "total": 1800,
+          "right": 146,
+          "left": 377,
+          "rejected": 1277
+        },
+        "right": {
+          "total": 1800,
+          "right": 423,
+          "left": 136,
+          "rejected": 1241
+        }
+      },
+      "tangent_two_stage": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 80,
+          "left": 157,
+          "rejected": 3363
+        },
+        "left": {
+          "total": 1800,
+          "right": 132,
+          "left": 442,
+          "rejected": 1226
+        },
+        "right": {
+          "total": 1800,
+          "right": 309,
+          "left": 217,
+          "rejected": 1274
+        }
+      },
+      "fusion_two_stage": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 57,
+          "left": 132,
+          "rejected": 3411
+        },
+        "left": {
+          "total": 1800,
+          "right": 105,
+          "left": 432,
+          "rejected": 1263
+        },
+        "right": {
+          "total": 1800,
+          "right": 332,
+          "left": 171,
+          "rejected": 1297
+        }
+      },
+      "conflict_agreement": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 29,
+          "left": 53,
+          "rejected": 3518
+        },
+        "left": {
+          "total": 1800,
+          "right": 46,
+          "left": 275,
+          "rejected": 1479
+        },
+        "right": {
+          "total": 1800,
+          "right": 192,
+          "left": 101,
+          "rejected": 1507
+        }
+      },
+      "conflict_fixed": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 136,
+          "left": 317,
+          "rejected": 3147
+        },
+        "left": {
+          "total": 1800,
+          "right": 177,
+          "left": 623,
+          "rejected": 1000
+        },
+        "right": {
+          "total": 1800,
+          "right": 470,
+          "left": 289,
+          "rejected": 1041
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 136,
+          "left": 317,
+          "rejected": 3147
+        },
+        "left": {
+          "total": 1800,
+          "right": 176,
+          "left": 620,
+          "rejected": 1004
+        },
+        "right": {
+          "total": 1800,
+          "right": 470,
+          "left": 289,
+          "rejected": 1041
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 3600,
+          "right": 137,
+          "left": 318,
+          "rejected": 3145
+        },
+        "left": {
+          "total": 1800,
+          "right": 177,
+          "left": 616,
+          "rejected": 1007
+        },
+        "right": {
+          "total": 1800,
+          "right": 467,
+          "left": 289,
+          "rejected": 1044
+        }
+      }
+    },
+    "paired": {
+      "v30_hard_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 38,
+          "removed": 43,
+          "people": 36,
+          "people_new": 13
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 20,
+          "removed": 31,
+          "people": 36,
+          "people_new": 10
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 85,
+          "removed": 54,
+          "people": 36,
+          "people_new": 14
+        }
+      },
+      "v30_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 5,
+          "removed": 0,
+          "people": 36,
+          "people_new": 5
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 4,
+          "removed": 0,
+          "people": 36,
+          "people_new": 3
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 14,
+          "removed": 0,
+          "people": 36,
+          "people_new": 8
+        }
+      },
+      "source_csp": {
+        "0->1": {
+          "added": 36,
+          "removed": 251,
+          "people": 36,
+          "people_new": 19
+        },
+        "0->2": {
+          "added": 66,
+          "removed": 104,
+          "people": 36,
+          "people_new": 24
+        },
+        "1->1": {
+          "added": 64,
+          "removed": 402,
+          "people": 36,
+          "people_new": 19
+        },
+        "1->2": {
+          "added": 100,
+          "removed": 109,
+          "people": 36,
+          "people_new": 24
+        },
+        "2->1": {
+          "added": 37,
+          "removed": 224,
+          "people": 36,
+          "people_new": 16
+        },
+        "2->2": {
+          "added": 172,
+          "removed": 278,
+          "people": 36,
+          "people_new": 30
+        }
+      },
+      "personal_csp": {
+        "0->1": {
+          "added": 45,
+          "removed": 230,
+          "people": 36,
+          "people_new": 19
+        },
+        "0->2": {
+          "added": 65,
+          "removed": 104,
+          "people": 36,
+          "people_new": 24
+        },
+        "1->1": {
+          "added": 140,
+          "removed": 288,
+          "people": 36,
+          "people_new": 29
+        },
+        "1->2": {
+          "added": 64,
+          "removed": 123,
+          "people": 36,
+          "people_new": 22
+        },
+        "2->1": {
+          "added": 64,
+          "removed": 168,
+          "people": 36,
+          "people_new": 22
+        },
+        "2->2": {
+          "added": 162,
+          "removed": 220,
+          "people": 36,
+          "people_new": 30
+        }
+      },
+      "aligned_personal_csp": {
+        "0->1": {
+          "added": 50,
+          "removed": 266,
+          "people": 36,
+          "people_new": 17
+        },
+        "0->2": {
+          "added": 62,
+          "removed": 112,
+          "people": 36,
+          "people_new": 20
+        },
+        "1->1": {
+          "added": 118,
+          "removed": 357,
+          "people": 36,
+          "people_new": 23
+        },
+        "1->2": {
+          "added": 91,
+          "removed": 122,
+          "people": 36,
+          "people_new": 28
+        },
+        "2->1": {
+          "added": 57,
+          "removed": 210,
+          "people": 36,
+          "people_new": 16
+        },
+        "2->2": {
+          "added": 196,
+          "removed": 240,
+          "people": 36,
+          "people_new": 33
+        }
+      },
+      "tangent_two_stage": {
+        "0->1": {
+          "added": 25,
+          "removed": 186,
+          "people": 36,
+          "people_new": 13
+        },
+        "0->2": {
+          "added": 19,
+          "removed": 76,
+          "people": 36,
+          "people_new": 14
+        },
+        "1->1": {
+          "added": 29,
+          "removed": 203,
+          "people": 36,
+          "people_new": 17
+        },
+        "1->2": {
+          "added": 21,
+          "removed": 66,
+          "people": 36,
+          "people_new": 13
+        },
+        "2->1": {
+          "added": 21,
+          "removed": 93,
+          "people": 36,
+          "people_new": 15
+        },
+        "2->2": {
+          "added": 27,
+          "removed": 185,
+          "people": 36,
+          "people_new": 18
+        }
+      },
+      "fusion_two_stage": {
+        "0->1": {
+          "added": 22,
+          "removed": 208,
+          "people": 36,
+          "people_new": 16
+        },
+        "0->2": {
+          "added": 17,
+          "removed": 97,
+          "people": 36,
+          "people_new": 10
+        },
+        "1->1": {
+          "added": 67,
+          "removed": 251,
+          "people": 36,
+          "people_new": 24
+        },
+        "1->2": {
+          "added": 24,
+          "removed": 96,
+          "people": 36,
+          "people_new": 14
+        },
+        "2->1": {
+          "added": 24,
+          "removed": 142,
+          "people": 36,
+          "people_new": 17
+        },
+        "2->2": {
+          "added": 65,
+          "removed": 200,
+          "people": 36,
+          "people_new": 23
+        }
+      },
+      "conflict_agreement": {
+        "0->1": {
+          "added": 2,
+          "removed": 267,
+          "people": 36,
+          "people_new": 2
+        },
+        "0->2": {
+          "added": 4,
+          "removed": 112,
+          "people": 36,
+          "people_new": 4
+        },
+        "1->1": {
+          "added": 13,
+          "removed": 354,
+          "people": 36,
+          "people_new": 8
+        },
+        "1->2": {
+          "added": 8,
+          "removed": 139,
+          "people": 36,
+          "people_new": 6
+        },
+        "2->1": {
+          "added": 2,
+          "removed": 190,
+          "people": 36,
+          "people_new": 2
+        },
+        "2->2": {
+          "added": 9,
+          "removed": 284,
+          "people": 36,
+          "people_new": 7
+        }
+      },
+      "conflict_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 1,
+          "people": 36,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 1,
+          "people": 36,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 7,
+          "removed": 0,
+          "people": 36,
+          "people_new": 3
+        },
+        "1->2": {
+          "added": 1,
+          "removed": 1,
+          "people": 36,
+          "people_new": 1
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 3,
+          "removed": 0,
+          "people": 36,
+          "people_new": 3
+        }
+      },
+      "frozen_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 1,
+          "people": 36,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 1,
+          "people": 36,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 4,
+          "removed": 0,
+          "people": 36,
+          "people_new": 1
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 1,
+          "people": 36,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 3,
+          "removed": 0,
+          "people": 36,
+          "people_new": 3
+        }
+      },
+      "selected_policy": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 36,
+          "people_new": 0
+        }
+      }
+    },
+    "hand_discrimination": {
+      "baseline_margin": {
+        "auc": {
+          "people": 36,
+          "median": 0.6401825264989717,
+          "mean": 0.6848073327293962
+        },
+        "balanced_accuracy": {
+          "people": 36,
+          "median": 0.600704496915045,
+          "mean": 0.6308122531215576
+        }
+      },
+      "source_csp": {
+        "auc": {
+          "people": 36,
+          "median": 0.6482,
+          "mean": 0.6944763062314234
+        },
+        "balanced_accuracy": {
+          "people": 36,
+          "median": 0.59,
+          "mean": 0.6391541334606242
+        }
+      },
+      "personal_csp": {
+        "auc": {
+          "people": 36,
+          "median": 0.6803132415757001,
+          "mean": 0.7022249380884434
+        },
+        "balanced_accuracy": {
+          "people": 36,
+          "median": 0.6216666666666666,
+          "mean": 0.6544132394936417
+        }
+      },
+      "aligned_personal_csp": {
+        "auc": {
+          "people": 36,
+          "median": 0.6744812925170067,
+          "mean": 0.7039408111527943
+        },
+        "balanced_accuracy": {
+          "people": 36,
+          "median": 0.6353656462585033,
+          "mean": 0.655893849895347
+        }
+      },
+      "tangent_two_stage": {
+        "auc": {
+          "people": 36,
+          "median": 0.6305980066445183,
+          "mean": 0.6790643927250248
+        },
+        "balanced_accuracy": {
+          "people": 36,
+          "median": 0.5705205852363828,
+          "mean": 0.6193397335052602
+        }
+      },
+      "fusion_two_stage": {
+        "auc": {
+          "people": 36,
+          "median": 0.6746000000000001,
+          "mean": 0.7009763114030536
+        },
+        "balanced_accuracy": {
+          "people": 36,
+          "median": 0.6126957759848125,
+          "mean": 0.6559431753606177
+        }
+      }
+    },
+    "active_hand_conflict": {
+      "conflicting": 38,
+      "both_active": 734
+    }
+  },
+  "retrospective_test": {
+    "people": 6,
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 72,
+          "left": 34,
+          "rejected": 494
+        },
+        "left": {
+          "total": 300,
+          "right": 53,
+          "left": 66,
+          "rejected": 181
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 29,
+          "rejected": 213
+        }
+      },
+      "v30_hard_fixed": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 61,
+          "left": 34,
+          "rejected": 505
+        },
+        "left": {
+          "total": 300,
+          "right": 45,
+          "left": 66,
+          "rejected": 189
+        },
+        "right": {
+          "total": 300,
+          "right": 68,
+          "left": 29,
+          "rejected": 203
+        }
+      },
+      "v30_candidate": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 72,
+          "left": 34,
+          "rejected": 494
+        },
+        "left": {
+          "total": 300,
+          "right": 53,
+          "left": 66,
+          "rejected": 181
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 29,
+          "rejected": 213
+        }
+      },
+      "source_csp": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 16,
+          "left": 7,
+          "rejected": 577
+        },
+        "left": {
+          "total": 300,
+          "right": 27,
+          "left": 27,
+          "rejected": 246
+        },
+        "right": {
+          "total": 300,
+          "right": 30,
+          "left": 20,
+          "rejected": 250
+        }
+      },
+      "personal_csp": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 18,
+          "left": 19,
+          "rejected": 563
+        },
+        "left": {
+          "total": 300,
+          "right": 31,
+          "left": 54,
+          "rejected": 215
+        },
+        "right": {
+          "total": 300,
+          "right": 35,
+          "left": 37,
+          "rejected": 228
+        }
+      },
+      "aligned_personal_csp": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 18,
+          "left": 14,
+          "rejected": 568
+        },
+        "left": {
+          "total": 300,
+          "right": 27,
+          "left": 48,
+          "rejected": 225
+        },
+        "right": {
+          "total": 300,
+          "right": 31,
+          "left": 26,
+          "rejected": 243
+        }
+      },
+      "tangent_two_stage": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 37,
+          "left": 15,
+          "rejected": 548
+        },
+        "left": {
+          "total": 300,
+          "right": 31,
+          "left": 41,
+          "rejected": 228
+        },
+        "right": {
+          "total": 300,
+          "right": 33,
+          "left": 19,
+          "rejected": 248
+        }
+      },
+      "fusion_two_stage": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 22,
+          "left": 13,
+          "rejected": 565
+        },
+        "left": {
+          "total": 300,
+          "right": 27,
+          "left": 38,
+          "rejected": 235
+        },
+        "right": {
+          "total": 300,
+          "right": 25,
+          "left": 22,
+          "rejected": 253
+        }
+      },
+      "conflict_agreement": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 10,
+          "left": 5,
+          "rejected": 585
+        },
+        "left": {
+          "total": 300,
+          "right": 8,
+          "left": 22,
+          "rejected": 270
+        },
+        "right": {
+          "total": 300,
+          "right": 7,
+          "left": 11,
+          "rejected": 282
+        }
+      },
+      "conflict_fixed": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 72,
+          "left": 34,
+          "rejected": 494
+        },
+        "left": {
+          "total": 300,
+          "right": 53,
+          "left": 65,
+          "rejected": 182
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 29,
+          "rejected": 213
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 72,
+          "left": 34,
+          "rejected": 494
+        },
+        "left": {
+          "total": 300,
+          "right": 53,
+          "left": 65,
+          "rejected": 182
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 29,
+          "rejected": 213
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 72,
+          "left": 34,
+          "rejected": 494
+        },
+        "left": {
+          "total": 300,
+          "right": 53,
+          "left": 66,
+          "rejected": 181
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 29,
+          "rejected": 213
+        }
+      }
+    },
+    "paired": {
+      "v30_hard_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 3,
+          "removed": 14,
+          "people": 6,
+          "people_new": 2
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 6,
+          "removed": 14,
+          "people": 6,
+          "people_new": 3
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 16,
+          "removed": 6,
+          "people": 6,
+          "people_new": 4
+        }
+      },
+      "v30_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        }
+      },
+      "source_csp": {
+        "0->1": {
+          "added": 2,
+          "removed": 29,
+          "people": 6,
+          "people_new": 1
+        },
+        "0->2": {
+          "added": 10,
+          "removed": 66,
+          "people": 6,
+          "people_new": 2
+        },
+        "1->1": {
+          "added": 7,
+          "removed": 46,
+          "people": 6,
+          "people_new": 4
+        },
+        "1->2": {
+          "added": 18,
+          "removed": 44,
+          "people": 6,
+          "people_new": 5
+        },
+        "2->1": {
+          "added": 14,
+          "removed": 23,
+          "people": 6,
+          "people_new": 4
+        },
+        "2->2": {
+          "added": 20,
+          "removed": 48,
+          "people": 6,
+          "people_new": 4
+        }
+      },
+      "personal_csp": {
+        "0->1": {
+          "added": 12,
+          "removed": 27,
+          "people": 6,
+          "people_new": 2
+        },
+        "0->2": {
+          "added": 6,
+          "removed": 60,
+          "people": 6,
+          "people_new": 2
+        },
+        "1->1": {
+          "added": 26,
+          "removed": 38,
+          "people": 6,
+          "people_new": 4
+        },
+        "1->2": {
+          "added": 18,
+          "removed": 40,
+          "people": 6,
+          "people_new": 4
+        },
+        "2->1": {
+          "added": 22,
+          "removed": 14,
+          "people": 6,
+          "people_new": 5
+        },
+        "2->2": {
+          "added": 25,
+          "removed": 48,
+          "people": 6,
+          "people_new": 4
+        }
+      },
+      "aligned_personal_csp": {
+        "0->1": {
+          "added": 11,
+          "removed": 31,
+          "people": 6,
+          "people_new": 3
+        },
+        "0->2": {
+          "added": 10,
+          "removed": 64,
+          "people": 6,
+          "people_new": 3
+        },
+        "1->1": {
+          "added": 25,
+          "removed": 43,
+          "people": 6,
+          "people_new": 4
+        },
+        "1->2": {
+          "added": 15,
+          "removed": 41,
+          "people": 6,
+          "people_new": 5
+        },
+        "2->1": {
+          "added": 16,
+          "removed": 19,
+          "people": 6,
+          "people_new": 4
+        },
+        "2->2": {
+          "added": 19,
+          "removed": 46,
+          "people": 6,
+          "people_new": 6
+        }
+      },
+      "tangent_two_stage": {
+        "0->1": {
+          "added": 6,
+          "removed": 25,
+          "people": 6,
+          "people_new": 3
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 35,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 5,
+          "removed": 30,
+          "people": 6,
+          "people_new": 4
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 22,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 5,
+          "removed": 15,
+          "people": 6,
+          "people_new": 2
+        },
+        "2->2": {
+          "added": 3,
+          "removed": 28,
+          "people": 6,
+          "people_new": 3
+        }
+      },
+      "fusion_two_stage": {
+        "0->1": {
+          "added": 5,
+          "removed": 26,
+          "people": 6,
+          "people_new": 1
+        },
+        "0->2": {
+          "added": 2,
+          "removed": 52,
+          "people": 6,
+          "people_new": 1
+        },
+        "1->1": {
+          "added": 10,
+          "removed": 38,
+          "people": 6,
+          "people_new": 2
+        },
+        "1->2": {
+          "added": 4,
+          "removed": 30,
+          "people": 6,
+          "people_new": 2
+        },
+        "2->1": {
+          "added": 6,
+          "removed": 13,
+          "people": 6,
+          "people_new": 2
+        },
+        "2->2": {
+          "added": 8,
+          "removed": 41,
+          "people": 6,
+          "people_new": 3
+        }
+      },
+      "conflict_agreement": {
+        "0->1": {
+          "added": 1,
+          "removed": 30,
+          "people": 6,
+          "people_new": 1
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 62,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 2,
+          "removed": 46,
+          "people": 6,
+          "people_new": 2
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 45,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 2,
+          "removed": 20,
+          "people": 6,
+          "people_new": 1
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 51,
+          "people": 6,
+          "people_new": 0
+        }
+      },
+      "conflict_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 1,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        }
+      },
+      "frozen_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 1,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        }
+      },
+      "selected_policy": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        }
+      }
+    },
+    "hand_discrimination": {
+      "baseline_margin": {
+        "auc": {
+          "people": 6,
+          "median": 0.5743711859189107,
+          "mean": 0.5962974163941096
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5534439955445638,
+          "mean": 0.573154801235943
+        }
+      },
+      "source_csp": {
+        "auc": {
+          "people": 6,
+          "median": 0.5745962732919254,
+          "mean": 0.5870843628085379
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5642120863146368,
+          "mean": 0.5668462056422939
+        }
+      },
+      "personal_csp": {
+        "auc": {
+          "people": 6,
+          "median": 0.57076218242399,
+          "mean": 0.5903169604914594
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5326653325530027,
+          "mean": 0.5582058059116338
+        }
+      },
+      "aligned_personal_csp": {
+        "auc": {
+          "people": 6,
+          "median": 0.5673802582257392,
+          "mean": 0.5870854178730904
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5448989031320206,
+          "mean": 0.5538098384589729
+        }
+      },
+      "tangent_two_stage": {
+        "auc": {
+          "people": 6,
+          "median": 0.5706136935697084,
+          "mean": 0.5862034556985777
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5063265306122449,
+          "mean": 0.5475979346410164
+        }
+      },
+      "fusion_two_stage": {
+        "auc": {
+          "people": 6,
+          "median": 0.5703194321206744,
+          "mean": 0.5969647705890867
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5358251996450755,
+          "mean": 0.5576992202986654
+        }
+      }
+    },
+    "active_hand_conflict": {
+      "conflicting": 7,
+      "both_active": 70
+    }
+  },
+  "retrospective_combined": {
+    "people": 42,
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 209,
+          "left": 352,
+          "rejected": 3639
+        },
+        "left": {
+          "total": 2100,
+          "right": 230,
+          "left": 682,
+          "rejected": 1188
+        },
+        "right": {
+          "total": 2100,
+          "right": 525,
+          "left": 318,
+          "rejected": 1257
+        }
+      },
+      "v30_hard_fixed": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 193,
+          "left": 352,
+          "rejected": 3655
+        },
+        "left": {
+          "total": 2100,
+          "right": 211,
+          "left": 682,
+          "rejected": 1207
+        },
+        "right": {
+          "total": 2100,
+          "right": 566,
+          "left": 318,
+          "rejected": 1216
+        }
+      },
+      "v30_candidate": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 214,
+          "left": 352,
+          "rejected": 3634
+        },
+        "left": {
+          "total": 2100,
+          "right": 234,
+          "left": 682,
+          "rejected": 1184
+        },
+        "right": {
+          "total": 2100,
+          "right": 539,
+          "left": 318,
+          "rejected": 1243
+        }
+      },
+      "source_csp": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 115,
+          "left": 110,
+          "rejected": 3975
+        },
+        "left": {
+          "total": 2100,
+          "right": 195,
+          "left": 305,
+          "rejected": 1600
+        },
+        "right": {
+          "total": 2100,
+          "right": 391,
+          "left": 122,
+          "rejected": 1587
+        }
+      },
+      "personal_csp": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 116,
+          "left": 152,
+          "rejected": 3932
+        },
+        "left": {
+          "total": 2100,
+          "right": 149,
+          "left": 522,
+          "rejected": 1429
+        },
+        "right": {
+          "total": 2100,
+          "right": 444,
+          "left": 222,
+          "rejected": 1434
+        }
+      },
+      "aligned_personal_csp": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 105,
+          "left": 116,
+          "rejected": 3979
+        },
+        "left": {
+          "total": 2100,
+          "right": 173,
+          "left": 425,
+          "rejected": 1502
+        },
+        "right": {
+          "total": 2100,
+          "right": 454,
+          "left": 162,
+          "rejected": 1484
+        }
+      },
+      "tangent_two_stage": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 117,
+          "left": 172,
+          "rejected": 3911
+        },
+        "left": {
+          "total": 2100,
+          "right": 163,
+          "left": 483,
+          "rejected": 1454
+        },
+        "right": {
+          "total": 2100,
+          "right": 342,
+          "left": 236,
+          "rejected": 1522
+        }
+      },
+      "fusion_two_stage": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 79,
+          "left": 145,
+          "rejected": 3976
+        },
+        "left": {
+          "total": 2100,
+          "right": 132,
+          "left": 470,
+          "rejected": 1498
+        },
+        "right": {
+          "total": 2100,
+          "right": 357,
+          "left": 193,
+          "rejected": 1550
+        }
+      },
+      "conflict_agreement": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 39,
+          "left": 58,
+          "rejected": 4103
+        },
+        "left": {
+          "total": 2100,
+          "right": 54,
+          "left": 297,
+          "rejected": 1749
+        },
+        "right": {
+          "total": 2100,
+          "right": 199,
+          "left": 112,
+          "rejected": 1789
+        }
+      },
+      "conflict_fixed": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 208,
+          "left": 351,
+          "rejected": 3641
+        },
+        "left": {
+          "total": 2100,
+          "right": 230,
+          "left": 688,
+          "rejected": 1182
+        },
+        "right": {
+          "total": 2100,
+          "right": 528,
+          "left": 318,
+          "rejected": 1254
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 208,
+          "left": 351,
+          "rejected": 3641
+        },
+        "left": {
+          "total": 2100,
+          "right": 229,
+          "left": 685,
+          "rejected": 1186
+        },
+        "right": {
+          "total": 2100,
+          "right": 528,
+          "left": 318,
+          "rejected": 1254
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 4200,
+          "right": 209,
+          "left": 352,
+          "rejected": 3639
+        },
+        "left": {
+          "total": 2100,
+          "right": 230,
+          "left": 682,
+          "rejected": 1188
+        },
+        "right": {
+          "total": 2100,
+          "right": 525,
+          "left": 318,
+          "rejected": 1257
+        }
+      }
+    },
+    "paired": {
+      "v30_hard_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 41,
+          "removed": 57,
+          "people": 42,
+          "people_new": 15
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 26,
+          "removed": 45,
+          "people": 42,
+          "people_new": 13
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 101,
+          "removed": 60,
+          "people": 42,
+          "people_new": 18
+        }
+      },
+      "v30_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 5,
+          "removed": 0,
+          "people": 42,
+          "people_new": 5
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 4,
+          "removed": 0,
+          "people": 42,
+          "people_new": 3
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 14,
+          "removed": 0,
+          "people": 42,
+          "people_new": 8
+        }
+      },
+      "source_csp": {
+        "0->1": {
+          "added": 38,
+          "removed": 280,
+          "people": 42,
+          "people_new": 20
+        },
+        "0->2": {
+          "added": 76,
+          "removed": 170,
+          "people": 42,
+          "people_new": 26
+        },
+        "1->1": {
+          "added": 71,
+          "removed": 448,
+          "people": 42,
+          "people_new": 23
+        },
+        "1->2": {
+          "added": 118,
+          "removed": 153,
+          "people": 42,
+          "people_new": 29
+        },
+        "2->1": {
+          "added": 51,
+          "removed": 247,
+          "people": 42,
+          "people_new": 20
+        },
+        "2->2": {
+          "added": 192,
+          "removed": 326,
+          "people": 42,
+          "people_new": 34
+        }
+      },
+      "personal_csp": {
+        "0->1": {
+          "added": 57,
+          "removed": 257,
+          "people": 42,
+          "people_new": 21
+        },
+        "0->2": {
+          "added": 71,
+          "removed": 164,
+          "people": 42,
+          "people_new": 26
+        },
+        "1->1": {
+          "added": 166,
+          "removed": 326,
+          "people": 42,
+          "people_new": 33
+        },
+        "1->2": {
+          "added": 82,
+          "removed": 163,
+          "people": 42,
+          "people_new": 26
+        },
+        "2->1": {
+          "added": 86,
+          "removed": 182,
+          "people": 42,
+          "people_new": 27
+        },
+        "2->2": {
+          "added": 187,
+          "removed": 268,
+          "people": 42,
+          "people_new": 34
+        }
+      },
+      "aligned_personal_csp": {
+        "0->1": {
+          "added": 61,
+          "removed": 297,
+          "people": 42,
+          "people_new": 20
+        },
+        "0->2": {
+          "added": 72,
+          "removed": 176,
+          "people": 42,
+          "people_new": 23
+        },
+        "1->1": {
+          "added": 143,
+          "removed": 400,
+          "people": 42,
+          "people_new": 27
+        },
+        "1->2": {
+          "added": 106,
+          "removed": 163,
+          "people": 42,
+          "people_new": 33
+        },
+        "2->1": {
+          "added": 73,
+          "removed": 229,
+          "people": 42,
+          "people_new": 20
+        },
+        "2->2": {
+          "added": 215,
+          "removed": 286,
+          "people": 42,
+          "people_new": 39
+        }
+      },
+      "tangent_two_stage": {
+        "0->1": {
+          "added": 31,
+          "removed": 211,
+          "people": 42,
+          "people_new": 16
+        },
+        "0->2": {
+          "added": 19,
+          "removed": 111,
+          "people": 42,
+          "people_new": 14
+        },
+        "1->1": {
+          "added": 34,
+          "removed": 233,
+          "people": 42,
+          "people_new": 21
+        },
+        "1->2": {
+          "added": 21,
+          "removed": 88,
+          "people": 42,
+          "people_new": 13
+        },
+        "2->1": {
+          "added": 26,
+          "removed": 108,
+          "people": 42,
+          "people_new": 17
+        },
+        "2->2": {
+          "added": 30,
+          "removed": 213,
+          "people": 42,
+          "people_new": 21
+        }
+      },
+      "fusion_two_stage": {
+        "0->1": {
+          "added": 27,
+          "removed": 234,
+          "people": 42,
+          "people_new": 17
+        },
+        "0->2": {
+          "added": 19,
+          "removed": 149,
+          "people": 42,
+          "people_new": 11
+        },
+        "1->1": {
+          "added": 77,
+          "removed": 289,
+          "people": 42,
+          "people_new": 26
+        },
+        "1->2": {
+          "added": 28,
+          "removed": 126,
+          "people": 42,
+          "people_new": 16
+        },
+        "2->1": {
+          "added": 30,
+          "removed": 155,
+          "people": 42,
+          "people_new": 19
+        },
+        "2->2": {
+          "added": 73,
+          "removed": 241,
+          "people": 42,
+          "people_new": 26
+        }
+      },
+      "conflict_agreement": {
+        "0->1": {
+          "added": 3,
+          "removed": 297,
+          "people": 42,
+          "people_new": 3
+        },
+        "0->2": {
+          "added": 4,
+          "removed": 174,
+          "people": 42,
+          "people_new": 4
+        },
+        "1->1": {
+          "added": 15,
+          "removed": 400,
+          "people": 42,
+          "people_new": 10
+        },
+        "1->2": {
+          "added": 8,
+          "removed": 184,
+          "people": 42,
+          "people_new": 6
+        },
+        "2->1": {
+          "added": 4,
+          "removed": 210,
+          "people": 42,
+          "people_new": 3
+        },
+        "2->2": {
+          "added": 9,
+          "removed": 335,
+          "people": 42,
+          "people_new": 7
+        }
+      },
+      "conflict_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 1,
+          "people": 42,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 1,
+          "people": 42,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 7,
+          "removed": 1,
+          "people": 42,
+          "people_new": 3
+        },
+        "1->2": {
+          "added": 1,
+          "removed": 1,
+          "people": 42,
+          "people_new": 1
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 3,
+          "removed": 0,
+          "people": 42,
+          "people_new": 3
+        }
+      },
+      "frozen_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 1,
+          "people": 42,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 1,
+          "people": 42,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 4,
+          "removed": 1,
+          "people": 42,
+          "people_new": 1
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 1,
+          "people": 42,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 3,
+          "removed": 0,
+          "people": 42,
+          "people_new": 3
+        }
+      },
+      "selected_policy": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 42,
+          "people_new": 0
+        }
+      }
+    },
+    "hand_discrimination": {
+      "baseline_margin": {
+        "auc": {
+          "people": 42,
+          "median": 0.6290175605125772,
+          "mean": 0.6721630589672125
+        },
+        "balanced_accuracy": {
+          "people": 42,
+          "median": 0.5925794969150451,
+          "mean": 0.6225754742807555
+        }
+      },
+      "source_csp": {
+        "auc": {
+          "people": 42,
+          "median": 0.6445845277645942,
+          "mean": 0.679134600028154
+        },
+        "balanced_accuracy": {
+          "people": 42,
+          "median": 0.59,
+          "mean": 0.628824429486577
+        }
+      },
+      "personal_csp": {
+        "auc": {
+          "people": 42,
+          "median": 0.663468003480462,
+          "mean": 0.6862380841460171
+        },
+        "balanced_accuracy": {
+          "people": 42,
+          "median": 0.6145748299319728,
+          "mean": 0.6406693204104977
+        }
+      },
+      "aligned_personal_csp": {
+        "auc": {
+          "people": 42,
+          "median": 0.6514,
+          "mean": 0.687247183541408
+        },
+        "balanced_accuracy": {
+          "people": 42,
+          "median": 0.6135714285714287,
+          "mean": 0.6413104196901507
+        }
+      },
+      "tangent_two_stage": {
+        "auc": {
+          "people": 42,
+          "median": 0.6148156937193482,
+          "mean": 0.6657985445783895
+        },
+        "balanced_accuracy": {
+          "people": 42,
+          "median": 0.5637596794036763,
+          "mean": 0.6090909050960824
+        }
+      },
+      "fusion_two_stage": {
+        "auc": {
+          "people": 42,
+          "median": 0.654320265780731,
+          "mean": 0.6861175198582012
+        },
+        "balanced_accuracy": {
+          "people": 42,
+          "median": 0.6015816326530612,
+          "mean": 0.6419083246374816
+        }
+      }
+    },
+    "active_hand_conflict": {
+      "conflicting": 45,
+      "both_active": 804
+    }
+  },
+  "online_audit": {
+    "people": 12,
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 50,
+          "left": 102,
+          "rejected": 1048
+        },
+        "left": {
+          "total": 600,
+          "right": 31,
+          "left": 205,
+          "rejected": 364
+        },
+        "right": {
+          "total": 600,
+          "right": 153,
+          "left": 103,
+          "rejected": 344
+        }
+      },
+      "v30_hard_fixed": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 49,
+          "left": 102,
+          "rejected": 1049
+        },
+        "left": {
+          "total": 600,
+          "right": 33,
+          "left": 205,
+          "rejected": 362
+        },
+        "right": {
+          "total": 600,
+          "right": 160,
+          "left": 103,
+          "rejected": 337
+        }
+      },
+      "v30_candidate": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 50,
+          "left": 102,
+          "rejected": 1048
+        },
+        "left": {
+          "total": 600,
+          "right": 32,
+          "left": 205,
+          "rejected": 363
+        },
+        "right": {
+          "total": 600,
+          "right": 154,
+          "left": 103,
+          "rejected": 343
+        }
+      },
+      "source_csp": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 44,
+          "left": 27,
+          "rejected": 1129
+        },
+        "left": {
+          "total": 600,
+          "right": 59,
+          "left": 76,
+          "rejected": 465
+        },
+        "right": {
+          "total": 600,
+          "right": 140,
+          "left": 41,
+          "rejected": 419
+        }
+      },
+      "personal_csp": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 60,
+          "left": 42,
+          "rejected": 1098
+        },
+        "left": {
+          "total": 600,
+          "right": 60,
+          "left": 137,
+          "rejected": 403
+        },
+        "right": {
+          "total": 600,
+          "right": 165,
+          "left": 77,
+          "rejected": 358
+        }
+      },
+      "aligned_personal_csp": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 53,
+          "left": 103,
+          "rejected": 1044
+        },
+        "left": {
+          "total": 600,
+          "right": 47,
+          "left": 166,
+          "rejected": 387
+        },
+        "right": {
+          "total": 600,
+          "right": 171,
+          "left": 60,
+          "rejected": 369
+        }
+      },
+      "tangent_two_stage": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 34,
+          "left": 51,
+          "rejected": 1115
+        },
+        "left": {
+          "total": 600,
+          "right": 21,
+          "left": 157,
+          "rejected": 422
+        },
+        "right": {
+          "total": 600,
+          "right": 108,
+          "left": 75,
+          "rejected": 417
+        }
+      },
+      "fusion_two_stage": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 30,
+          "left": 40,
+          "rejected": 1130
+        },
+        "left": {
+          "total": 600,
+          "right": 30,
+          "left": 145,
+          "rejected": 425
+        },
+        "right": {
+          "total": 600,
+          "right": 133,
+          "left": 68,
+          "rejected": 399
+        }
+      },
+      "conflict_agreement": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 20,
+          "left": 22,
+          "rejected": 1158
+        },
+        "left": {
+          "total": 600,
+          "right": 12,
+          "left": 92,
+          "rejected": 496
+        },
+        "right": {
+          "total": 600,
+          "right": 83,
+          "left": 50,
+          "rejected": 467
+        }
+      },
+      "conflict_fixed": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 50,
+          "left": 103,
+          "rejected": 1047
+        },
+        "left": {
+          "total": 600,
+          "right": 31,
+          "left": 206,
+          "rejected": 363
+        },
+        "right": {
+          "total": 600,
+          "right": 153,
+          "left": 103,
+          "rejected": 344
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 50,
+          "left": 102,
+          "rejected": 1048
+        },
+        "left": {
+          "total": 600,
+          "right": 31,
+          "left": 208,
+          "rejected": 361
+        },
+        "right": {
+          "total": 600,
+          "right": 153,
+          "left": 103,
+          "rejected": 344
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 1200,
+          "right": 50,
+          "left": 102,
+          "rejected": 1048
+        },
+        "left": {
+          "total": 600,
+          "right": 31,
+          "left": 205,
+          "rejected": 364
+        },
+        "right": {
+          "total": 600,
+          "right": 153,
+          "left": 103,
+          "rejected": 344
+        }
+      }
+    },
+    "paired": {
+      "v30_hard_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 9,
+          "removed": 10,
+          "people": 12,
+          "people_new": 4
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 6,
+          "removed": 4,
+          "people": 12,
+          "people_new": 3
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 23,
+          "removed": 16,
+          "people": 12,
+          "people_new": 8
+        }
+      },
+      "v30_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 1,
+          "removed": 0,
+          "people": 12,
+          "people_new": 1
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 1,
+          "removed": 0,
+          "people": 12,
+          "people_new": 1
+        }
+      },
+      "source_csp": {
+        "0->1": {
+          "added": 10,
+          "removed": 85,
+          "people": 12,
+          "people_new": 3
+        },
+        "0->2": {
+          "added": 35,
+          "removed": 41,
+          "people": 12,
+          "people_new": 7
+        },
+        "1->1": {
+          "added": 20,
+          "removed": 149,
+          "people": 12,
+          "people_new": 5
+        },
+        "1->2": {
+          "added": 50,
+          "removed": 22,
+          "people": 12,
+          "people_new": 8
+        },
+        "2->1": {
+          "added": 8,
+          "removed": 70,
+          "people": 12,
+          "people_new": 3
+        },
+        "2->2": {
+          "added": 61,
+          "removed": 74,
+          "people": 12,
+          "people_new": 9
+        }
+      },
+      "personal_csp": {
+        "0->1": {
+          "added": 19,
+          "removed": 79,
+          "people": 12,
+          "people_new": 8
+        },
+        "0->2": {
+          "added": 34,
+          "removed": 24,
+          "people": 12,
+          "people_new": 9
+        },
+        "1->1": {
+          "added": 33,
+          "removed": 101,
+          "people": 12,
+          "people_new": 6
+        },
+        "1->2": {
+          "added": 46,
+          "removed": 17,
+          "people": 12,
+          "people_new": 9
+        },
+        "2->1": {
+          "added": 25,
+          "removed": 51,
+          "people": 12,
+          "people_new": 6
+        },
+        "2->2": {
+          "added": 60,
+          "removed": 48,
+          "people": 12,
+          "people_new": 8
+        }
+      },
+      "aligned_personal_csp": {
+        "0->1": {
+          "added": 65,
+          "removed": 64,
+          "people": 12,
+          "people_new": 10
+        },
+        "0->2": {
+          "added": 33,
+          "removed": 30,
+          "people": 12,
+          "people_new": 11
+        },
+        "1->1": {
+          "added": 66,
+          "removed": 105,
+          "people": 12,
+          "people_new": 11
+        },
+        "1->2": {
+          "added": 35,
+          "removed": 19,
+          "people": 12,
+          "people_new": 10
+        },
+        "2->1": {
+          "added": 21,
+          "removed": 64,
+          "people": 12,
+          "people_new": 6
+        },
+        "2->2": {
+          "added": 59,
+          "removed": 41,
+          "people": 12,
+          "people_new": 11
+        }
+      },
+      "tangent_two_stage": {
+        "0->1": {
+          "added": 11,
+          "removed": 62,
+          "people": 12,
+          "people_new": 4
+        },
+        "0->2": {
+          "added": 10,
+          "removed": 26,
+          "people": 12,
+          "people_new": 5
+        },
+        "1->1": {
+          "added": 9,
+          "removed": 57,
+          "people": 12,
+          "people_new": 5
+        },
+        "1->2": {
+          "added": 6,
+          "removed": 16,
+          "people": 12,
+          "people_new": 5
+        },
+        "2->1": {
+          "added": 10,
+          "removed": 38,
+          "people": 12,
+          "people_new": 5
+        },
+        "2->2": {
+          "added": 5,
+          "removed": 50,
+          "people": 12,
+          "people_new": 4
+        }
+      },
+      "fusion_two_stage": {
+        "0->1": {
+          "added": 10,
+          "removed": 72,
+          "people": 12,
+          "people_new": 4
+        },
+        "0->2": {
+          "added": 9,
+          "removed": 29,
+          "people": 12,
+          "people_new": 7
+        },
+        "1->1": {
+          "added": 20,
+          "removed": 80,
+          "people": 12,
+          "people_new": 6
+        },
+        "1->2": {
+          "added": 14,
+          "removed": 15,
+          "people": 12,
+          "people_new": 7
+        },
+        "2->1": {
+          "added": 12,
+          "removed": 47,
+          "people": 12,
+          "people_new": 5
+        },
+        "2->2": {
+          "added": 28,
+          "removed": 48,
+          "people": 12,
+          "people_new": 8
+        }
+      },
+      "conflict_agreement": {
+        "0->1": {
+          "added": 3,
+          "removed": 83,
+          "people": 12,
+          "people_new": 1
+        },
+        "0->2": {
+          "added": 3,
+          "removed": 33,
+          "people": 12,
+          "people_new": 3
+        },
+        "1->1": {
+          "added": 1,
+          "removed": 114,
+          "people": 12,
+          "people_new": 1
+        },
+        "1->2": {
+          "added": 2,
+          "removed": 21,
+          "people": 12,
+          "people_new": 2
+        },
+        "2->1": {
+          "added": 5,
+          "removed": 58,
+          "people": 12,
+          "people_new": 4
+        },
+        "2->2": {
+          "added": 2,
+          "removed": 72,
+          "people": 12,
+          "people_new": 1
+        }
+      },
+      "conflict_fixed": {
+        "0->1": {
+          "added": 1,
+          "removed": 0,
+          "people": 12,
+          "people_new": 1
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 1,
+          "removed": 0,
+          "people": 12,
+          "people_new": 1
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        }
+      },
+      "frozen_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 3,
+          "removed": 0,
+          "people": 12,
+          "people_new": 1
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        }
+      },
+      "selected_policy": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 12,
+          "people_new": 0
+        }
+      }
+    },
+    "hand_discrimination": {
+      "baseline_margin": {
+        "auc": {
+          "people": 12,
+          "median": 0.6766822156120424,
+          "mean": 0.7063089396157315
+        },
+        "balanced_accuracy": {
+          "people": 12,
+          "median": 0.6397916666666666,
+          "mean": 0.6558739919862769
+        }
+      },
+      "source_csp": {
+        "auc": {
+          "people": 12,
+          "median": 0.7054141786514498,
+          "mean": 0.7009215775060458
+        },
+        "balanced_accuracy": {
+          "people": 12,
+          "median": 0.62,
+          "mean": 0.6282131442038369
+        }
+      },
+      "personal_csp": {
+        "auc": {
+          "people": 12,
+          "median": 0.6806691979117228,
+          "mean": 0.707388408465209
+        },
+        "balanced_accuracy": {
+          "people": 12,
+          "median": 0.615,
+          "mean": 0.6438191482595552
+        }
+      },
+      "aligned_personal_csp": {
+        "auc": {
+          "people": 12,
+          "median": 0.7020488552370651,
+          "mean": 0.7130971803167839
+        },
+        "balanced_accuracy": {
+          "people": 12,
+          "median": 0.6324176356589148,
+          "mean": 0.6507893100410078
+        }
+      },
+      "tangent_two_stage": {
+        "auc": {
+          "people": 12,
+          "median": 0.6620025510204082,
+          "mean": 0.6948997104363356
+        },
+        "balanced_accuracy": {
+          "people": 12,
+          "median": 0.625,
+          "mean": 0.6438822776648895
+        }
+      },
+      "fusion_two_stage": {
+        "auc": {
+          "people": 12,
+          "median": 0.6845463764196863,
+          "mean": 0.7102567928124285
+        },
+        "balanced_accuracy": {
+          "people": 12,
+          "median": 0.6135714285714287,
+          "mean": 0.6445575336252246
+        }
+      }
+    },
+    "active_hand_conflict": {
+      "conflicting": 19,
+      "both_active": 298
+    }
+  },
+  "online_test": {
+    "people": 6,
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 52,
+          "left": 45,
+          "rejected": 503
+        },
+        "left": {
+          "total": 300,
+          "right": 36,
+          "left": 59,
+          "rejected": 205
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 33,
+          "rejected": 209
+        }
+      },
+      "v30_hard_fixed": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 57,
+          "left": 45,
+          "rejected": 498
+        },
+        "left": {
+          "total": 300,
+          "right": 37,
+          "left": 59,
+          "rejected": 204
+        },
+        "right": {
+          "total": 300,
+          "right": 69,
+          "left": 33,
+          "rejected": 198
+        }
+      },
+      "v30_candidate": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 52,
+          "left": 45,
+          "rejected": 503
+        },
+        "left": {
+          "total": 300,
+          "right": 37,
+          "left": 59,
+          "rejected": 204
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 33,
+          "rejected": 209
+        }
+      },
+      "source_csp": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 19,
+          "left": 12,
+          "rejected": 569
+        },
+        "left": {
+          "total": 300,
+          "right": 19,
+          "left": 21,
+          "rejected": 260
+        },
+        "right": {
+          "total": 300,
+          "right": 31,
+          "left": 9,
+          "rejected": 260
+        }
+      },
+      "personal_csp": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 18,
+          "left": 30,
+          "rejected": 552
+        },
+        "left": {
+          "total": 300,
+          "right": 28,
+          "left": 39,
+          "rejected": 233
+        },
+        "right": {
+          "total": 300,
+          "right": 43,
+          "left": 14,
+          "rejected": 243
+        }
+      },
+      "aligned_personal_csp": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 37,
+          "left": 19,
+          "rejected": 544
+        },
+        "left": {
+          "total": 300,
+          "right": 40,
+          "left": 23,
+          "rejected": 237
+        },
+        "right": {
+          "total": 300,
+          "right": 60,
+          "left": 8,
+          "rejected": 232
+        }
+      },
+      "tangent_two_stage": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 25,
+          "left": 24,
+          "rejected": 551
+        },
+        "left": {
+          "total": 300,
+          "right": 26,
+          "left": 47,
+          "rejected": 227
+        },
+        "right": {
+          "total": 300,
+          "right": 36,
+          "left": 23,
+          "rejected": 241
+        }
+      },
+      "fusion_two_stage": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 10,
+          "left": 20,
+          "rejected": 570
+        },
+        "left": {
+          "total": 300,
+          "right": 17,
+          "left": 35,
+          "rejected": 248
+        },
+        "right": {
+          "total": 300,
+          "right": 31,
+          "left": 12,
+          "rejected": 257
+        }
+      },
+      "conflict_agreement": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 3,
+          "left": 7,
+          "rejected": 590
+        },
+        "left": {
+          "total": 300,
+          "right": 5,
+          "left": 17,
+          "rejected": 278
+        },
+        "right": {
+          "total": 300,
+          "right": 8,
+          "left": 5,
+          "rejected": 287
+        }
+      },
+      "conflict_fixed": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 52,
+          "left": 45,
+          "rejected": 503
+        },
+        "left": {
+          "total": 300,
+          "right": 36,
+          "left": 57,
+          "rejected": 207
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 30,
+          "rejected": 212
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 52,
+          "left": 45,
+          "rejected": 503
+        },
+        "left": {
+          "total": 300,
+          "right": 36,
+          "left": 57,
+          "rejected": 207
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 30,
+          "rejected": 212
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 600,
+          "right": 52,
+          "left": 45,
+          "rejected": 503
+        },
+        "left": {
+          "total": 300,
+          "right": 36,
+          "left": 59,
+          "rejected": 205
+        },
+        "right": {
+          "total": 300,
+          "right": 58,
+          "left": 33,
+          "rejected": 209
+        }
+      }
+    },
+    "paired": {
+      "v30_hard_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 13,
+          "removed": 8,
+          "people": 6,
+          "people_new": 3
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 11,
+          "removed": 10,
+          "people": 6,
+          "people_new": 3
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 19,
+          "removed": 8,
+          "people": 6,
+          "people_new": 4
+        }
+      },
+      "v30_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 1,
+          "removed": 0,
+          "people": 6,
+          "people_new": 1
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        }
+      },
+      "source_csp": {
+        "0->1": {
+          "added": 8,
+          "removed": 41,
+          "people": 6,
+          "people_new": 4
+        },
+        "0->2": {
+          "added": 16,
+          "removed": 49,
+          "people": 6,
+          "people_new": 6
+        },
+        "1->1": {
+          "added": 8,
+          "removed": 46,
+          "people": 6,
+          "people_new": 4
+        },
+        "1->2": {
+          "added": 16,
+          "removed": 33,
+          "people": 6,
+          "people_new": 4
+        },
+        "2->1": {
+          "added": 5,
+          "removed": 29,
+          "people": 6,
+          "people_new": 3
+        },
+        "2->2": {
+          "added": 18,
+          "removed": 45,
+          "people": 6,
+          "people_new": 4
+        }
+      },
+      "personal_csp": {
+        "0->1": {
+          "added": 19,
+          "removed": 34,
+          "people": 6,
+          "people_new": 4
+        },
+        "0->2": {
+          "added": 12,
+          "removed": 46,
+          "people": 6,
+          "people_new": 4
+        },
+        "1->1": {
+          "added": 18,
+          "removed": 38,
+          "people": 6,
+          "people_new": 4
+        },
+        "1->2": {
+          "added": 24,
+          "removed": 32,
+          "people": 6,
+          "people_new": 5
+        },
+        "2->1": {
+          "added": 7,
+          "removed": 26,
+          "people": 6,
+          "people_new": 3
+        },
+        "2->2": {
+          "added": 27,
+          "removed": 42,
+          "people": 6,
+          "people_new": 4
+        }
+      },
+      "aligned_personal_csp": {
+        "0->1": {
+          "added": 13,
+          "removed": 39,
+          "people": 6,
+          "people_new": 4
+        },
+        "0->2": {
+          "added": 28,
+          "removed": 43,
+          "people": 6,
+          "people_new": 4
+        },
+        "1->1": {
+          "added": 9,
+          "removed": 45,
+          "people": 6,
+          "people_new": 3
+        },
+        "1->2": {
+          "added": 30,
+          "removed": 26,
+          "people": 6,
+          "people_new": 4
+        },
+        "2->1": {
+          "added": 2,
+          "removed": 27,
+          "people": 6,
+          "people_new": 1
+        },
+        "2->2": {
+          "added": 36,
+          "removed": 34,
+          "people": 6,
+          "people_new": 6
+        }
+      },
+      "tangent_two_stage": {
+        "0->1": {
+          "added": 5,
+          "removed": 26,
+          "people": 6,
+          "people_new": 3
+        },
+        "0->2": {
+          "added": 1,
+          "removed": 28,
+          "people": 6,
+          "people_new": 1
+        },
+        "1->1": {
+          "added": 7,
+          "removed": 19,
+          "people": 6,
+          "people_new": 2
+        },
+        "1->2": {
+          "added": 3,
+          "removed": 13,
+          "people": 6,
+          "people_new": 3
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 10,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 1,
+          "removed": 23,
+          "people": 6,
+          "people_new": 1
+        }
+      },
+      "fusion_two_stage": {
+        "0->1": {
+          "added": 8,
+          "removed": 33,
+          "people": 6,
+          "people_new": 3
+        },
+        "0->2": {
+          "added": 1,
+          "removed": 43,
+          "people": 6,
+          "people_new": 1
+        },
+        "1->1": {
+          "added": 3,
+          "removed": 27,
+          "people": 6,
+          "people_new": 2
+        },
+        "1->2": {
+          "added": 6,
+          "removed": 25,
+          "people": 6,
+          "people_new": 4
+        },
+        "2->1": {
+          "added": 1,
+          "removed": 22,
+          "people": 6,
+          "people_new": 1
+        },
+        "2->2": {
+          "added": 10,
+          "removed": 37,
+          "people": 6,
+          "people_new": 3
+        }
+      },
+      "conflict_agreement": {
+        "0->1": {
+          "added": 0,
+          "removed": 38,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 49,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 42,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 1,
+          "removed": 32,
+          "people": 6,
+          "people_new": 1
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 28,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 1,
+          "removed": 51,
+          "people": 6,
+          "people_new": 1
+        }
+      },
+      "conflict_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 2,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 3,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        }
+      },
+      "frozen_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 2,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 3,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        }
+      },
+      "selected_policy": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 6,
+          "people_new": 0
+        }
+      }
+    },
+    "hand_discrimination": {
+      "baseline_margin": {
+        "auc": {
+          "people": 6,
+          "median": 0.5985755319148935,
+          "mean": 0.6231182612051914
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5654343971631206,
+          "mean": 0.5900470099387273
+        }
+      },
+      "source_csp": {
+        "auc": {
+          "people": 6,
+          "median": 0.6119418367346938,
+          "mean": 0.6240684373039996
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5785714285714286,
+          "mean": 0.5950852752448498
+        }
+      },
+      "personal_csp": {
+        "auc": {
+          "people": 6,
+          "median": 0.6476,
+          "mean": 0.6551007068075457
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5705714466637719,
+          "mean": 0.5851904822212572
+        }
+      },
+      "aligned_personal_csp": {
+        "auc": {
+          "people": 6,
+          "median": 0.636,
+          "mean": 0.6511132918415593
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5798936170212766,
+          "mean": 0.6085175435422396
+        }
+      },
+      "tangent_two_stage": {
+        "auc": {
+          "people": 6,
+          "median": 0.6010836879432624,
+          "mean": 0.6136489844164617
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5548093971631206,
+          "mean": 0.569559481594056
+        }
+      },
+      "fusion_two_stage": {
+        "auc": {
+          "people": 6,
+          "median": 0.6184836879432624,
+          "mean": 0.6452918415593188
+        },
+        "balanced_accuracy": {
+          "people": 6,
+          "median": 0.5900886524822695,
+          "mean": 0.5876712741834322
+        }
+      }
+    },
+    "active_hand_conflict": {
+      "conflicting": 9,
+      "both_active": 54
+    }
+  },
+  "online_combined": {
+    "people": 18,
+    "methods": {
+      "day1_frozen": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 102,
+          "left": 147,
+          "rejected": 1551
+        },
+        "left": {
+          "total": 900,
+          "right": 67,
+          "left": 264,
+          "rejected": 569
+        },
+        "right": {
+          "total": 900,
+          "right": 211,
+          "left": 136,
+          "rejected": 553
+        }
+      },
+      "v30_hard_fixed": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 106,
+          "left": 147,
+          "rejected": 1547
+        },
+        "left": {
+          "total": 900,
+          "right": 70,
+          "left": 264,
+          "rejected": 566
+        },
+        "right": {
+          "total": 900,
+          "right": 229,
+          "left": 136,
+          "rejected": 535
+        }
+      },
+      "v30_candidate": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 102,
+          "left": 147,
+          "rejected": 1551
+        },
+        "left": {
+          "total": 900,
+          "right": 69,
+          "left": 264,
+          "rejected": 567
+        },
+        "right": {
+          "total": 900,
+          "right": 212,
+          "left": 136,
+          "rejected": 552
+        }
+      },
+      "source_csp": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 63,
+          "left": 39,
+          "rejected": 1698
+        },
+        "left": {
+          "total": 900,
+          "right": 78,
+          "left": 97,
+          "rejected": 725
+        },
+        "right": {
+          "total": 900,
+          "right": 171,
+          "left": 50,
+          "rejected": 679
+        }
+      },
+      "personal_csp": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 78,
+          "left": 72,
+          "rejected": 1650
+        },
+        "left": {
+          "total": 900,
+          "right": 88,
+          "left": 176,
+          "rejected": 636
+        },
+        "right": {
+          "total": 900,
+          "right": 208,
+          "left": 91,
+          "rejected": 601
+        }
+      },
+      "aligned_personal_csp": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 90,
+          "left": 122,
+          "rejected": 1588
+        },
+        "left": {
+          "total": 900,
+          "right": 87,
+          "left": 189,
+          "rejected": 624
+        },
+        "right": {
+          "total": 900,
+          "right": 231,
+          "left": 68,
+          "rejected": 601
+        }
+      },
+      "tangent_two_stage": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 59,
+          "left": 75,
+          "rejected": 1666
+        },
+        "left": {
+          "total": 900,
+          "right": 47,
+          "left": 204,
+          "rejected": 649
+        },
+        "right": {
+          "total": 900,
+          "right": 144,
+          "left": 98,
+          "rejected": 658
+        }
+      },
+      "fusion_two_stage": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 40,
+          "left": 60,
+          "rejected": 1700
+        },
+        "left": {
+          "total": 900,
+          "right": 47,
+          "left": 180,
+          "rejected": 673
+        },
+        "right": {
+          "total": 900,
+          "right": 164,
+          "left": 80,
+          "rejected": 656
+        }
+      },
+      "conflict_agreement": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 23,
+          "left": 29,
+          "rejected": 1748
+        },
+        "left": {
+          "total": 900,
+          "right": 17,
+          "left": 109,
+          "rejected": 774
+        },
+        "right": {
+          "total": 900,
+          "right": 91,
+          "left": 55,
+          "rejected": 754
+        }
+      },
+      "conflict_fixed": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 102,
+          "left": 148,
+          "rejected": 1550
+        },
+        "left": {
+          "total": 900,
+          "right": 67,
+          "left": 263,
+          "rejected": 570
+        },
+        "right": {
+          "total": 900,
+          "right": 211,
+          "left": 133,
+          "rejected": 556
+        }
+      },
+      "frozen_candidate": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 102,
+          "left": 147,
+          "rejected": 1551
+        },
+        "left": {
+          "total": 900,
+          "right": 67,
+          "left": 265,
+          "rejected": 568
+        },
+        "right": {
+          "total": 900,
+          "right": 211,
+          "left": 133,
+          "rejected": 556
+        }
+      },
+      "selected_policy": {
+        "fixation_proxy": {
+          "total": 1800,
+          "right": 102,
+          "left": 147,
+          "rejected": 1551
+        },
+        "left": {
+          "total": 900,
+          "right": 67,
+          "left": 264,
+          "rejected": 569
+        },
+        "right": {
+          "total": 900,
+          "right": 211,
+          "left": 136,
+          "rejected": 553
+        }
+      }
+    },
+    "paired": {
+      "v30_hard_fixed": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 22,
+          "removed": 18,
+          "people": 18,
+          "people_new": 7
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 17,
+          "removed": 14,
+          "people": 18,
+          "people_new": 6
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 42,
+          "removed": 24,
+          "people": 18,
+          "people_new": 12
+        }
+      },
+      "v30_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 2,
+          "removed": 0,
+          "people": 18,
+          "people_new": 2
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 1,
+          "removed": 0,
+          "people": 18,
+          "people_new": 1
+        }
+      },
+      "source_csp": {
+        "0->1": {
+          "added": 18,
+          "removed": 126,
+          "people": 18,
+          "people_new": 7
+        },
+        "0->2": {
+          "added": 51,
+          "removed": 90,
+          "people": 18,
+          "people_new": 13
+        },
+        "1->1": {
+          "added": 28,
+          "removed": 195,
+          "people": 18,
+          "people_new": 9
+        },
+        "1->2": {
+          "added": 66,
+          "removed": 55,
+          "people": 18,
+          "people_new": 12
+        },
+        "2->1": {
+          "added": 13,
+          "removed": 99,
+          "people": 18,
+          "people_new": 6
+        },
+        "2->2": {
+          "added": 79,
+          "removed": 119,
+          "people": 18,
+          "people_new": 13
+        }
+      },
+      "personal_csp": {
+        "0->1": {
+          "added": 38,
+          "removed": 113,
+          "people": 18,
+          "people_new": 12
+        },
+        "0->2": {
+          "added": 46,
+          "removed": 70,
+          "people": 18,
+          "people_new": 13
+        },
+        "1->1": {
+          "added": 51,
+          "removed": 139,
+          "people": 18,
+          "people_new": 10
+        },
+        "1->2": {
+          "added": 70,
+          "removed": 49,
+          "people": 18,
+          "people_new": 14
+        },
+        "2->1": {
+          "added": 32,
+          "removed": 77,
+          "people": 18,
+          "people_new": 9
+        },
+        "2->2": {
+          "added": 87,
+          "removed": 90,
+          "people": 18,
+          "people_new": 12
+        }
+      },
+      "aligned_personal_csp": {
+        "0->1": {
+          "added": 78,
+          "removed": 103,
+          "people": 18,
+          "people_new": 14
+        },
+        "0->2": {
+          "added": 61,
+          "removed": 73,
+          "people": 18,
+          "people_new": 15
+        },
+        "1->1": {
+          "added": 75,
+          "removed": 150,
+          "people": 18,
+          "people_new": 14
+        },
+        "1->2": {
+          "added": 65,
+          "removed": 45,
+          "people": 18,
+          "people_new": 14
+        },
+        "2->1": {
+          "added": 23,
+          "removed": 91,
+          "people": 18,
+          "people_new": 7
+        },
+        "2->2": {
+          "added": 95,
+          "removed": 75,
+          "people": 18,
+          "people_new": 17
+        }
+      },
+      "tangent_two_stage": {
+        "0->1": {
+          "added": 16,
+          "removed": 88,
+          "people": 18,
+          "people_new": 7
+        },
+        "0->2": {
+          "added": 11,
+          "removed": 54,
+          "people": 18,
+          "people_new": 6
+        },
+        "1->1": {
+          "added": 16,
+          "removed": 76,
+          "people": 18,
+          "people_new": 7
+        },
+        "1->2": {
+          "added": 9,
+          "removed": 29,
+          "people": 18,
+          "people_new": 8
+        },
+        "2->1": {
+          "added": 10,
+          "removed": 48,
+          "people": 18,
+          "people_new": 5
+        },
+        "2->2": {
+          "added": 6,
+          "removed": 73,
+          "people": 18,
+          "people_new": 5
+        }
+      },
+      "fusion_two_stage": {
+        "0->1": {
+          "added": 18,
+          "removed": 105,
+          "people": 18,
+          "people_new": 7
+        },
+        "0->2": {
+          "added": 10,
+          "removed": 72,
+          "people": 18,
+          "people_new": 8
+        },
+        "1->1": {
+          "added": 23,
+          "removed": 107,
+          "people": 18,
+          "people_new": 8
+        },
+        "1->2": {
+          "added": 20,
+          "removed": 40,
+          "people": 18,
+          "people_new": 11
+        },
+        "2->1": {
+          "added": 13,
+          "removed": 69,
+          "people": 18,
+          "people_new": 6
+        },
+        "2->2": {
+          "added": 38,
+          "removed": 85,
+          "people": 18,
+          "people_new": 11
+        }
+      },
+      "conflict_agreement": {
+        "0->1": {
+          "added": 3,
+          "removed": 121,
+          "people": 18,
+          "people_new": 1
+        },
+        "0->2": {
+          "added": 3,
+          "removed": 82,
+          "people": 18,
+          "people_new": 3
+        },
+        "1->1": {
+          "added": 1,
+          "removed": 156,
+          "people": 18,
+          "people_new": 1
+        },
+        "1->2": {
+          "added": 3,
+          "removed": 53,
+          "people": 18,
+          "people_new": 3
+        },
+        "2->1": {
+          "added": 5,
+          "removed": 86,
+          "people": 18,
+          "people_new": 4
+        },
+        "2->2": {
+          "added": 3,
+          "removed": 123,
+          "people": 18,
+          "people_new": 2
+        }
+      },
+      "conflict_fixed": {
+        "0->1": {
+          "added": 1,
+          "removed": 0,
+          "people": 18,
+          "people_new": 1
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 1,
+          "removed": 2,
+          "people": 18,
+          "people_new": 1
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 3,
+          "people": 18,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        }
+      },
+      "frozen_candidate": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 3,
+          "removed": 2,
+          "people": 18,
+          "people_new": 1
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 3,
+          "people": 18,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        }
+      },
+      "selected_policy": {
+        "0->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "0->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "1->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "1->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "2->1": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        },
+        "2->2": {
+          "added": 0,
+          "removed": 0,
+          "people": 18,
+          "people_new": 0
+        }
+      }
+    },
+    "hand_discrimination": {
+      "baseline_margin": {
+        "auc": {
+          "people": 18,
+          "median": 0.6660289115646258,
+          "mean": 0.6785787134788848
+        },
+        "balanced_accuracy": {
+          "people": 18,
+          "median": 0.6068998410174882,
+          "mean": 0.6339316646370938
+        }
+      },
+      "source_csp": {
+        "auc": {
+          "people": 18,
+          "median": 0.6655867346938775,
+          "mean": 0.6753038641053636
+        },
+        "balanced_accuracy": {
+          "people": 18,
+          "median": 0.6035714285714286,
+          "mean": 0.6171705212175078
+        }
+      },
+      "personal_csp": {
+        "auc": {
+          "people": 18,
+          "median": 0.6594040816326531,
+          "mean": 0.6899591745793211
+        },
+        "balanced_accuracy": {
+          "people": 18,
+          "median": 0.5818835034013605,
+          "mean": 0.6242762595801226
+        }
+      },
+      "aligned_personal_csp": {
+        "auc": {
+          "people": 18,
+          "median": 0.6625333333333333,
+          "mean": 0.6924358841583756
+        },
+        "balanced_accuracy": {
+          "people": 18,
+          "median": 0.5902083333333334,
+          "mean": 0.636698721208085
+        }
+      },
+      "tangent_two_stage": {
+        "auc": {
+          "people": 18,
+          "median": 0.6558697268793943,
+          "mean": 0.6678161350963777
+        },
+        "balanced_accuracy": {
+          "people": 18,
+          "median": 0.6195833333333334,
+          "mean": 0.619108012307945
+        }
+      },
+      "fusion_two_stage": {
+        "auc": {
+          "people": 18,
+          "median": 0.6689030612244897,
+          "mean": 0.6886018090613919
+        },
+        "balanced_accuracy": {
+          "people": 18,
+          "median": 0.605654761904762,
+          "mean": 0.6255954471446272
+        }
+      }
+    },
+    "active_hand_conflict": {
+      "conflicting": 28,
+      "both_active": 352
+    }
+  },
+  "seconds": 21.33
+}

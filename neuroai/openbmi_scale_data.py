@@ -66,12 +66,12 @@ def inspect_windows(x,starts):
         rms.append(float(np.median(np.std(v,axis=-1))) if finite else 0.)
     return np.asarray(flags,bool),np.asarray(rms,float)
 
-def extract(root,p,d):
+def extract(root,p,d,resolve=ob.dest):
     import mne
-    path=ob.dest(root,p,d,"_eeg.bdf")
-    meta=json.loads(ob.dest(root,p,d,"_eeg.json").read_text())
+    path=resolve(root,p,d,"_eeg.bdf")
+    meta=json.loads(resolve(root,p,d,"_eeg.json").read_text())
     if meta["SamplingFrequency"]!=1000. or "black fixation cross" not in meta["Instructions"]:raise ValueError("Unverified protocol")
-    with ob.dest(root,p,d,"_channels.tsv").open(encoding="utf-8-sig") as f:
+    with resolve(root,p,d,"_channels.tsv").open(encoding="utf-8-sig") as f:
         channels={r["name"]:r for r in csv.DictReader(f,delimiter="\t")}
     if any(ch not in channels or channels[ch]["type"]!="EEG" or channels[ch]["status"]!="good" for ch in cd.CHANNELS):raise ValueError("Required EEG channels absent or bad")
     raw=mne.io.read_raw_bdf(path,include=list(cd.CHANNELS),preload=False,verbose="ERROR")
@@ -84,7 +84,7 @@ def extract(root,p,d):
     ref_ok=int(pg.sum())>=30
     ref=cd.reference(pc[pg]) if ref_ok else np.broadcast_to(np.eye(cd.N),(len(cd.BANDS),cd.N,cd.N)).copy()
     segments=[];prev=0
-    for t,(sample,label) in enumerate(ob.events(ob.dest(root,p,d,"_events.tsv"))):
+    for t,(sample,label) in enumerate(ob.events(resolve(root,p,d,"_events.tsv"))):
         imagery,fix=cd.segment_starts(sample,prev,x.shape[-1]);prev=sample+4000
         if imagery is not None:segments.append((t,label,imagery))
         if fix is not None:segments.append((t,0,fix))

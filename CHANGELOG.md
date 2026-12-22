@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.1.0 — 2026-12-22
+
+- Personalized four-band covariance-space CSP filters, movement/fixation and conditional left/right heads, matched group spatial and tangent controls, fixed score fusion, day-one disjoint hard-negative bilateral verifiers and symmetric conflict rejection.
+- Previously unscored OpenBMI day-two online test-phase recordings, separate source manifest and cache; retrospective v3.0 exact controls, no claim of new subjects, four-error-pair protection, conservative fallback.
+- Conditional valid-imagery left/right discrimination AUC and balanced accuracy plus all-segment recall, per-pair wrong output changes, report, workflow and targeted tests. No change to live command path.
+
 ## 3.0.0 — 2026-12-22
 
 - OpenBMI fixed 54-person cohort protocol; prior 12 people only for training/development, 36 distinct new audit and six new test participants. Bounded-disk original BDF acquisition, original file checksums, exact prior v2.9 controls.

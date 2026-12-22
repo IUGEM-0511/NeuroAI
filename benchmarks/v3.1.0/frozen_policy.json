@@ -1,0 +1,51 @@
+{
+  "protocol": "v3.1.0",
+  "frozen": {
+    "params": [
+      0.75,
+      0.6,
+      0.9,
+      0.25
+    ],
+    "eligible": 6,
+    "development": {
+      "0->1": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      },
+      "0->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      },
+      "1->1": {
+        "added": 1,
+        "removed": 0,
+        "people": 8,
+        "people_new": 1
+      },
+      "1->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      },
+      "2->1": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      },
+      "2->2": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0
+      }
+    }
+  },
+  "development_people": 8
+}
