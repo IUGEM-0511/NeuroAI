@@ -1,0 +1,3642 @@
+[
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3246,
+    "sha256": "6277f29a45049282f9ef179bbcaf963fc39042f41f2812fc7f4da1efede5cd34"
+  },
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "1519dc5d375aeb006b36e68e5c2532d18768fca310d4def6c067f6b555e578b9"
+  },
+  {
+    "subject": 1,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-1/ses-1/eeg/sub-1_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 280828202,
+    "sha256": "2d42c06367c5904a00336ec3622fc8ddfc6b5fa61cf12c739cd3bc4e5fb5dfb8"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3249,
+    "sha256": "a1b9f01b90bc93df03524777ecfe1fa81597f46940c2c661cae8adb80b905e1e"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "d3bdfd16a4c08be610b608063d9e5044530ab28be3a47f0d8d9bfb7d230c91ce"
+  },
+  {
+    "subject": 2,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-2/ses-1/eeg/sub-2_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 283996730,
+    "sha256": "49ca099118bb95da434d19296533b13ecfef823fabd840ebdac094ae620698e4"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3232,
+    "sha256": "8fdc28f2ded1a4824af26e30c16a06120fb26fa60bfe66d6f3f378b792797748"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "1e84a917d96a26cd88bcb290ed36de7bdecd800a383f57060124a96b72b147e7"
+  },
+  {
+    "subject": 3,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-3/ses-1/eeg/sub-3_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 265579661,
+    "sha256": "f4dd50d8d9a34ba05f114fad29e159c6a7b16d361f24a9b21105674491ff5be2"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3234,
+    "sha256": "9aca7ec1674d5c0b45ebc820ab76020e9d316ac4d111888994c79e2c3454e440"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "24c9548589ee1a4e04d25e9945c3f667135a2b3ad7c33d04d827bc43c8f1032c"
+  },
+  {
+    "subject": 4,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-4/ses-1/eeg/sub-4_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 274095080,
+    "sha256": "dbd804e187e2396cb39264267ba4056687dabb7c41860fa9b562c2a4c730dcd9"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3242,
+    "sha256": "7ed161f21054deefe20da9ff1246603c1335adee5b6267ed1977993d9adb93b8"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "bd1aff4c449421366f2535f50cc19feb2e3de653cd14898697a7ed621f3643e7"
+  },
+  {
+    "subject": 5,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-1/eeg/sub-5_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 282016400,
+    "sha256": "61cf80cc46c27a07046fb91bd9c1510e0bcdead6250f94aa19860924fe006699"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3243,
+    "sha256": "67380561956fb9ff5b79659b61b29fabdaf0a0d969225babe7a31cbd7ca5c60c"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b2f0d6200b7d27734eee2fe27ed4e2b5a1e51622d40d113d3398b28036468a09"
+  },
+  {
+    "subject": 5,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-5/ses-2/eeg/sub-5_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 283204598,
+    "sha256": "85ea781a40e1c9eaa9b55283e9a1734fe2af00efa6025a3d8dec26067fa70220"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3252,
+    "sha256": "cf0ac62d5d731c4f62af314026a9362d5cee833204c65f087d52a17006860975"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "5c72ec8e810dfbe7c9294978fd5fc39da20228bf9eae44eba8e848cac6f3cf80"
+  },
+  {
+    "subject": 6,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-1/eeg/sub-6_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 289937720,
+    "sha256": "ac6b43148b633fd2c2fe6c7065f7054728ba9cc6a8dc245e378177cac5c38ff9"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3234,
+    "sha256": "37bf2ed877756ceb242aea2aaea1d908db76bbf69bdaeebe9dd52498176fd8cd"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b92d5a3e07d90078897148dc59527d51c8e4e567925674c8baf8c0d8ab3baa26"
+  },
+  {
+    "subject": 6,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-6/ses-2/eeg/sub-6_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 276075410,
+    "sha256": "3e1c3bf8b81dbb58224e6982cc48b6dbd2d6ded33d48c43a1be5dcfb6f46dabd"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3243,
+    "sha256": "abd82d2be511335b67c0e8cb392cf660c8d32720aaa359e1c47684e3ebe30638"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "1553d9cbda30bf1d1a5336dbea075f253dbf8a077860f37c11913e6f390053a1"
+  },
+  {
+    "subject": 7,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-1/eeg/sub-7_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 281224268,
+    "sha256": "91d7b0fd4ceda7cfae015baa7e81d585a0bd662b861fc35b1e80d13408cdbc79"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3238,
+    "sha256": "75a90e3759d994e9dad14904fb62fe86aee8f3c0fc89b57412f7361c2faf39f5"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "43084b271534f514a35b355c5b2ebd500d9f2c338c3ac3c425dd28c24faee7f8"
+  },
+  {
+    "subject": 7,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-7/ses-2/eeg/sub-7_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 274491146,
+    "sha256": "682d843fbf251f5e5c20d31857d1a83494606db714c28562019c268422338a63"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3244,
+    "sha256": "b055b839d3fef669f5928035a8c6f7d8cbc6736946de6b43e89196d0d50a1707"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "39c0961ec3278eff8d56512a07760b6dc86c353ac5726ba93d170e49806c4fa4"
+  },
+  {
+    "subject": 8,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-1/eeg/sub-8_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 281422301,
+    "sha256": "16d5ca1c763aa5561b60b0a789fcb94deaa058d192e66a2db8de5ee5fa503b18"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3235,
+    "sha256": "eaf6ec83ee1287f8021ef817e99fb04cc2f4985ff0207f6f7d4705d4e02662c8"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "d72e5fd2efebcb47d352dfbd1100f69fdc3475cb4e756e0f23cdb0c36f05241f"
+  },
+  {
+    "subject": 8,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-8/ses-2/eeg/sub-8_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 266965892,
+    "sha256": "f3f2662e0733a3c9f558d491d0155ef7b9e3755da8b2b4c436502e7156c05739"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3279,
+    "sha256": "f575864aa9c5945e1e1616f74cff2df6d51bb0ad9bce49ebc7411ce17374f8b7"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "4f09db1544a61de44af611293b27315421b1b96e31a16ad352652c21e319c88a"
+  },
+  {
+    "subject": 9,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-1/eeg/sub-9_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 321623000,
+    "sha256": "4684cc606601c6c337bda78bcc7fa962e0e9fb9c144e561fa73aeeb7511cd2e6"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3232,
+    "sha256": "5eb7113f8869f7dcb8f6166667695224ab7a310c47c3130d7a95cdcfb16a893d"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "f7e51c2df53f396f9f3bcc8c64d74242430b509c80ce9d15a6bf9c631e795dbe"
+  },
+  {
+    "subject": 9,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-9/ses-2/eeg/sub-9_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 269738354,
+    "sha256": "f6d720db0c05ada122127abcd6a62d2d50b8a0ab1a28b57777134124da4b5abc"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3262,
+    "sha256": "d91ccc744a6584c4b8ec25063fa4f6e5aa8e59c75cd6b02bc06013b7625aa734"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "58e9f9ef0f8668f86e8d9c00fe24343b0a6f4b54b111a9acc48513ee0bf787ae"
+  },
+  {
+    "subject": 10,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-1/eeg/sub-10_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 301225601,
+    "sha256": "8ac2b97a5459f0d5d0d6a7e9efd4843e36798f2aadd559fad5acad5e24182261"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3254,
+    "sha256": "0cba85b253693c5bd229f05c4550fa5814b3fcbef08deb1d7476734e640cadea"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b310271b0cb839f8e50792357171bdc01235ed4feea9234461e462a9efa4ea23"
+  },
+  {
+    "subject": 10,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-10/ses-2/eeg/sub-10_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 291918050,
+    "sha256": "c52348c62a4c4f84ebab80b5c27bd08f265b87ba555a6bee91a9c55b2fda69ec"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3277,
+    "sha256": "a423f77c5c8a143f2fa588eda33456ad330a870367bea5a3fa47b65425aef897"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "6bc97bdaaa625eb8dcfe413e78e3af9608dfb7675723d6d7903a4f3f36ca35ee"
+  },
+  {
+    "subject": 11,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-1/eeg/sub-11_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 327365957,
+    "sha256": "47173d2bb2fc153a88d6a054a558750be9c9c0af9649c5e42ddd6396ec3ac09d"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3231,
+    "sha256": "ca772df75d4f256cd8519b850bd5fc5f818430505b31276801bb3c4809239b4c"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "676e323b280bc62779f3882e1c071df4b5b234f0e30c56b3e06d56de0ccdefe6"
+  },
+  {
+    "subject": 11,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-11/ses-2/eeg/sub-11_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 267956057,
+    "sha256": "f74ea077b1ed481b59edafae032db8dc7e1cb377c93f104891c66c0c99c4b306"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3241,
+    "sha256": "dc708976d2520329b7fb42253d81c2f9963a301c9044fccce980c0c3f7291eca"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "ce84c9b69af1ecbd65b1feb7a8c1c2c8b43c1889798c4723d4ded959c5deccad"
+  },
+  {
+    "subject": 12,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-1/eeg/sub-12_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 275679344,
+    "sha256": "907a4405464b3fc178e3fbe2e70f18171193dc0832851f73242aad780c6e206d"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3235,
+    "sha256": "3fc60d9e1312d71bd11dcdb53b669c766c5a73e613bd8b5561afb07414951753"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "093fed8a35ed170bf02c648a1ff6f11ee86c389148581c4eb1d1d25550a9a53f"
+  },
+  {
+    "subject": 12,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-12/ses-2/eeg/sub-12_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 272510816,
+    "sha256": "2e92a4ea2f7b855a08caaf25287e325da01e0a90b291a6183aa6c58dcb267669"
+  },
+  {
+    "subject": 13,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-1/eeg/sub-13_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3250,
+    "sha256": "74d9534ec924851b4b0730379143c30f5902c776cc45c8dfb8e2726176243e07"
+  },
+  {
+    "subject": 13,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-1/eeg/sub-13_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 13,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-1/eeg/sub-13_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 13,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-1/eeg/sub-13_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "bcf29063404158a435e372d5c66f4ba5efaf0efc7d978158f82cafb386fdb544"
+  },
+  {
+    "subject": 13,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-1/eeg/sub-13_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 290927885,
+    "sha256": "acf6e6916aca06d44e33d9219d3617aec074f647761d6772fbc1b42f942034df"
+  },
+  {
+    "subject": 13,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-2/eeg/sub-13_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3254,
+    "sha256": "841b49f3d09e5e85b2a4c479ca3428874621ea48e4f6180d20fb21eb06532964"
+  },
+  {
+    "subject": 13,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-2/eeg/sub-13_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 13,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-2/eeg/sub-13_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 13,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-2/eeg/sub-13_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "474e2963164e757a28e2d87fbf7f9cc07c46e6be3058fb9ac820a67af79f9c65"
+  },
+  {
+    "subject": 13,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-13/ses-2/eeg/sub-13_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 297661007,
+    "sha256": "4e0a3e151fa04466c16d271af931b7bf83d707e32e27c8ef9920fd6e802255fc"
+  },
+  {
+    "subject": 14,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-1/eeg/sub-14_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3245,
+    "sha256": "0374e239d60db96033470fbdbe7d5e9a6cf90ac106a59db021485e08142a4cdc"
+  },
+  {
+    "subject": 14,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-1/eeg/sub-14_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 14,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-1/eeg/sub-14_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 14,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-1/eeg/sub-14_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "f102ec0edc73c0a2f8d127db7714d4fc01ce51f2996d6df4be5d6df15f06e729"
+  },
+  {
+    "subject": 14,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-1/eeg/sub-14_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 285779027,
+    "sha256": "8dfcc70629ec01ed4e4c50a1d54e304d5b284d32278f18b08916a3709ae576a6"
+  },
+  {
+    "subject": 14,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-2/eeg/sub-14_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3239,
+    "sha256": "48ec071d30db6d79e8dabc2a896ccf1e88af58625c5e5b8f34671dde0bad019d"
+  },
+  {
+    "subject": 14,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-2/eeg/sub-14_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 14,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-2/eeg/sub-14_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 14,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-2/eeg/sub-14_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "1a04fc4bdc76fd371f870bdc7d6d50119e187b28364bfef03be4205c228e25f4"
+  },
+  {
+    "subject": 14,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-14/ses-2/eeg/sub-14_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 271916717,
+    "sha256": "4219ecc8f531c09b8e5ca4b77149fd4fe5fc2e8bef768a8d30e169d575272472"
+  },
+  {
+    "subject": 15,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-1/eeg/sub-15_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3269,
+    "sha256": "76bffce4e64237281a18b20e62539d9e55b43294bb8203ebbd844d7272b18389"
+  },
+  {
+    "subject": 15,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-1/eeg/sub-15_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 15,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-1/eeg/sub-15_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 15,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-1/eeg/sub-15_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "653ae16edff7121e269843a838df60f6f6d9d7300aa25bb3e41678d0d6048fcd"
+  },
+  {
+    "subject": 15,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-1/eeg/sub-15_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 305186261,
+    "sha256": "c4db365a3a9dd94be86dc6a802c699a59c2a00c750e9e11aa78e3b2377918f04"
+  },
+  {
+    "subject": 15,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-2/eeg/sub-15_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3246,
+    "sha256": "6544e2adf9ffa9338dda18499ba1d14ca232ca82c686c3d9c65af70be7c87c3f"
+  },
+  {
+    "subject": 15,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-2/eeg/sub-15_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 15,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-2/eeg/sub-15_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 15,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-2/eeg/sub-15_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "160d7769e2f4164b075973170f9eee2f97f3452ba2d62d0dda4e13ddcf6a88b7"
+  },
+  {
+    "subject": 15,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-15/ses-2/eeg/sub-15_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 287165258,
+    "sha256": "57585d22603cffedba7b96b61b4a9c5369927c70fc226b50dd2b0b480a562c61"
+  },
+  {
+    "subject": 16,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-1/eeg/sub-16_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3231,
+    "sha256": "ee3185df2edbdd6a809fb66ef0c1b262fa7a613b77a3425a158ea42e2cd9de47"
+  },
+  {
+    "subject": 16,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-1/eeg/sub-16_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 16,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-1/eeg/sub-16_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 16,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-1/eeg/sub-16_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "1e84a917d96a26cd88bcb290ed36de7bdecd800a383f57060124a96b72b147e7"
+  },
+  {
+    "subject": 16,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-1/eeg/sub-16_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 265579661,
+    "sha256": "5f71153a79e298c904a1102b69a7f121bdd9c7049f9afb2917b45ea82dd8fe65"
+  },
+  {
+    "subject": 16,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-2/eeg/sub-16_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3236,
+    "sha256": "e4e008b2cc6a4794bab8b173194e1738acc0b9e0f3e69fed2b9731455b56ea75"
+  },
+  {
+    "subject": 16,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-2/eeg/sub-16_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 16,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-2/eeg/sub-16_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 16,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-2/eeg/sub-16_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "c69592bcff1a6983cde5a80c52ab357fa752cc8fa965bdd644681a29c0c1dd01"
+  },
+  {
+    "subject": 16,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-16/ses-2/eeg/sub-16_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 268946222,
+    "sha256": "ea75764478b662627ab3edb46f60b7c0c4d071efb4ecd8ca27ce727988375242"
+  },
+  {
+    "subject": 17,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-1/eeg/sub-17_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3239,
+    "sha256": "8dcb678a1b1aad076ff982f460107ed0461c8294a2b73558ddeb2d50be522c0d"
+  },
+  {
+    "subject": 17,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-1/eeg/sub-17_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 17,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-1/eeg/sub-17_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 17,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-1/eeg/sub-17_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "19cb4bf3c211fe9d98c21a768190d77b6c385dd16299348f8126b76b80c9c44f"
+  },
+  {
+    "subject": 17,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-1/eeg/sub-17_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 278055740,
+    "sha256": "910d51c0d6fee95ba139897994fa53686a3354a746de002a7b84eb81e23916d2"
+  },
+  {
+    "subject": 17,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-2/eeg/sub-17_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3273,
+    "sha256": "45c2e68fbc7f8f515f0d9a7a174b1012f75a00eecead82b0c31203acd0b56dd3"
+  },
+  {
+    "subject": 17,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-2/eeg/sub-17_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 17,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-2/eeg/sub-17_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 17,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-2/eeg/sub-17_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "c05fa4ab8e48b91e214cf222907f29c27aaca01d1e49b0e62d413a6d4bc86839"
+  },
+  {
+    "subject": 17,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-17/ses-2/eeg/sub-17_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 312909548,
+    "sha256": "7392cc5a7c75fb3bb7c157ff16a5a1ad11f5a80ddd7c6dfd3a7c19cc91899621"
+  },
+  {
+    "subject": 18,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-1/eeg/sub-18_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3276,
+    "sha256": "4700d4b02a967a270cca2f438eb441ff4d58c19867042df6e3e24271a29e72e5"
+  },
+  {
+    "subject": 18,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-1/eeg/sub-18_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 18,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-1/eeg/sub-18_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 18,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-1/eeg/sub-18_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "7aae22fc0679ffd824bbdc1dff7f3767c838d19db7e73799a11803f6a77cbc8b"
+  },
+  {
+    "subject": 18,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-1/eeg/sub-18_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 321424967,
+    "sha256": "896de12962b1e2eeac177d5d7fe61a7819e5709bdb99326e5b4d309efa868255"
+  },
+  {
+    "subject": 18,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-2/eeg/sub-18_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3236,
+    "sha256": "4091131a2bf30d470ee76cce11ff0f1ce8d442c420eb8dd962f70772503fbeaa"
+  },
+  {
+    "subject": 18,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-2/eeg/sub-18_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 18,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-2/eeg/sub-18_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 18,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-2/eeg/sub-18_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "f6f3cac1f44c5e5b726f78871451ff84bf311e7f1c5fb84e000e4efdd8392ffc"
+  },
+  {
+    "subject": 18,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-18/ses-2/eeg/sub-18_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 270728519,
+    "sha256": "d6b8023f9b2007a3194697b3c5743d4d940c8f08004a1c9f3f684f43ccccb5d3"
+  },
+  {
+    "subject": 19,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-1/eeg/sub-19_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3229,
+    "sha256": "1ab1d1301b24fe5ce79e4aa89f2640d3a4ec81092d615256c7eed34e23a923f9"
+  },
+  {
+    "subject": 19,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-1/eeg/sub-19_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 19,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-1/eeg/sub-19_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 19,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-1/eeg/sub-19_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b7d0e0a3dc2fe0ce4da85e6368a1b4d54b226ba009f3fe65412ba0d95a1c9ea0"
+  },
+  {
+    "subject": 19,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-1/eeg/sub-19_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 268154090,
+    "sha256": "447e91e3583342aaf4ba5bbd87ce5fa53d8c7a8f4f0c7c8d43e7282637b4063a"
+  },
+  {
+    "subject": 19,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-2/eeg/sub-19_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3226,
+    "sha256": "7233bf71c3d0800292130f4c03c69b07428332fe066f9fdfa3eccba47b3a0cf2"
+  },
+  {
+    "subject": 19,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-2/eeg/sub-19_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 19,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-2/eeg/sub-19_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 19,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-2/eeg/sub-19_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "39312d3af888fbe40c007485b75724657e627155c866b91092cc5597aae2ef0f"
+  },
+  {
+    "subject": 19,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-19/ses-2/eeg/sub-19_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 264391463,
+    "sha256": "9bd6bc1d91701e0fa4440530879f4d0d78a7cb81647e1cc6e6765523890aea61"
+  },
+  {
+    "subject": 20,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-1/eeg/sub-20_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3250,
+    "sha256": "7f0dd0f752d13900ffb6cb9f61f22ed8e8d5d269cf9e922d5b64839c47612c44"
+  },
+  {
+    "subject": 20,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-1/eeg/sub-20_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 20,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-1/eeg/sub-20_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 20,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-1/eeg/sub-20_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "6aff2f3016916934c5d837cae6be732e94235cd66e161f90b275345b645b9f1c"
+  },
+  {
+    "subject": 20,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-1/eeg/sub-20_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 288947555,
+    "sha256": "bc1145041fc4abca1cc00b0e562962d02e066dc6a3b5495268278d3fdf2d87d0"
+  },
+  {
+    "subject": 20,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-2/eeg/sub-20_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3230,
+    "sha256": "83ee9d95a739ede01861ae7f2013ccb8d3f0ab5e9edfc2c28c096f5d5ac2d572"
+  },
+  {
+    "subject": 20,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-2/eeg/sub-20_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 20,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-2/eeg/sub-20_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 20,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-2/eeg/sub-20_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "39312d3af888fbe40c007485b75724657e627155c866b91092cc5597aae2ef0f"
+  },
+  {
+    "subject": 20,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-20/ses-2/eeg/sub-20_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 264391463,
+    "sha256": "e800bd6ecc129b2e912406ee75ce82cbf2d6cc05bde6083f28c16e15cd5a9b28"
+  },
+  {
+    "subject": 21,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-1/eeg/sub-21_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3239,
+    "sha256": "d6b0c91c0aafde9fb10c4e090b9e6d7a722350d01c21bc08bb18cdc060413ff5"
+  },
+  {
+    "subject": 21,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-1/eeg/sub-21_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 21,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-1/eeg/sub-21_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 21,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-1/eeg/sub-21_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1806,
+    "sha256": "770c442c65fa0c75271feec094d3b36a0c59e0431b25c3befe90327a984e60bf"
+  },
+  {
+    "subject": 21,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-1/eeg/sub-21_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 276669509,
+    "sha256": "26e565f433fe1b6838faa988cfb879b6bd18e2b6580ecbe9e6d95044efd196b0"
+  },
+  {
+    "subject": 21,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-2/eeg/sub-21_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3236,
+    "sha256": "fb44facd59217d50b5e3e395e9589b7ee72f70f690301b07d0f65c3891d60a7e"
+  },
+  {
+    "subject": 21,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-2/eeg/sub-21_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 21,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-2/eeg/sub-21_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 21,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-2/eeg/sub-21_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "c206e06329828fab6edc8414ebdfc74a3dda223f0fc1e979e83302f964472deb"
+  },
+  {
+    "subject": 21,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-21/ses-2/eeg/sub-21_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 278847872,
+    "sha256": "9bdfd9e603039617642eef8916707e7ba1b07ecccfaefdc8d5d19f275df5f2fd"
+  },
+  {
+    "subject": 22,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-1/eeg/sub-22_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3229,
+    "sha256": "5cc259ef859904f975f4e6784fbc1c2407473a2319c91a97fa763ce2a9c9fc62"
+  },
+  {
+    "subject": 22,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-1/eeg/sub-22_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 22,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-1/eeg/sub-22_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 22,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-1/eeg/sub-22_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "ab3e100bae15138e444f111e64fe2470e0a2c84381fbf6afaf451ee475dd817e"
+  },
+  {
+    "subject": 22,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-1/eeg/sub-22_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 266173760,
+    "sha256": "d8578f2f607c80dc092206300cd73f7e356293196a7ed63a6cc411c17b40844d"
+  },
+  {
+    "subject": 22,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-2/eeg/sub-22_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3232,
+    "sha256": "061cb4b7028d20e134f601231e6c2c3b78db709269701c9763cf047779459a76"
+  },
+  {
+    "subject": 22,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-2/eeg/sub-22_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 22,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-2/eeg/sub-22_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 22,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-2/eeg/sub-22_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "a8f2fc205bb1525c4cae1778ce474838c73ac93728289e5f7bdfde8aa150cdbc"
+  },
+  {
+    "subject": 22,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-22/ses-2/eeg/sub-22_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 274887212,
+    "sha256": "23d9b5c657e23675d81c5d589bde4389f1d71571f5c414e7f08663f841e8f896"
+  },
+  {
+    "subject": 23,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-1/eeg/sub-23_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3239,
+    "sha256": "2b25fefd4e11a5046a2a6ccb4abe7d3769135be6e05bb55a8f7cbce7a6587cd7"
+  },
+  {
+    "subject": 23,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-1/eeg/sub-23_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 23,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-1/eeg/sub-23_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 23,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-1/eeg/sub-23_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "fa36bd88ceb529cd89474d6eca2ecb8f9ef4cc9ae8a98f9597d1942d07a60ceb"
+  },
+  {
+    "subject": 23,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-1/eeg/sub-23_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 274689179,
+    "sha256": "c55f96b67bb26b339edf3e0bdae7c0d7ccdbe0b45690a09058f5fe74cfb735a0"
+  },
+  {
+    "subject": 23,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-2/eeg/sub-23_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3235,
+    "sha256": "6669dd3fa9278a5bf9f7de23953ac21e742740bb97f2ce2f4797794e3196845f"
+  },
+  {
+    "subject": 23,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-2/eeg/sub-23_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 23,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-2/eeg/sub-23_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 23,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-2/eeg/sub-23_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "54645e2029a6490891ea8d6af1fc36857b541b49fd64984450911febdafd7aaa"
+  },
+  {
+    "subject": 23,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-23/ses-2/eeg/sub-23_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 273500981,
+    "sha256": "aebe4f1a514c2be047e048d5aad27dd5daff0f6b2e239d773aeaf1333e0775dd"
+  },
+  {
+    "subject": 24,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-1/eeg/sub-24_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3246,
+    "sha256": "f6be1f63131d8c0fde23bd390c07e6683d3705879240065a52c477e61f48cdfb"
+  },
+  {
+    "subject": 24,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-1/eeg/sub-24_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 24,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-1/eeg/sub-24_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 24,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-1/eeg/sub-24_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1806,
+    "sha256": "06d3ef67f0fb4ebd7e0af60923fb86ae32882712bc043ccf440ce1ca2fd66734"
+  },
+  {
+    "subject": 24,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-1/eeg/sub-24_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 287759357,
+    "sha256": "81e368634c6b11fd8b9619c9da3631ee9bd9ebdd8dbb4772cf8a179fa6a74afa"
+  },
+  {
+    "subject": 24,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-2/eeg/sub-24_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3237,
+    "sha256": "5db623fd360c0d9e32ab7396f0cbdd7fbfe87260a90abdf2958ff675e6092c06"
+  },
+  {
+    "subject": 24,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-2/eeg/sub-24_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 24,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-2/eeg/sub-24_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 24,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-2/eeg/sub-24_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1806,
+    "sha256": "e0413212091aa66d866ecc19078a9831e7886d9d0e29ceb094ff32415085953d"
+  },
+  {
+    "subject": 24,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-24/ses-2/eeg/sub-24_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 273897047,
+    "sha256": "e531338772bf93b7d5ae220738583250abc1d2ac4e39e9be42dfe23eaa14b20c"
+  },
+  {
+    "subject": 25,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-1/eeg/sub-25_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3233,
+    "sha256": "0b3ef082e1304ded5ca220ad352b2477962e4d113698cee29a4aad99a4825208"
+  },
+  {
+    "subject": 25,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-1/eeg/sub-25_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 25,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-1/eeg/sub-25_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 25,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-1/eeg/sub-25_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "568bc7cda2d15c34637e2ab9527700f10f3f13ad124e4ddeae928a8e44f8484e"
+  },
+  {
+    "subject": 25,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-1/eeg/sub-25_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 267163925,
+    "sha256": "e66e33c4c4edf41ee290b85af7abfce8c8215e784a5b535123f5423a82cf3329"
+  },
+  {
+    "subject": 25,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-2/eeg/sub-25_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3233,
+    "sha256": "e0dee88afe666a5e4a75a577e798d7a31c940d2242902cf913ebe0511d2a1dd0"
+  },
+  {
+    "subject": 25,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-2/eeg/sub-25_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 25,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-2/eeg/sub-25_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 25,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-2/eeg/sub-25_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "94d8d6a407c2803f88be3b4112b4ddfb97ea502aeb1535944b60d389b139a9c5"
+  },
+  {
+    "subject": 25,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-25/ses-2/eeg/sub-25_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 269144255,
+    "sha256": "55e8e8593752103b9e74fe09da7f960e6d8ef4753c692bc6b0a638ea3df40d4d"
+  },
+  {
+    "subject": 26,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-1/eeg/sub-26_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3258,
+    "sha256": "b68ab0fcb7622459f2631466dcc379a4e61764b62de0e270069a1933141afffb"
+  },
+  {
+    "subject": 26,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-1/eeg/sub-26_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 26,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-1/eeg/sub-26_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 26,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-1/eeg/sub-26_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "d2383f4a866757ac1b3087cde6c4f969b975ed3fac7e166a6c96fc41ccc892e7"
+  },
+  {
+    "subject": 26,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-1/eeg/sub-26_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 298057073,
+    "sha256": "0cb84a087ecdc7ce75f3df4592f078940094e2974f394a6a829bcb1e87a9109d"
+  },
+  {
+    "subject": 26,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-2/eeg/sub-26_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3266,
+    "sha256": "102c4674e7feb3c710cdb888e56c8923f45b839801cc910f50db6e06e794076b"
+  },
+  {
+    "subject": 26,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-2/eeg/sub-26_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 26,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-2/eeg/sub-26_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 26,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-2/eeg/sub-26_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "d898b6afe9f73ad9071d14733aa8927448d08f6356e26c360f94290d6a243c7f"
+  },
+  {
+    "subject": 26,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-26/ses-2/eeg/sub-26_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 302017733,
+    "sha256": "e6432f5f95e6faf23417b890edef2c2a773e895fc95454b93f74112e53f65873"
+  },
+  {
+    "subject": 27,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-1/eeg/sub-27_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3231,
+    "sha256": "ec5b2a31de55fbcb085a77c803f2c52256963a767be086e1da65fbcaa1524689"
+  },
+  {
+    "subject": 27,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-1/eeg/sub-27_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 27,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-1/eeg/sub-27_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 27,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-1/eeg/sub-27_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b1ff00c2182c8836bdb2539a10c6e117d508452d39c47473711316d2328a0539"
+  },
+  {
+    "subject": 27,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-1/eeg/sub-27_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 268550156,
+    "sha256": "dd23ff22ca7b68cc385aa3af8e20a66eb5177f9a66e4d6c12086da42806888bd"
+  },
+  {
+    "subject": 27,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-2/eeg/sub-27_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3232,
+    "sha256": "9a4322b24f95524b1307a868c7415e601bbe6914e4d0d5765a29b118d41e9d49"
+  },
+  {
+    "subject": 27,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-2/eeg/sub-27_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 27,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-2/eeg/sub-27_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 27,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-2/eeg/sub-27_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "e94831b0ac620c115ce08b580616cfc2c8565a997a7716784f21b527463c2e26"
+  },
+  {
+    "subject": 27,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-27/ses-2/eeg/sub-27_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 266767859,
+    "sha256": "c7b0064ca57a5ef529eb518d25d0cf3f3eec7f136ecbb0689de39989833730f2"
+  },
+  {
+    "subject": 28,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-1/eeg/sub-28_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3244,
+    "sha256": "96b762d84f596b40ebcf5ae946e5273e323d556aba9e630df66fee33ba3abe25"
+  },
+  {
+    "subject": 28,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-1/eeg/sub-28_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 28,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-1/eeg/sub-28_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 28,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-1/eeg/sub-28_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b4e3d72a1f0098cf78ab1d7f36eb6319358fea55ab38431b0c3f10403b8bfc96"
+  },
+  {
+    "subject": 28,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-1/eeg/sub-28_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 285184928,
+    "sha256": "22bc44d30e1284eacee42709de84ec264ba57e70524113500035dd25ec90d207"
+  },
+  {
+    "subject": 28,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-2/eeg/sub-28_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3234,
+    "sha256": "27ab6f24cbc3a7dad3d120bcc3955d27e9761754e3b827b2a91605f6c7ad3b7b"
+  },
+  {
+    "subject": 28,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-2/eeg/sub-28_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 28,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-2/eeg/sub-28_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 28,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-2/eeg/sub-28_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "bdd06e5c67e58d1471171353fb500023586914c6246498e1682141e0a8cd5f72"
+  },
+  {
+    "subject": 28,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-28/ses-2/eeg/sub-28_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 265975727,
+    "sha256": "ea10668a1d6566b6d10196a8e037aa30bd47bf6922158c00169ba65e918088bd"
+  },
+  {
+    "subject": 29,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-1/eeg/sub-29_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3234,
+    "sha256": "8aace8c1cf54b586f3cd0b8f24d178363efec766463fbe73c9e9cf183be516cd"
+  },
+  {
+    "subject": 29,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-1/eeg/sub-29_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 29,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-1/eeg/sub-29_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 29,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-1/eeg/sub-29_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "676e323b280bc62779f3882e1c071df4b5b234f0e30c56b3e06d56de0ccdefe6"
+  },
+  {
+    "subject": 29,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-1/eeg/sub-29_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 267956057,
+    "sha256": "f6e400cae14828ab07239939d416c24eec762d1d8c72638ed4f9a2f796ff06ec"
+  },
+  {
+    "subject": 29,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-2/eeg/sub-29_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3239,
+    "sha256": "3cc89549e95cf176ec3dab5085be4cff343ec514a5c4b52190d3b578960e2679"
+  },
+  {
+    "subject": 29,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-2/eeg/sub-29_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 29,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-2/eeg/sub-29_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 29,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-2/eeg/sub-29_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b1079294e9cf8ed2c60970faa328304ccbd68fa67eb9725b6689c8f0f1395931"
+  },
+  {
+    "subject": 29,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-29/ses-2/eeg/sub-29_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 275283278,
+    "sha256": "e89683aeba95da59fec80a13b96d723b2409bc22c78a7671556fb16a2342a2bb"
+  },
+  {
+    "subject": 30,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-1/eeg/sub-30_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3274,
+    "sha256": "6dbc66268870ac657884bb71de65b0d215e62208557470206106a5cafe6dbc22"
+  },
+  {
+    "subject": 30,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-1/eeg/sub-30_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 30,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-1/eeg/sub-30_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 30,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-1/eeg/sub-30_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "a367e6950991095292380baf63a041d0b0ded255208a4264cd452484a2291b15"
+  },
+  {
+    "subject": 30,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-1/eeg/sub-30_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 313305614,
+    "sha256": "820fddb87838f2a4d4f0cb5dda3ded3c6e1d36e1e62d3caf34cf7c9d357bdcc8"
+  },
+  {
+    "subject": 30,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-2/eeg/sub-30_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3241,
+    "sha256": "47656fe89d50385dd7a0874e2962f89f4b37e7a7baa4f4bc562acc239321a504"
+  },
+  {
+    "subject": 30,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-2/eeg/sub-30_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 30,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-2/eeg/sub-30_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 30,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-2/eeg/sub-30_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "15f840f2ae37830e6cb415d676a00577085af45427b4c3735c4c3e209dee0291"
+  },
+  {
+    "subject": 30,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-30/ses-2/eeg/sub-30_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 279441971,
+    "sha256": "ac952130fbef290443503766364abd4be249b49fe0fa4558b99f8df03e2389c9"
+  },
+  {
+    "subject": 31,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-1/eeg/sub-31_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3290,
+    "sha256": "ad40b2834582a046c2b1feb7b76ab8cc62eb1b616d8b8cb866cf08ef47298342"
+  },
+  {
+    "subject": 31,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-1/eeg/sub-31_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 31,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-1/eeg/sub-31_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 31,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-1/eeg/sub-31_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "ddb6402a3cd2dd9914e7777993dbcf3ab06a36437abd7d02146942621b3d0810"
+  },
+  {
+    "subject": 31,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-1/eeg/sub-31_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 333108914,
+    "sha256": "ce187a2aeebe9350471e7bb9036d3638d3c2686898bf2dd4e250cc1938f4b194"
+  },
+  {
+    "subject": 31,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-2/eeg/sub-31_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3230,
+    "sha256": "16e21ce893655b0b0f7666902e3af9e27d66ac74d3f8f0dbb2b85b0084134128"
+  },
+  {
+    "subject": 31,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-2/eeg/sub-31_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 31,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-2/eeg/sub-31_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 31,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-2/eeg/sub-31_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "94d8d6a407c2803f88be3b4112b4ddfb97ea502aeb1535944b60d389b139a9c5"
+  },
+  {
+    "subject": 31,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-31/ses-2/eeg/sub-31_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 269144255,
+    "sha256": "c8b84efab912e025eee028cdea8b3413a61c8d7e2d55bc5d0291f0f48a41c4cd"
+  },
+  {
+    "subject": 32,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-1/eeg/sub-32_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3248,
+    "sha256": "6dff5ba1b217bcc10a28b8179e0698cab9c81b453794dfd65d72a98c565e577e"
+  },
+  {
+    "subject": 32,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-1/eeg/sub-32_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 32,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-1/eeg/sub-32_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 32,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-1/eeg/sub-32_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "431e9f24a9854442d63ffb2fc61f1f2f6c3d6dca4b4ceb1aeabd87bf959bc8f4"
+  },
+  {
+    "subject": 32,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-1/eeg/sub-32_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 288749522,
+    "sha256": "b2b1e8bb107f023199a3f2179edff8f89b27bda98c812cd19cd741a5594a140f"
+  },
+  {
+    "subject": 32,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-2/eeg/sub-32_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3235,
+    "sha256": "3a95a976235102279d5157a24809e28c5f21ec9f3bae2188a670676829ea8221"
+  },
+  {
+    "subject": 32,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-2/eeg/sub-32_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 32,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-2/eeg/sub-32_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 32,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-2/eeg/sub-32_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "f6f3cac1f44c5e5b726f78871451ff84bf311e7f1c5fb84e000e4efdd8392ffc"
+  },
+  {
+    "subject": 32,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-32/ses-2/eeg/sub-32_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 270728519,
+    "sha256": "4488e9a76f285a329fdf8af28357cc604fe75e524387e94d14f0bb7832c6a077"
+  },
+  {
+    "subject": 33,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-1/eeg/sub-33_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3257,
+    "sha256": "cb2bd6fa591bd13a75e2eff03237eb36586a9f6be08495c7bc7b8df87aec37ea"
+  },
+  {
+    "subject": 33,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-1/eeg/sub-33_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 33,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-1/eeg/sub-33_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 33,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-1/eeg/sub-33_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "1611488c173cced3bc7ad7b55cea101f9324e94d96dccdf0ba09b45ea1046dc2"
+  },
+  {
+    "subject": 33,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-1/eeg/sub-33_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 297859040,
+    "sha256": "c63afe331c6d9429b35287cc69f95f525875c6fef6fc5907bd995d419201b39a"
+  },
+  {
+    "subject": 33,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-2/eeg/sub-33_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3261,
+    "sha256": "fffd8b47f4e73c5e5ca09f3e9e8fdacb677b607e10e0095ddb84bf645472576f"
+  },
+  {
+    "subject": 33,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-2/eeg/sub-33_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 33,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-2/eeg/sub-33_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 33,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-2/eeg/sub-33_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1806,
+    "sha256": "3bde5d36fdfba634148acdcfaaa85a5b877352b854f309fa78bb29b3adb51ccf"
+  },
+  {
+    "subject": 33,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-33/ses-2/eeg/sub-33_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 309146921,
+    "sha256": "25f646de84e8e5d359caf38d148e0f76963d08cf7999cb39924b4f6a9e851900"
+  },
+  {
+    "subject": 34,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-1/eeg/sub-34_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3278,
+    "sha256": "0e23808284b3ac8880c66a5cf5f23706d8ddc2ace9377549f1d838317c8203f7"
+  },
+  {
+    "subject": 34,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-1/eeg/sub-34_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 34,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-1/eeg/sub-34_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 34,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-1/eeg/sub-34_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1806,
+    "sha256": "f08c1134c05ccc4911263a16ad642ce4a4b9795d40e720fad6ee432f098d8b54"
+  },
+  {
+    "subject": 34,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-1/eeg/sub-34_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 315087911,
+    "sha256": "304bcd3a0baeace1a76ed2d876a5846054d1edd4b61a87c98f99b864287ac7d4"
+  },
+  {
+    "subject": 34,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-2/eeg/sub-34_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3231,
+    "sha256": "84a396b5d5c0acc54801403b6a2e09250104f0cd5ad42917f66dc56bd1869790"
+  },
+  {
+    "subject": 34,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-2/eeg/sub-34_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 34,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-2/eeg/sub-34_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 34,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-2/eeg/sub-34_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "a1e74647260006c3136a320c6458050ce0cd424dbbbef4b1aa0a84fb73204df5"
+  },
+  {
+    "subject": 34,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-34/ses-2/eeg/sub-34_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 272312783,
+    "sha256": "b8b911360f5d2da837359b070ea60b6d9958020e8e92faa700ae4dba738a6f8d"
+  },
+  {
+    "subject": 35,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-1/eeg/sub-35_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3237,
+    "sha256": "2ad235119b2e386b2ea4a0697599727f9008a65b476e196105456c2244f0d614"
+  },
+  {
+    "subject": 35,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-1/eeg/sub-35_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 35,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-1/eeg/sub-35_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 35,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-1/eeg/sub-35_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "568bc7cda2d15c34637e2ab9527700f10f3f13ad124e4ddeae928a8e44f8484e"
+  },
+  {
+    "subject": 35,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-1/eeg/sub-35_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 267163925,
+    "sha256": "866614ccc81bfa4113aedf3984e7498ff8afe8d0de29cc98ff29e6e0718d8e63"
+  },
+  {
+    "subject": 35,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-2/eeg/sub-35_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3235,
+    "sha256": "d7013d7c2a88a9237fcdb8535c9c7026b135a10e20e25be99c273439b22b347c"
+  },
+  {
+    "subject": 35,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-2/eeg/sub-35_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 35,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-2/eeg/sub-35_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 35,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-2/eeg/sub-35_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "9e8ba0b704de58a36a9bf8d44acb8ca8f7f881638855d1e3d0bb77b5767b770c"
+  },
+  {
+    "subject": 35,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-35/ses-2/eeg/sub-35_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 273699014,
+    "sha256": "7749a9bc336e77b68d6bd8d5f402af14c9836066e4ec4441ec1f476a77f97091"
+  },
+  {
+    "subject": 36,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-1/eeg/sub-36_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3230,
+    "sha256": "d0f8ec40b5722d8cc532fc4037b673c409309bb70e6cdb40b28d387050ca43d5"
+  },
+  {
+    "subject": 36,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-1/eeg/sub-36_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 36,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-1/eeg/sub-36_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 36,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-1/eeg/sub-36_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "568bc7cda2d15c34637e2ab9527700f10f3f13ad124e4ddeae928a8e44f8484e"
+  },
+  {
+    "subject": 36,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-1/eeg/sub-36_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 267163925,
+    "sha256": "dc2aea2d326e0425034b22b2d16ccf3b9b09c90d48f3795447093440bd2234c4"
+  },
+  {
+    "subject": 36,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-2/eeg/sub-36_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3237,
+    "sha256": "3e7e64a7800d86302d9e9c21a7ac8a80aaef8da695700c09f2a68e190df9526a"
+  },
+  {
+    "subject": 36,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-2/eeg/sub-36_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 36,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-2/eeg/sub-36_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 36,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-2/eeg/sub-36_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "66d9d307b11f4feec6a2467670d3a86616545a7222f9bef0d751f1f83baa1d5f"
+  },
+  {
+    "subject": 36,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-36/ses-2/eeg/sub-36_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 272906882,
+    "sha256": "8e964dc8a6dcf9c360770eca74ce0620dc0a16685ef3da6af8ea036bd8816196"
+  },
+  {
+    "subject": 37,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-1/eeg/sub-37_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3253,
+    "sha256": "4acf61e6dce6311906c3a635efa99fadc7c3e4e0654f0f8e6821ff11c633c619"
+  },
+  {
+    "subject": 37,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-1/eeg/sub-37_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 37,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-1/eeg/sub-37_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 37,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-1/eeg/sub-37_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "aabce0df097e2a1d7aa4713877f90a86e4c0a4feda558104f64807075d998983"
+  },
+  {
+    "subject": 37,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-1/eeg/sub-37_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 286175093,
+    "sha256": "93257dafd48ddf0a852540301389c7a764fd6020efb91f4c59a1ce7cadc543d4"
+  },
+  {
+    "subject": 37,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-2/eeg/sub-37_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3225,
+    "sha256": "609a322c535d9b6a6fe6e753a980a8d208e763451f0d2165b632fe2eda461bd5"
+  },
+  {
+    "subject": 37,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-2/eeg/sub-37_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 37,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-2/eeg/sub-37_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 37,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-2/eeg/sub-37_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "aac0b94a0fe501e95e0a0ee3e5c8a402f3cfdb5d3ea973f6406ad31cdc859de0"
+  },
+  {
+    "subject": 37,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-37/ses-2/eeg/sub-37_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 294294446,
+    "sha256": "7026657ce4465193a4a59216ba4731bfb43367c185d462bf86b020f9e5e3f519"
+  },
+  {
+    "subject": 38,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-1/eeg/sub-38_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3246,
+    "sha256": "64327d938cadf91b6711d70d5b73e44537e04b31dfb040d08fa2158892da30bb"
+  },
+  {
+    "subject": 38,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-1/eeg/sub-38_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 38,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-1/eeg/sub-38_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 38,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-1/eeg/sub-38_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b310271b0cb839f8e50792357171bdc01235ed4feea9234461e462a9efa4ea23"
+  },
+  {
+    "subject": 38,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-1/eeg/sub-38_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 291918050,
+    "sha256": "4c95aa45fe9bbb7d6d84d2f639175d66f902cb4f9cbb25291d5daa3154eb4d3c"
+  },
+  {
+    "subject": 38,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-2/eeg/sub-38_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3256,
+    "sha256": "fa86fc3400f46dd6b862e5939ab6116a0cbb43998a7d1b02a310b8c58744022e"
+  },
+  {
+    "subject": 38,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-2/eeg/sub-38_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 38,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-2/eeg/sub-38_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 38,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-2/eeg/sub-38_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "f7e8231b5b1f6192ab4d12bb7ab3eef7d5fb53f0f4bd72d7fa74002c9c0382cc"
+  },
+  {
+    "subject": 38,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-38/ses-2/eeg/sub-38_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 294492479,
+    "sha256": "bdf682a68da642bb97a657908387d6c00ed0d9ec3db79b86b14cc0fd87b5443f"
+  },
+  {
+    "subject": 39,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-1/eeg/sub-39_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3249,
+    "sha256": "70732ec474a5b26928a1830d5e0ce54f62037086656f0f8c38f037b9455a7079"
+  },
+  {
+    "subject": 39,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-1/eeg/sub-39_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 39,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-1/eeg/sub-39_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 39,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-1/eeg/sub-39_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "bedc55a956ea4e245ca62e382615f9b42561fa9893954adea6f80454e05fe841"
+  },
+  {
+    "subject": 39,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-1/eeg/sub-39_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 286373126,
+    "sha256": "e775f51ee95a08bfada0b1d3d41b3ab65334b23d0b4cb000db75bd5ec22aa1e3"
+  },
+  {
+    "subject": 39,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-2/eeg/sub-39_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3231,
+    "sha256": "49738b811c60bcf3d3ce6561e0494406a3590926bcae9b997fcf0b2cda9af7a5"
+  },
+  {
+    "subject": 39,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-2/eeg/sub-39_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 39,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-2/eeg/sub-39_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 39,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-2/eeg/sub-39_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "bdd06e5c67e58d1471171353fb500023586914c6246498e1682141e0a8cd5f72"
+  },
+  {
+    "subject": 39,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-39/ses-2/eeg/sub-39_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 265975727,
+    "sha256": "b5f0e6ca82f5e98d319fccf3bd18303d0204d47592237469765743c49a517248"
+  },
+  {
+    "subject": 40,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-1/eeg/sub-40_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3242,
+    "sha256": "114afdb787c44afac182545ad5cc0b83417227cbd11d3fbef239fae46ca9ffe5"
+  },
+  {
+    "subject": 40,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-1/eeg/sub-40_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 40,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-1/eeg/sub-40_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 40,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-1/eeg/sub-40_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "eff35a8e5e42d519fc19bddca6c59ca8472c57cf1c51c0655ae941ad4a073cb1"
+  },
+  {
+    "subject": 40,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-1/eeg/sub-40_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 284986895,
+    "sha256": "9d8b3f1b8839de1f0633f0f0e37f90b5380f4b10a07730418563da904f94b6ac"
+  },
+  {
+    "subject": 40,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-2/eeg/sub-40_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3255,
+    "sha256": "6fd7e893f94944afa339b60b335d2e0cbbc52393cfa04abb34f5003ca1569e69"
+  },
+  {
+    "subject": 40,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-2/eeg/sub-40_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 40,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-2/eeg/sub-40_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 40,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-2/eeg/sub-40_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "8c24d181b01afb357526dbabbf8761e62afa9329c453f97072630aff44643ed4"
+  },
+  {
+    "subject": 40,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-40/ses-2/eeg/sub-40_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 287561324,
+    "sha256": "6d791594b6b67b620a67aedd05d8273ea3f2c80551a3a945a353b6f19cf85ba8"
+  },
+  {
+    "subject": 41,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-1/eeg/sub-41_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3240,
+    "sha256": "f8a4ef2dfcdb163255db23366f7d7e1f48c72c211404ebc2497d0e5c1bfdd345"
+  },
+  {
+    "subject": 41,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-1/eeg/sub-41_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 41,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-1/eeg/sub-41_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 41,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-1/eeg/sub-41_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "aea48ac3dab5f164e7db76d681a8e539b08d89a49a709d4a08291274d625499e"
+  },
+  {
+    "subject": 41,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-1/eeg/sub-41_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 274293113,
+    "sha256": "627c1531c0d976b030e574af80d875672af946e34658890f4e76f79b24ff67f2"
+  },
+  {
+    "subject": 41,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-2/eeg/sub-41_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3247,
+    "sha256": "0075fe0fdf1fdf3d570c89979cc08b0eb98502c86ae9a12cf6469e00a31026c3"
+  },
+  {
+    "subject": 41,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-2/eeg/sub-41_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 41,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-2/eeg/sub-41_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 41,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-2/eeg/sub-41_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "c7c6b560b62c245ad1ac7ad65b5f03837a0dca099feb8285480807272a704ffa"
+  },
+  {
+    "subject": 41,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-41/ses-2/eeg/sub-41_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 286571159,
+    "sha256": "85c895d1f9f2fedeb8c46f78841d84ba707a3c1f261e8ee586037f9f7d35c540"
+  },
+  {
+    "subject": 42,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-1/eeg/sub-42_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3241,
+    "sha256": "a4178a6d559672e1fb7f9924bd269191157e2b29ef12faca9c19b4072bbc4f8a"
+  },
+  {
+    "subject": 42,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-1/eeg/sub-42_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 42,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-1/eeg/sub-42_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 42,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-1/eeg/sub-42_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "4bde80b65c1b3bcec2a85e28fd2ec1731b56ee7b509506aed0903643ac9a578c"
+  },
+  {
+    "subject": 42,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-1/eeg/sub-42_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 275877377,
+    "sha256": "7e7c67b87e2b6dbe41a474a5ec4998958db9b821a0fde7e49b06542ef52fe61a"
+  },
+  {
+    "subject": 42,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-2/eeg/sub-42_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3232,
+    "sha256": "7d552d46cd8dbc00c0905a5134377259f6cc0207530a2fcd33fa044b23bdb08e"
+  },
+  {
+    "subject": 42,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-2/eeg/sub-42_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 42,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-2/eeg/sub-42_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 42,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-2/eeg/sub-42_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "676e323b280bc62779f3882e1c071df4b5b234f0e30c56b3e06d56de0ccdefe6"
+  },
+  {
+    "subject": 42,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-42/ses-2/eeg/sub-42_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 267956057,
+    "sha256": "9a69c5434d0e43738dceba731fc66ad9b2bc4516875a6aff308cf2f467e845f6"
+  },
+  {
+    "subject": 43,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-1/eeg/sub-43_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3275,
+    "sha256": "9ecefe5c79f63c65bbe2f0445d3aa0a9ae460accfa05273b2ea00bdcc3c4a6ec"
+  },
+  {
+    "subject": 43,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-1/eeg/sub-43_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 43,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-1/eeg/sub-43_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 43,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-1/eeg/sub-43_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "a367e6950991095292380baf63a041d0b0ded255208a4264cd452484a2291b15"
+  },
+  {
+    "subject": 43,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-1/eeg/sub-43_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 313305614,
+    "sha256": "26d2958dd5c01cbad26d577e84cbc19119d44db6e8c8fe41cee0b51513d2a25b"
+  },
+  {
+    "subject": 43,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-2/eeg/sub-43_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3226,
+    "sha256": "8fc8a8a4c462ee0df70b9b070747618a0eb848eebd88e83dffb43dbfa3dc6f3d"
+  },
+  {
+    "subject": 43,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-2/eeg/sub-43_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 43,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-2/eeg/sub-43_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 43,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-2/eeg/sub-43_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "ebd20a6803b0fb6f3f2120dbc2ac52bfae86d30361ec8b14918298c0d3fc8fff"
+  },
+  {
+    "subject": 43,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-43/ses-2/eeg/sub-43_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 264787529,
+    "sha256": "6a7cf8c74ed4ec70156bd32068e3186596b846df088e48db4fa87e431ee97a2c"
+  },
+  {
+    "subject": 44,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-1/eeg/sub-44_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3250,
+    "sha256": "c715cbd8ed4a00d8db5e6d01e92efb163f6be13cf07ba31284703d3e5f00864a"
+  },
+  {
+    "subject": 44,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-1/eeg/sub-44_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 44,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-1/eeg/sub-44_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 44,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-1/eeg/sub-44_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "8fd21b77c28a24c97e9f265af9a14e3f542640f9890269f57b9c79deec20e022"
+  },
+  {
+    "subject": 44,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-1/eeg/sub-44_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 287957390,
+    "sha256": "e535ed3c7ed81f9ba3a60fa4f51bf689d6f68e2b6e645984f7fcf2ff525357a7"
+  },
+  {
+    "subject": 44,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-2/eeg/sub-44_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3229,
+    "sha256": "6deaffe77d0128b722d9eca63927c45d7bdaaf4b6acf18f242a7aeb84f8534d9"
+  },
+  {
+    "subject": 44,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-2/eeg/sub-44_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 44,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-2/eeg/sub-44_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 44,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-2/eeg/sub-44_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "6301513caa072b948573af1cfc7d0d49ac6eb2bd4a7c0090ff44b8dfff889f8d"
+  },
+  {
+    "subject": 44,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-44/ses-2/eeg/sub-44_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 266569826,
+    "sha256": "1a1ec90a2d3dc82e18c860cdd9817806016e61a39630b0b6a3b08a44a1d3bd0e"
+  },
+  {
+    "subject": 45,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-1/eeg/sub-45_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3284,
+    "sha256": "467e229c1645aad0a63ab0bb68c22543745d01c942f68c889adaecf5ec29f318"
+  },
+  {
+    "subject": 45,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-1/eeg/sub-45_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 45,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-1/eeg/sub-45_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 45,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-1/eeg/sub-45_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "46b0507768ab136a91c883a0445fb4230b99aa068df8fc665edebd3d50df6c96"
+  },
+  {
+    "subject": 45,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-1/eeg/sub-45_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 354100412,
+    "sha256": "d965f7b57e1aee187f210b31542027be22ce4d20a9d6eea9d33289b5cad13366"
+  },
+  {
+    "subject": 45,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-2/eeg/sub-45_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3236,
+    "sha256": "f5cebcf4eeb33cb78200c95ca9de6c129fcdb2881ad920dabbf32b9c0937c413"
+  },
+  {
+    "subject": 45,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-2/eeg/sub-45_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 45,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-2/eeg/sub-45_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 45,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-2/eeg/sub-45_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "d89da154a07363569790530de75cd7e8613cacbb240ec821e26ce1633e8d2894"
+  },
+  {
+    "subject": 45,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-45/ses-2/eeg/sub-45_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 271322618,
+    "sha256": "b8425f935938c4d2b3575bc143772d7217704c9857867224a5215865d3e91df3"
+  },
+  {
+    "subject": 46,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-1/eeg/sub-46_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3262,
+    "sha256": "cd1483b4b4b4fd4c065bb7efd6d3e8044a5d762c140235d85c662506d63b2d72"
+  },
+  {
+    "subject": 46,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-1/eeg/sub-46_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 46,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-1/eeg/sub-46_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 46,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-1/eeg/sub-46_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "6660e9b6eac581a23b32652f7591a569e65d2442b6df97a05a086c99a544647a"
+  },
+  {
+    "subject": 46,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-1/eeg/sub-46_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 307958723,
+    "sha256": "85fb35a0c9bf730e86286fa0e9a07d91aaa3f64a10044109eb72f9fa352fd177"
+  },
+  {
+    "subject": 46,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-2/eeg/sub-46_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3233,
+    "sha256": "a7c66376a2d74946238097cef05f1edb79796caff5ac5cad6da50446e817b908"
+  },
+  {
+    "subject": 46,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-2/eeg/sub-46_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 46,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-2/eeg/sub-46_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 46,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-2/eeg/sub-46_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "d89da154a07363569790530de75cd7e8613cacbb240ec821e26ce1633e8d2894"
+  },
+  {
+    "subject": 46,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-46/ses-2/eeg/sub-46_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 271322618,
+    "sha256": "6766b323dac1b3e169a8f2977de6e4324f0a170af8ba97a8fe465b823a7a3e5d"
+  },
+  {
+    "subject": 47,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-1/eeg/sub-47_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3236,
+    "sha256": "77ac3c165ed1df4c2b1514dd1cb1f10a5439a04845655ab754fea129f63581f9"
+  },
+  {
+    "subject": 47,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-1/eeg/sub-47_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 47,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-1/eeg/sub-47_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 47,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-1/eeg/sub-47_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "9326d8bb4466a260d9433838471cb749b90e21d676d7cc9c1192592cac49ff8e"
+  },
+  {
+    "subject": 47,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-1/eeg/sub-47_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 270332453,
+    "sha256": "ae84bc40cb76ad3e321a0dab534cb31f6e641d5e133b3aa2c3906f5461905ecd"
+  },
+  {
+    "subject": 47,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-2/eeg/sub-47_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3232,
+    "sha256": "1c6e01c491e34d59b4165fada9514aeb93b928af6aa039abfd0d55dce38090df"
+  },
+  {
+    "subject": 47,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-2/eeg/sub-47_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 47,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-2/eeg/sub-47_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 47,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-2/eeg/sub-47_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "e94831b0ac620c115ce08b580616cfc2c8565a997a7716784f21b527463c2e26"
+  },
+  {
+    "subject": 47,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-47/ses-2/eeg/sub-47_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 266767859,
+    "sha256": "d3a7cac9acd4503fd49640443eeb69fe8d145928d72d0b75fd15d9c91bfbe247"
+  },
+  {
+    "subject": 48,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-1/eeg/sub-48_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3221,
+    "sha256": "37f6e798ede9bd7d43db7de0d5996fece753bc26fb63fd563df56e3359375ff6"
+  },
+  {
+    "subject": 48,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-1/eeg/sub-48_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 48,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-1/eeg/sub-48_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 48,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-1/eeg/sub-48_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "ebd20a6803b0fb6f3f2120dbc2ac52bfae86d30361ec8b14918298c0d3fc8fff"
+  },
+  {
+    "subject": 48,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-1/eeg/sub-48_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 264787529,
+    "sha256": "cbe0e62861fd50711027dab2eb6802255808b4f60f6fbc4400cc300eebcf74a4"
+  },
+  {
+    "subject": 48,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-2/eeg/sub-48_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3235,
+    "sha256": "d09e74765ff880e561db9e91800a88f2eda931547240246ea9c16d69edfaf5a5"
+  },
+  {
+    "subject": 48,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-2/eeg/sub-48_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 48,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-2/eeg/sub-48_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 48,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-2/eeg/sub-48_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b7d0e0a3dc2fe0ce4da85e6368a1b4d54b226ba009f3fe65412ba0d95a1c9ea0"
+  },
+  {
+    "subject": 48,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-48/ses-2/eeg/sub-48_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 268154090,
+    "sha256": "b005a780f958a74ebf727b72a9832a203f1f968ae11ebea38c282d39a8f9d868"
+  },
+  {
+    "subject": 49,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-1/eeg/sub-49_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3234,
+    "sha256": "e6f6d1e1dc950f30ad35d37a6a56dff671d3b01d602f11c99bed04d4af84f63b"
+  },
+  {
+    "subject": 49,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-1/eeg/sub-49_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 49,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-1/eeg/sub-49_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 49,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-1/eeg/sub-49_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "a1e74647260006c3136a320c6458050ce0cd424dbbbef4b1aa0a84fb73204df5"
+  },
+  {
+    "subject": 49,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-1/eeg/sub-49_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 272312783,
+    "sha256": "f3c1852f6e04e3501aa7b756d885776c58dd6ef5cdfafaea8822fa87df88e94a"
+  },
+  {
+    "subject": 49,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-2/eeg/sub-49_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3237,
+    "sha256": "1d63a292d39222ca8dd3d197751e48b8e1581bdf5f4bca37e010826fcfa116ff"
+  },
+  {
+    "subject": 49,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-2/eeg/sub-49_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 49,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-2/eeg/sub-49_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 49,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-2/eeg/sub-49_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "9e8ba0b704de58a36a9bf8d44acb8ca8f7f881638855d1e3d0bb77b5767b770c"
+  },
+  {
+    "subject": 49,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-49/ses-2/eeg/sub-49_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 273699014,
+    "sha256": "269bdbdc661c8fb54ec61ad51f64941ffef26674cdbc52d27cbbda9995b859fe"
+  },
+  {
+    "subject": 50,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-1/eeg/sub-50_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3243,
+    "sha256": "7e0226d74f61d505ca1764d03da96732f65eb813ef6faeee22a604b870d76892"
+  },
+  {
+    "subject": 50,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-1/eeg/sub-50_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 50,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-1/eeg/sub-50_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 50,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-1/eeg/sub-50_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b376ccc450af8092d987e40e7c47eb792a6586d04c6bba80305978745abb5d3e"
+  },
+  {
+    "subject": 50,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-1/eeg/sub-50_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 277857707,
+    "sha256": "d4550b54e285732a5caf9005791e8fa78dab3b17d4ef0f3324baa8e463b0d30c"
+  },
+  {
+    "subject": 50,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-2/eeg/sub-50_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3285,
+    "sha256": "3747ba01391703fdcb58119474a11a25a9b07e8b75361a41b438a710d6672ca0"
+  },
+  {
+    "subject": 50,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-2/eeg/sub-50_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 50,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-2/eeg/sub-50_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 50,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-2/eeg/sub-50_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "f642f6627b8b108f7a2d16629f68631266c975d0ef2e367a1eb92cb10d95cdf2"
+  },
+  {
+    "subject": 50,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-50/ses-2/eeg/sub-50_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 351922049,
+    "sha256": "5d7c44b4d3e88bd581fcc95c3998a0dc1b42364516cd996b2fb0adf7ba60dab5"
+  },
+  {
+    "subject": 51,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-1/eeg/sub-51_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3242,
+    "sha256": "4dfa12e7917db57e804629de2de72febba313b250a01a999c6fd61ad129d229c"
+  },
+  {
+    "subject": 51,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-1/eeg/sub-51_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 51,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-1/eeg/sub-51_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 51,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-1/eeg/sub-51_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "d3bdfd16a4c08be610b608063d9e5044530ab28be3a47f0d8d9bfb7d230c91ce"
+  },
+  {
+    "subject": 51,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-1/eeg/sub-51_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 283996730,
+    "sha256": "833b8d9ab0986a427e065bf6bf240c9de8251de89e185152b9913923c7e1f633"
+  },
+  {
+    "subject": 51,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-2/eeg/sub-51_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3246,
+    "sha256": "10c7e941ff7ee2cedd6d76b6b07dc5690ab8c97946e939a1c3c79db3429aab83"
+  },
+  {
+    "subject": 51,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-2/eeg/sub-51_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 51,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-2/eeg/sub-51_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 51,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-2/eeg/sub-51_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "e704f3f9c64d6a2c342ca8d4ed10ece0b159f947f10d864b206f68311c1734e7"
+  },
+  {
+    "subject": 51,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-51/ses-2/eeg/sub-51_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 291125918,
+    "sha256": "d69cdf30373a68cd0d17816929b8b64f8c13647af4cb87d692d6ab6752fba3a4"
+  },
+  {
+    "subject": 52,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-1/eeg/sub-52_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3284,
+    "sha256": "aa5fc1b0b1bd826c34f31640fa38e2238ee696d8a5159e3e671be122bafbca8c"
+  },
+  {
+    "subject": 52,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-1/eeg/sub-52_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 52,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-1/eeg/sub-52_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 52,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-1/eeg/sub-52_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "83a8b80596227ac2230ac17106efd04795edb5a7214d11e6b8066b05c949956c"
+  },
+  {
+    "subject": 52,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-1/eeg/sub-52_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 335683343,
+    "sha256": "609fb25f93720752af344c0e318527e32dc47e50fa3ef56ae560a041ac430894"
+  },
+  {
+    "subject": 52,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-2/eeg/sub-52_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3234,
+    "sha256": "c6dc11a70c440580ede294bd6ebc73b2c06633f56f1719eea26adc6f03fcc7ad"
+  },
+  {
+    "subject": 52,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-2/eeg/sub-52_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 52,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-2/eeg/sub-52_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 52,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-2/eeg/sub-52_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "b1ff00c2182c8836bdb2539a10c6e117d508452d39c47473711316d2328a0539"
+  },
+  {
+    "subject": 52,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-52/ses-2/eeg/sub-52_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 268550156,
+    "sha256": "9790fcdd31bfbde2c16465db4ce86405132c3031bf2149f94717f86440de1d58"
+  },
+  {
+    "subject": 53,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-1/eeg/sub-53_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3232,
+    "sha256": "52e588c284b098c4c6fec778b2ccabf0cd291a968badd909e55e4445ca2d9177"
+  },
+  {
+    "subject": 53,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-1/eeg/sub-53_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 53,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-1/eeg/sub-53_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 53,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-1/eeg/sub-53_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "f6f3cac1f44c5e5b726f78871451ff84bf311e7f1c5fb84e000e4efdd8392ffc"
+  },
+  {
+    "subject": 53,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-1/eeg/sub-53_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 270728519,
+    "sha256": "9e498eee776c56cda108eb850086f74499ca4ac86707be8dab19a002405a6056"
+  },
+  {
+    "subject": 53,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-2/eeg/sub-53_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3229,
+    "sha256": "2c40f5dc488bda55c368cbbd2f68e4da0c5ed0fc87adc31218c9d64307f85567"
+  },
+  {
+    "subject": 53,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-2/eeg/sub-53_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 53,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-2/eeg/sub-53_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 53,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-2/eeg/sub-53_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "60146d6e1c3fff502711f7f7f12fcb19dd751780d62d3cfa0fa4fccff0c3f52e"
+  },
+  {
+    "subject": 53,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-53/ses-2/eeg/sub-53_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 270926552,
+    "sha256": "d2361394425433877b60263aed2d9fa925cb70a02a04807387fccef79770380f"
+  },
+  {
+    "subject": 54,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-1/eeg/sub-54_ses-1_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3240,
+    "sha256": "d99b4958dc860152b254fbb6a0d6ca5c017d721df91a754a37c2e1a5a687bc61"
+  },
+  {
+    "subject": 54,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-1/eeg/sub-54_ses-1_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 54,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-1/eeg/sub-54_ses-1_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 54,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-1/eeg/sub-54_ses-1_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "80e2af783420aa3d2a4ee849c1084b73cc56279f6e8306e6724cfd550cfd019d"
+  },
+  {
+    "subject": 54,
+    "day": 1,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-1/eeg/sub-54_ses-1_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 277263608,
+    "sha256": "c505d76a9d987d2064d57ec3c321233d35d8dabfe72c170c4c08cd4f9534e996"
+  },
+  {
+    "subject": 54,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-2/eeg/sub-54_ses-2_task-imagery_acq-train_run-1_events.tsv",
+    "bytes": 3262,
+    "sha256": "50f965a5bcb49de40e9accc6adb9cd7f9de920439f6504e04abe385fe3a3b6b1"
+  },
+  {
+    "subject": 54,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-2/eeg/sub-54_ses-2_task-imagery_acq-train_run-1_events.json",
+    "bytes": 1243,
+    "sha256": "2aca31e4ea40167003b04851de3f535d92aafd187980e33771e86ce273ef1d5e"
+  },
+  {
+    "subject": 54,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-2/eeg/sub-54_ses-2_task-imagery_acq-train_run-1_channels.tsv",
+    "bytes": 3833,
+    "sha256": "ff88442ec9015741b57b6d9f4c3b189660c5c85e2a4c683405e2c26e35172c62"
+  },
+  {
+    "subject": 54,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-2/eeg/sub-54_ses-2_task-imagery_acq-train_run-1_eeg.json",
+    "bytes": 1719,
+    "sha256": "51608f44ca65524e400389bdb9e209c2cf72a0c7c92cd7c72461f3b1fd9c0dcd"
+  },
+  {
+    "subject": 54,
+    "day": 2,
+    "url": "https://data.nemar.org/nm000338/v1.0.5/sub-54/ses-2/eeg/sub-54_ses-2_task-imagery_acq-train_run-1_eeg.bdf",
+    "bytes": 305780360,
+    "sha256": "7b4117a922d1ad85853de7edce9a995679d12515c834f01e47d913fc58902033"
+  }
+]

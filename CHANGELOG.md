@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.0 — 2026-12-22
+
+- OpenBMI fixed 54-person cohort protocol; prior 12 people only for training/development, 36 distinct new audit and six new test participants. Bounded-disk original BDF acquisition, original file checksums, exact prior v2.9 controls.
+- Label-free individual prefix reference drift, partial/full log-Euclidean alignment, development-frozen routing; strict no-new-error identity screen, independent 36-person simultaneous exact bound and final one-time six-person veto.
+- Pipeline failure decomposition, overlapping raw quality flags, day-one held calibration versus day-two performance, laterality AUC diagnostics and person-level drift/recall associations. Aggregate-only offline research; no physical command or SDK changes.
+
 ## 2.9.0 — 2026-12-22
 
 - New OpenBMI pinned BIDS cohort: 12 participants, 20 real recordings, daily calibration and independently held subject groups; named BIDS label validation and file SHA-256 provenance.

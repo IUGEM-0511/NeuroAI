@@ -601,3 +601,7 @@ Downloads the original source EEG (if missing), including 13 disjoint new Physio
 ## v2.9.0 — OpenBMI cross-date offline experiment
 
 Run `python -m neuroai.openbmi_benchmark --workers 4` after installing the benchmark extra. It downloads the pinned OpenBMI NEMAR BIDS subset (~6 GB), verifies the versioned file manifest, and writes aggregate scores only. Use `--preloaded` to avoid downloads. The experiment is cue-segmented, not a streaming command decoder: first-day personalized heads, chronological held-out hard-negative fitting, first-60-second unlabeled day-two covariance alignment, and a separate policy-development and independent audit cohort. The existing SDK and command policies remain unchanged. See [protocol and actual results](../benchmarks/v2.9.0/README.md).
+
+## v3.0.0 — Large-scale OpenBMI cross-date drift diagnostics
+
+The offline experiment is exposed as `python -m neuroai.openbmi_scale_benchmark --workers 12` (install benchmark dependencies first). It uses the version-pinned OpenBMI BIDS recordings, bounded-disk checksum-verified caching, exact prior baseline replay, drift routing, half/full alignment, independent subject-level risk audit and final one-time veto. Generate the aggregate report with `python -m neuroai.openbmi_scale_report`. See [v3.0 protocol](../benchmarks/v3.0.0/README.md). Neither the candidates nor the baseline are validated for real-world actuation, and the existing live SDK policy is unchanged.

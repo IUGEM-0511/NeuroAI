@@ -1,0 +1,50 @@
+{
+  "protocol": "v3.0.0",
+  "development_people": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "v29_replay_exact": true,
+  "frozen": {
+    "cutoff": 0.22852610661352535,
+    "policy": [
+      1.0,
+      "low",
+      [
+        0.5,
+        0.9,
+        0.0
+      ]
+    ],
+    "eligible": 4,
+    "development": {
+      "0": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "1": {
+        "added": 0,
+        "removed": 0,
+        "people": 8,
+        "people_new": 0,
+        "people_net_increase": 0
+      },
+      "2": {
+        "added": 4,
+        "removed": 0,
+        "people": 8,
+        "people_new": 2,
+        "people_net_increase": 2
+      }
+    }
+  }
+}

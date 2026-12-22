@@ -2,6 +2,28 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v3.0.0 — Large-scale cross-date validation and individual drift awareness
+
+Complete pinned OpenBMI offline-training-run study: 54 people, 104 real original BDFs, 520 files, 29.50 GB of verified source data. Four day-one donors; eight previously evaluated people now development only; 36 entirely new independent audit people and six entirely new final test people. 50 two-date pairs, 42 newly evaluated, 8,400 scored fresh day-two segments. Exact v2.9 reproduction. Partial/full unlabeled reference alignment, individual drift routing, stringent no-new-error person-level screen, final one-time test veto, and pipeline failure decomposition. The live SDK/command path is unchanged.
+
+**42 fresh people (audit + final test pooled for descriptive comparison only):**
+
+| Method | Correct right / 2100 | Left → right | Fixation → right | Total false right |
+|---|---:|---:|---:|---:|
+| Day-1 baseline | 525 | 230 | 209 | 439 |
+| Full alignment | 650 | 313 | 314 | 627 |
+| Half alignment | 588 | 266 | 248 | 514 |
+| Fixed hard-negative verifier | 566 | 211 | 193 | 404 |
+| Fixed high-drift half alignment + verifier | 537 | 222 | 197 | 419 |
+| Frozen v3 candidate | 539 | 234 | 214 | 448 |
+| **Selected fallback** | **525** | **230** | **209** | **439** |
+
+Frozen candidate development +4, no additional errors; audit +14 correct but 9 newly false rights (bounds 29.50%, 22.47%), final test no gain. No promotion. Fixed hard-negative diagnostic +41 correct and −35 net errors, but newly false trial identities were present, so it is not an approved policy.
+
+Among 1,575 missed right trials, **70.54%** had left/fixation score dominance, 24.63% right score below threshold, 4.83% preset raw quality rejection. Median valid-segment right-vs-left score-margin AUC 0.603 vs right-vs-fixation 0.754. Personal day-one held recall correlated with day-two recall (Spearman ρ=0.565); prefix drift correlated weakly with full alignment gain (ρ=0.075). These are computational failure categories and descriptive associations, not causal physiological diagnosis. Lowering confidence cutoff .70→.50 recovered 339 true rights but introduced 516 net false rights. More targeted class separation is needed.
+
+[Protocol, results and attribution](benchmarks/v3.0.0/README.md) · [Metrics](benchmarks/v3.0.0/metrics.json) · [Offline report](benchmarks/v3.0.0/report.html) · [Frozen development policy](benchmarks/v3.0.0/frozen_policy.json) · [SHA-256 source manifest](benchmarks/v3.0.0/openbmi_manifest.json).
+
 ## v2.9.0 — OpenBMI cross-date adaptation and hard-negative recognition
 
 New real OpenBMI cohort: 12 people, 20 BDF recordings, 5.67 GB, two separate dates for each of eight personalized participants. Four distinct donor people, three policy-development, two independent audit and three held-out test people. Cue-segmented nine-channel EEG only. Day-one personalized heads, first-day disjoint mining block, earlier unlabeled 60-second day-two reference, quality rejection, right-specific weighted difficult negatives. No test labels used for any training, reference or cutoff selection.
