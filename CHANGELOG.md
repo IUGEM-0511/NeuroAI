@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.1.0 — 2026-12-24
+
+- Separate same-person eyes-open/eyes-closed references and paired rest+imagery training; causal Mu/Beta onset compatibility witness, independent per-module calibration and gated temporal recovery.
+- Verified original EEGMMIDB EDF paired historical cohort, new Iowa continuous rest-only controls, frozen held-risk and held-test partitioning. No promoted policy, checkpoints or private results in public repo.
+- Reproducible data/benchmark commands and regression tests; live runtime and SDK unchanged.
+
 ## 3.1.0 — 2026-12-22
 
 - Personalized four-band covariance-space CSP filters, movement/fixation and conditional left/right heads, matched group spatial and tangent controls, fixed score fusion, day-one disjoint hard-negative bilateral verifiers and symmetric conflict rejection.
