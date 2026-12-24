@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.3.0 — 2026-12-24
+
+- Independent posterior EEG state classification with fixed confidence, novelty and causal persistence checks; exact personalized pooled score fallback for uncertainty.
+- Factorial shared/personal state versus pooled ablation, relative-risk prefix-only veto and verified BNCI cross-date paired rest/MI source protocol. No new active policy, temporal recovery or live SDK change.
+- Source/clock provenance, state coverage and unknown-state audits, regression tests, reproducible private results.
+
 ## 5.2.0 — 2026-12-24
 
 - State-specific robust EEG reference profiles, causal Mu/Beta trajectories, independent left/right temporal witnesses, and fixed shared/personal ablations.
