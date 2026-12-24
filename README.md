@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v5.7.0 — Physiologically constrained correction and dynamic rhythm experts
+
+Dynamic historical-scaled physical EOG subtraction with separate Mu/Beta waveform budgets, matched raw/fixed/dynamic/protected EEG ablations and historical out-of-fold quality-conditioned absolute/relative expert selection. New Eye-BCI synchronized EEG/EOG three-session exploratory replay. No live policy changes. [Protocol and limitations](docs/v5.7.0-physiological-ocular.md).
+
 ## v5.6.0 — Independent ocular correction and complementary rhythm learning
 
 Historical-only physical EOG ridge correction, matched six-arm absolute/relative EEG ablations, constrained prefix recovery and conservative cognitive-state agreement. Expanded five-date BNCI 2b diagnostics and two new cognitive test-retest participants. No live command-policy promotion. [Protocol and limitations](docs/v5.6.0-ocular-correction.md).

@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.7.0 — 2026-12-24
+
+- Historical EOG load and EEG-nuisance agreement driven adaptive correction; separate per-channel Mu/Beta subtraction constraints and measured waveform/coupling audits.
+- Matched EEG absolute/relative heads, out-of-fold quality-conditioned experts, high/low EOG proxy subgroup diagnostics and strict prefix recovery with independent held-date risk checks.
+- Newly evaluated Eye-BCI synchronized EEG/EOG three-session derivative; clock, channels and labels verified; proxy-only ocular reference, no live command safety claim.
+- Existing runtime, SDK and temporal compensation unchanged.
+
 ## 5.6.0 — 2026-12-24
 
 - Personal historical-only EOG ridge correction with causal window-local filtering, bounded subtraction energy and explicit missing-EOG fallback.
