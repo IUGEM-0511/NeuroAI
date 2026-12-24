@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.8.0 — 2026-12-24
+
+- Electrode-specific ocular transfer validation, anatomical attenuation and CAR/local-Laplacian spectral budgets.
+- Independent matched local Mu/Beta peri-cue trajectories and historical raw/fixed/dynamic/protected/spatial expert selection with classwise risk confirmation.
+- New optical gaze/cursor/EEG trigger-aligned replay, optical QC and strictly fail-closed calibration; a separately identified controlled additive replay.
+- Runtime, SDK and operational command policy remain unchanged.
+
 ## 5.7.0 — 2026-12-24
 
 - Historical EOG load and EEG-nuisance agreement driven adaptive correction; separate per-channel Mu/Beta subtraction constraints and measured waveform/coupling audits.
