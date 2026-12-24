@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v5.5.0 — Relative neural-state features and robust cross-date calibration
+
+Matched absolute/relative EEG context ablations, historical stability and minimax temperature selection, independent EOG artifact-only veto. Verified five-date BNCI 2b recordings plus matched BNCI 2a and test-retest cognitive holdout. No live command-policy promotion. [Protocol and limitations](docs/v5.5.0-relative-state.md).
+
 ## v5.4.0 — Cross-date state drift and unknown-state calibration
 
 Historical-only posterior context and ocular-negative heads, calibrated independently; preserve the personalized pooled motor witness under uncertain context. Eight BNCI participants, two dates, five new to this longitudinal protocol. Frozen chronological selection, independent risk hold, second-date replay; no live policy promotion. [Protocol and limitations](docs/v5.4.0-state-drift.md).

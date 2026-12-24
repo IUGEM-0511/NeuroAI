@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.5.0 — 2026-12-24
+
+- Relative EEG band-shape features, historical multi-session stability weights and minimax held-session confidence calibration.
+- Independent EOG artifact-only prefix veto; no EOG direction features or new commands.
+- Verified original BNCI 2b GDF event clocks, five-date replay, matched 2a replay and independent one-month cognitive state test.
+- Offline research, existing live decoder and command policy unchanged.
+
 ## 5.4.0 — 2026-12-24
 
 - Independent historical posterior known/ocular and EO/EC heads with disjoint date-one temperature calibration, novelty radius and causal three-window drift detection.
