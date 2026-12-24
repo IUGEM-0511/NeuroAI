@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.4.0 — 2026-12-24
+
+- Independent historical posterior known/ocular and EO/EC heads with disjoint date-one temperature calibration, novelty radius and causal three-window drift detection.
+- Eight-person BNCI two-date replay, five previously unassessed in this protocol; matched pooled fallback and hard-negative motor ablation. Historical selection and independent risk hold before date-two scoring.
+- Offline research only; no change to the live decoder, command path or temporal compensation.
+
 ## 5.3.0 — 2026-12-24
 
 - Independent posterior EEG state classification with fixed confidence, novelty and causal persistence checks; exact personalized pooled score fallback for uncertainty.

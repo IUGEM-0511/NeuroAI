@@ -52,13 +52,13 @@ def post_features(x,fs,starts):
                        (lo-hi).mean(1),a.std(1),b.mean(1),th.mean(1),(a-b).std(1)),axis=1)
     return z,q
 
-def cache_path(name):return ROOT/"features"/(name+".npz")
-def save(name,identity,arrays):
-    f=cache_path(name);f.parent.mkdir(parents=True,exist_ok=True)
+def cache_path(name,root=ROOT):return root/"features"/(name+".npz")
+def save(name,identity,arrays,root=ROOT):
+    f=cache_path(name,root);f.parent.mkdir(parents=True,exist_ok=True)
     tmp=f.with_suffix(".part.npz");np.savez_compressed(tmp,**arrays);tmp.replace(f)
     f.with_suffix(".json").write_text(json.dumps(dict(identity,sha256=hashfile(f)))+"\n")
-def read(name,identity):
-    f=cache_path(name)
+def read(name,identity,root=ROOT):
+    f=cache_path(name,root)
     if json.loads(f.with_suffix(".json").read_text())!=dict(identity,sha256=hashfile(f)):raise ValueError("Source/cache provenance")
     with np.load(f,allow_pickle=False) as b:r={k:b[k] for k in b.files}
     n=len(r["tick"]);q=r["p_ok"]
@@ -110,14 +110,14 @@ def cognitive(p,k,man,prepare=False):
         save(name,ident,a)
     return [attach(r,{key:v[np.isin(a["tick"],r["tick"])] for key,v in a.items()}) for r in rows]
 
-def bnci_manifest():
-    f=ROOT/"bnci"/"manifest.json";f.parent.mkdir(parents=True,exist_ok=True)
+def bnci_manifest(root=ROOT):
+    f=root/"bnci"/"manifest.json";f.parent.mkdir(parents=True,exist_ok=True)
     if not f.exists():
         with urlopen(BNCI_URL+"manifest.json",timeout=60) as r:f.write_bytes(r.read())
     return {r["path"]:r for r in json.loads(f.read_text())}
-def bnci_fetch(r):
+def bnci_fetch(r,root=ROOT):
     if r["bytes_url"]!=BNCI_URL+r["path"]:raise ValueError("Unpinned source")
-    f=ROOT/"bnci"/"raw"/Path(r["path"]).name;f.parent.mkdir(parents=True,exist_ok=True)
+    f=root/"bnci"/"raw"/Path(r["path"]).name;f.parent.mkdir(parents=True,exist_ok=True)
     if not f.exists():
         tmp=f.with_suffix(".part")
         with urlopen(r["bytes_url"],timeout=120) as res,tmp.open("wb") as out:shutil.copyfileobj(res,out,2**20)
@@ -145,16 +145,16 @@ def bnci_plan(n,trial,labels,block):
         phase[rest]=dd.LATE;phase[hit&(starts>=a+int(3.5*fs))]=dd.LATE
     return starts,ticks,y,group,phase
 
-def bnci(p,day,man,prepare=False):
-    if day not in (1,2) or p not in BNCI:raise ValueError("Frozen cohort")
+def bnci(p,day,man,prepare=False,*,root=ROOT,cohort=BNCI):
+    if day not in (1,2) or p not in cohort:raise ValueError("Frozen cohort")
     from scipy.io import loadmat
     src=man[f"sourcedata/A{p:02d}{'T' if day==1 else 'E'}.mat"];chs=man[BNCI_CH]
     ident=identity([src,chs],REDUCED,"bnci-mat-22ch-order-250hz")
     prefix=f"bnci-{p}-{day}"
-    if all(cache_path(f"{prefix}-{i}").exists() for i in range(9)):arr=[read(f"{prefix}-{i}",dict(ident,block=i,motor=list(spectral.CHANNELS))) for i in range(9)]
+    if all(cache_path(f"{prefix}-{i}",root).exists() for i in range(9)):arr=[read(f"{prefix}-{i}",dict(ident,block=i,motor=list(spectral.CHANNELS)),root) for i in range(9)]
     else:
         if not prepare:raise FileNotFoundError(prefix)
-        f=bnci_fetch(src);ch=bnci_fetch(chs)
+        f=bnci_fetch(src,root);ch=bnci_fetch(chs,root)
         with ch.open(encoding="utf-8-sig") as z:channel_rows=list(csv.DictReader(z,delimiter="\t"))
         if tuple(v["name"] for v in channel_rows)!=BNCI_CHANNELS or any(v["type"]!="EEG" or float(v["sampling_frequency"])!=250 for v in channel_rows):raise ValueError("BNCI physical channel order")
         a=loadmat(f,squeeze_me=True,struct_as_record=False)["data"]
@@ -169,7 +169,7 @@ def bnci(p,day,man,prepare=False):
             post=b.X[:,[BNCI_CHANNELS.index(c) for c in REDUCED]].T
             power,ok=spectra(motor,250,starts);posterior,p_ok=post_features(post,250,starts)
             r=dict(power=power,ok=ok,posterior=posterior,p_ok=p_ok,tick=tick,y=y,trial=trial,phase=phase)
-            save(f"{prefix}-{i}",dict(ident,block=i,motor=list(spectral.CHANNELS)),r);arr.append(r)
+            save(f"{prefix}-{i}",dict(ident,block=i,motor=list(spectral.CHANNELS)),r,root);arr.append(r)
     rr=[]
     for i,r in enumerate(arr):
         n=len(r["tick"])
