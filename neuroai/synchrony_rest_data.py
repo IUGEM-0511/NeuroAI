@@ -41,14 +41,14 @@ def cohort(m):
     with p.open(encoding="utf-8-sig") as f:control=sorted(int(r["participant_id"][4:]) for r in csv.DictReader(f,delimiter="\t") if r["GROUP"]=="Control")
     if tuple(control[:len(PEOPLE)])!=PEOPLE:raise ValueError("Control cohort differs")
     return PEOPLE
-def metadata(p,m):
+def metadata(p,m,allowed_counts=(63,)):
     rows=sources(p,m);files=[local(r) for r in rows]
     for f,r in zip(files[2:],rows[2:]):verify_source(f,r)
     meta=json.loads(files[2].read_text())
-    if meta["TaskName"]!="Rest" or meta["RecordingType"]!="continuous" or meta["SamplingFrequency"]!=500 or meta["EEGChannelCount"]!=63:raise ValueError("Unexpected protocol")
+    if meta["TaskName"]!="Rest" or meta["RecordingType"]!="continuous" or meta["SamplingFrequency"]!=500 or meta["EEGChannelCount"] not in allowed_counts:raise ValueError("Unexpected protocol")
     with files[3].open(encoding="utf-8-sig") as f:ch=list(csv.DictReader(f,delimiter="\t"))
     names=[r["name"] for r in ch]
-    if len(names)!=63 or len(set(names))!=63 or not all(c in names for c in d.CHANNELS):raise ValueError("Missing physical channels")
+    if len(names)!=meta["EEGChannelCount"] or len(set(names))!=len(names) or not all(c in names for c in d.CHANNELS):raise ValueError("Missing physical channels")
     with files[4].open(encoding="utf-8-sig") as f:ev=list(csv.DictReader(f,delimiter="\t"))
     # Only the initial boundary is supported. Do not merge fragments.
     if len(ev)!=1 or float(ev[0]["onset"])!=0 or float(ev[0]["sample"])!=0 or ev[0]["value"]!="boundary":raise ValueError("Non-contiguous or ambiguous recording")
@@ -62,13 +62,13 @@ def load(p,m):
     n=len(r["ok"]);q=r["ok"]
     if n<240 or r["power"].shape!=(n,12,15) or not np.isfinite(r["power"][q]).all() or (r["power"][q]<=0).any() or not np.array_equal(r["tick"],np.arange(n)):raise ValueError("Rest shape")
     return dict(r,person=f"iowa-{p}",domain="iowa-rest",date=0,run=0)
-def prepare(p,m,download=False):
+def prepare(p,m,download=False,allowed_counts=(63,)):
     import mne
     f=path(p);f.parent.mkdir(parents=True,exist_ok=True)
     if f.exists() and f.with_suffix(".json").exists():return load(p,m)
     rows=sources(p,m);fs=[fetch(r) if download else local(r) for r in rows]
     for v,r in zip(fs,rows):verify_source(v,r)
-    meta=metadata(p,m)
+    meta=metadata(p,m,allowed_counts)
     raw=mne.io.read_raw_eeglab(fs[0],preload=False,verbose="ERROR")
     try:
         if raw.info["sfreq"]!=500 or abs(raw.n_times/500-meta["RecordingDuration"])>.01 or any(raw.ch_names.count(c)!=1 for c in d.CHANNELS):raise ValueError("Header mismatch")

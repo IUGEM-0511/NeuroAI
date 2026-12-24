@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.2.0 — 2026-12-24
+
+- State-specific robust EEG reference profiles, causal Mu/Beta trajectories, independent left/right temporal witnesses, and fixed shared/personal ablations.
+- Paired true rest replay, held cross-date instructed-rest/MI replay, new continuous-rest controls, and separate passive-video and alternating-rest state-transfer protocol. Explicit coverage, missing recordings and matched AUC comparisons.
+- Discrimination-first offline diagnostics; no new active command policy or temporal compensation. Preserve existing live runtime and SDK. Regression and package tests; private data/results remain private.
+
 ## 5.1.0 — 2026-12-24
 
 - Separate same-person eyes-open/eyes-closed references and paired rest+imagery training; causal Mu/Beta onset compatibility witness, independent per-module calibration and gated temporal recovery.
