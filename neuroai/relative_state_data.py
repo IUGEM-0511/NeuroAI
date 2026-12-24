@@ -122,8 +122,8 @@ def extract_gdf(p,s):
         if digest(local)!=check:raise ValueError("GDF member digest")
     return local,check
 
-def b2(p,s,prepare=False):
-    if p not in B2_COHORT or s not in range(1,6):raise ValueError("Frozen 2b cohort")
+def b2(p,s,prepare=False,*,allow_partial=False):
+    if p not in (tuple(range(1,10)) if allow_partial else B2_COHORT) or s not in range(1,6):raise ValueError("Frozen 2b cohort")
     man=manifest(B2ROOT,B2URL);src=man[f"sourcedata/B{p:02d}{'T' if s<=3 else 'E'}.mat"]
     ident=dict(schema=SCHEMA,mat=src["checksum"],gdf_archive=GDF_SHA,member=f"B{p:02d}{s:02d}{'T' if s<=3 else 'E'}.gdf")
     def build():
@@ -142,7 +142,8 @@ def b2(p,s,prepare=False):
             if s<=3 and not np.array_equal(labels,np.array([int(k)-768 for k,_,_ in cue])):raise ValueError("2b label disagrees with source")
             if s>=3 and len(mi)!=len(trials):raise ValueError("2b imagery event")
             rest=[(k,a,l) for k,a,l in events if k in ("276","277","1081","1079","1078","1077")]
-            if [k for k,_,_ in rest[:2]]!=["276","277"] or len(rest)!=6 or set(k for k,_,_ in rest[2:])!={"1081","1079","1078","1077"}:raise ValueError("Missing actual rest events")
+            if [k for k,_,_ in rest[:2]]!=["276","277"] or len(rest)!=6 or set(k for k,_,_ in rest[2:])!={"1081","1079","1078","1077"}:
+                if not allow_partial or rest:raise ValueError("Missing or incomplete actual rest events")
             sig=raw.get_data()*1e6
             bounds=[]
             for j,(k,a,l) in enumerate(rest):
@@ -150,6 +151,7 @@ def b2(p,s,prepare=False):
             bounds.append((trials[0][0],trials[-1][0]+trials[-1][1],3))
             result={"date_ordinal":np.asarray(date.date().toordinal()),"artifact_trials":np.asarray(b.artifacts,int)}
             for j,(lo,hi,state) in enumerate(bounds):
+                if state==3:j=6
                 tick=np.arange(int(np.ceil(lo*4/250)),int(np.floor((hi-250)*4/250))+1);starts=np.rint(tick*250/4).astype(int)
                 q=(starts>=lo)&(starts+250<=hi);tick=tick[q];starts=starts[q]
                 power=native_power(sig[:3],250,starts);a=feature_arrays(power,eye_features(sig[3:],250,starts))
@@ -171,14 +173,17 @@ def b2(p,s,prepare=False):
     a=cache(B2ROOT,f"b2-{p}-{s}",ident,build,prepare)
     rows=[]
     for j in range(7):
+        if f"{j}_tick" not in a:
+            if allow_partial:continue
+            raise ValueError("Missing rest cache")
         r={k.split("_",1)[1]:v for k,v in a.items() if k.startswith(f"{j}_")}
         r.update(person=f"b2-{p}",domain="bnci2b",run=j,date=int(a["date_ordinal"]),session=s,
                  state=rel.STATES[j] if j<2 else "unknown" if j<6 else "task")
         rows.append(r)
     return rows
 
-def cog(p,s,task,prepare=False):
-    if p not in COG_COHORT or s not in (1,2,3) or task not in TASKS:raise ValueError("Frozen cognition cohort")
+def cog(p,s,task,prepare=False,*,cohort=COG_COHORT):
+    if p not in cohort or s not in (1,2,3) or task not in TASKS:raise ValueError("Frozen cognition cohort")
     man=manifest(CROOT,CURL);stem=f"sub-{p}/ses-session{s}/eeg/sub-{p}_ses-session{s}_task-{task}"
     src=[man[stem+ext] for ext in ("_eeg.vhdr","_eeg.vmrk","_eeg.eeg")]
     ident=dict(schema=SCHEMA,source=[r["checksum"] for r in src],task=task,montage=list(cd.POST))

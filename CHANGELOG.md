@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.6.0 — 2026-12-24
+
+- Personal historical-only EOG ridge correction with causal window-local filtering, bounded subtraction energy and explicit missing-EOG fallback.
+- Matched six-arm absolute/relative sensorimotor rhythm comparison; strict original-veto-prefix recovery, independent historical risk hold, final cross-date replay.
+- Additional BNCI 2b participants with missing-rest sessions explicitly diagnostic-only; unseen cognitive test-retest participants and conservative absolute/relative route intersection.
+- Offline research only; no live decoder, SDK, command policy or temporal compensation changes.
+
 ## 5.5.0 — 2026-12-24
 
 - Relative EEG band-shape features, historical multi-session stability weights and minimax held-session confidence calibration.
