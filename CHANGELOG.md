@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.9.0 — 2026-12-24
+
+- Independent eye-condition confidence, fit/tune/confirm calibration adequacy with raw fallback, and electrode-specific gains learned from held historical transfer benefit and rest penalty.
+- Orthogonal tapered-spectral nuisance subspace projection with measured CAR/local-Laplacian Mu/Beta and energy caps; separate unprotected learned-gain ablation.
+- Matched cross-date BNCI 2a replay, chronological small-fit-budget experiment, pinned Kobler calibration/evaluation recordings, and independent optical ZuCo blink annotation diagnostic.
+- Research only: no runtime, SDK or operational command-policy change.
+
 ## 5.8.0 — 2026-12-24
 
 - Electrode-specific ocular transfer validation, anatomical attenuation and CAR/local-Laplacian spectral budgets.
