@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.2.0 — 2026-12-26
+
+- Earlier-date low-ocular-load individual Mu/Beta covariance protection and independent left/right spatial stability checks; subtraction-only, never synthetic brain activity.
+- Group-based 8/16/32/64 calibration sufficiency ladder, independently confirmed transfer benefit and quiet-cost control; competitive EOG type confidence with per-competing-class trial error evidence.
+- Frozen natural optical-overlap and separately constructed measured-additive waveform experiments, same decoder and paired historical risk gate. Research only; operational policy unchanged.
+
 ## 6.1.0 — 2026-12-26
 
 - Optical-instrumented personal spatial-temporal ocular templates, physical EOG-only ablation, per-electrode lag and gain confirmation with shifted-placebo and quiet controls.
