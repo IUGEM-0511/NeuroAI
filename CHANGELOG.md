@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.1.0 — 2026-12-26
+
+- Optical-instrumented personal spatial-temporal ocular templates, physical EOG-only ablation, per-electrode lag and gain confirmation with shifted-placebo and quiet controls.
+- Pinned independent orbital-electrode and EyeLink data diagnostics plus event-centered cross-date Eye-BCI and BNCI physical-EOG motor studies.
+- Controlled additive overlap replay, classwise paired historical risk gates and raw fallback; no runtime or device-policy promotion.
+
 ## 6.0.0 — 2026-12-26
 
 - Independent blink/horizontal/vertical confidence and electrode-wise transfer experts with matched raw, fixed and generic ablations.

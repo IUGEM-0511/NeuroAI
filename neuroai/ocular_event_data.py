@@ -43,7 +43,7 @@ def temporal_audit(x,e,fs,events):
         if not v:results[ev.CLASSES[k]]=dict(events=0);continue
         m=np.median(v,axis=0);results[ev.CLASSES[k]]=dict(events=len(v),bins_ms=np.rint((starts+.025)*1000).astype(int).tolist(),heo=m[0].tolist(),frontal=m[1:3].mean(0).tolist(),motor_local=m[3:].mean(0).tolist(),heo_peak_bin_ms=int(round((starts[np.argmax(m[0])]+.025)*1000)))
     return results
-def optical(s,paths,ts,fs,n):
+def optical(s,paths,ts,fs,n,with_gaze=False):
     import pandas as pd
     anchor=s[s.RecordingTimestamp.notna()];ai=anchor.index.to_numpy()
     if not np.isin(ai,ts).all() or len(ai)<16:raise ValueError("Synchronization anchors not mapped to imagery sample indices")
@@ -66,7 +66,7 @@ def optical(s,paths,ts,fs,n):
     events=ev.extract(time,g,v,sac,lost);lo,hi=meta["support"]
     events=[w for w in events if w.start>=lo+.08 and w.end<=hi-.08 and w.end<n/fs]
     peaks=np.flatnonzero(s.Blinks.to_numpy()[:n]==1)/fs;peaks=peaks[(peaks>=lo)&(peaks<=hi)]
-    return time,v,events,peaks,meta
+    return (time,v,events,peaks,meta,g) if with_gaze else (time,v,events,peaks,meta)
 
 def record(person,day,prepare=False):
     import mne,pandas as pd
