@@ -1,5 +1,12 @@
 # Changelog
 
+## 6.0.0 — 2026-12-26
+
+- Independent blink/horizontal/vertical confidence and electrode-wise transfer experts with matched raw, fixed and generic ablations.
+- Native Eye-BCI physical HEO, Tobii event proxies and held-anchor time alignment; independent cue-based EOG and EyeLink event diagnostics.
+- Strict historical fit/tune/check, type-specific event masks, per-class paired risk checks, and raw fallback when joint evidence is inadequate.
+- Offline research only; no operational command-policy or SDK behavior change.
+
 ## 5.9.0 — 2026-12-24
 
 - Independent eye-condition confidence, fit/tune/confirm calibration adequacy with raw fallback, and electrode-specific gains learned from held historical transfer benefit and rest penalty.

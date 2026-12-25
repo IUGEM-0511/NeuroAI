@@ -5,3 +5,5 @@ scikit-learn==1.8.0
 mne==1.13.2
 matplotlib==3.10.8
 joblib==1.5.3
+pandas==2.2.3
+h5py==3.16.0

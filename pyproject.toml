@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "neuroai-research"
-version = "5.9.0"
+version = "6.0.0"
 description = "Local-first EEG motor-imagery research framework and virtual command laboratory"
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
@@ -18,7 +18,7 @@ classifiers = ["Development Status :: 4 - Beta", "Programming Language :: Python
 [project.optional-dependencies]
 neural = ["torch>=2.8,<3"]
 lsl = ["pylsl>=1.20,<2"]
-benchmark = ["mne>=1.10,<2", "joblib>=1.4,<2"]
+benchmark = ["mne>=1.10,<2", "joblib>=1.4,<2", "pandas>=2.2,<3", "h5py>=3.10,<4"]
 
 [project.scripts]
 neuroai-research = "neuroai.cli:main"
