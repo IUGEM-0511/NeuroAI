@@ -1,2 +1,2 @@
 """NeuroAI: a transparent, offline motor-imagery EEG research starter."""
-__version__ = "6.2.0"
+__version__ = "6.3.0"

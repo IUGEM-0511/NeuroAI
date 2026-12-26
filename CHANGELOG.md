@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.3.0 — 2026-12-26
+
+- Group-level active EOG morphology coverage and equal-budget chronological comparator; actual calibration experts fit on selected historical groups.
+- Same-person/task/phase, distinct-trial matched reference learning; historical cross-date (or within-date run) covariance consensus and independent vertical-map specificity diagnostic.
+- Separate ocular and motor-route history, conditional raw-abstention rescue, independent paired risk confirmation, frozen later-date evaluation. Offline research only; no operational policy promotion.
+
 ## 6.2.0 — 2026-12-26
 
 - Earlier-date low-ocular-load individual Mu/Beta covariance protection and independent left/right spatial stability checks; subtraction-only, never synthetic brain activity.
