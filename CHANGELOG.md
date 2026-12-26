@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.5.0 — 2026-12-26
+
+- Matched 6–8 Hz direct attenuation, ablation, denominator isolation and fit-only evidence weighting; exact low-band classifier contribution audit.
+- Real SSVEP and P300 cognitive negative training; separate spatial cognitive gate, low-frequency stability evidence and paired no-new-risk routing. Independent numerical source-person blocks and external EEGMMIDB challenge.
+- Exploratory non-dilution loss and dual-view veto follow-up; descriptive participant-block uncertainty and private source-feature checkpoints. Offline research only, no operational policy change.
+
 ## 6.4.0 — 2026-12-26
 
 - Diagnose type-specific source support, physical EOG rank, map specificity and repeated-history transfer; request missing experimental conditions.
