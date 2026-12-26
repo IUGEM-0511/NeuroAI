@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.4.0 — 2026-12-26
+
+- Diagnose type-specific source support, physical EOG rank, map specificity and repeated-history transfer; request missing experimental conditions.
+- Exact model log-odds attribution for added false/wrong commands; matched distance-versus-decision cross-tabulation.
+- Stable raw local Mu/Beta motion and direction witnesses with independent historical risk confirmation and conservative raw fallback; pinned independent SSVEP task challenge and randomized factorial study design. Offline research only.
+
 ## 6.3.0 — 2026-12-26
 
 - Group-level active EOG morphology coverage and equal-budget chronological comparator; actual calibration experts fit on selected historical groups.
