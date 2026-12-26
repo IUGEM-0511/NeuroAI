@@ -90,7 +90,7 @@ def from_raw(raw,starts,y,kind,trial,phase,person,session,domain):
     z["valid"]=np.isfinite(z["motor"]).all(1)&np.isfinite(z["local"]).all(1)&np.isfinite(z["topo"]).all(1)
     return z
 
-def motor(person,day,prepare=False):
+def motor(person,day,prepare=False,extractor=None):
     import mne
     m=eye.manifest(prepare)
     prefix=f"sourcedata/S{person:02d}/Sess{day:02d}/"
@@ -115,11 +115,11 @@ def motor(person,day,prepare=False):
                 if st<0 or st+fs>min(last,n) or (ph==4 and rest<1):continue
                 starts.append(st);tr.append(j);phase.append(ph);y.append(0 if ph<0 or ph>=4 else c)
                 kind.append("fixation" if ph<0 else "rest" if ph>=4 else "hand")
-        z=from_raw(raw,np.array(starts),y,kind,tr,phase,person,day,"mi")
+        z=(from_raw if extractor is None else extractor)(raw,np.array(starts),y,kind,tr,phase,person,day,"mi")
         return z,dict(dataset=eye.DS,version=eye.VER,person=person,day=day,date=raw.info["meas_date"].date().isoformat(),source={bdf:m[bdf]["checksum"],ann:m[ann]["checksum"]},events=len(ts))
     finally:raw.close()
 
-def cognitive(task,person,session,root=ROOT,prepare=False):
+def cognitive(task,person,session,root=ROOT,prepare=False,extractor=None):
     import mne,pandas as pd
     root=Path(root);ds,ver=SOURCES[task];m=manifest(task,root,prepare)
     stem=f"sub-{person}/ses-{session}/eeg/sub-{person}_ses-{session}_task-{task}_run-0"
@@ -135,14 +135,14 @@ def cognitive(task,person,session,root=ROOT,prepare=False):
         # BDF and event table must agree on the complete recorded event list.
         if not np.array_equal(np.rint(raw.annotations.onset*fs).astype(int),ev["sample"].to_numpy()):raise ValueError("BDF/event onset mismatch")
         starts,tr,phase=events_windows(ev.onset,ev.duration,task,raw.n_times,fs)
-        z=from_raw(raw,starts,np.zeros(len(starts),int),np.full(len(starts),task),tr,phase,person,session,task)
+        z=(from_raw if extractor is None else extractor)(raw,starts,np.zeros(len(starts),int),np.full(len(starts),task),tr,phase,person,session,task)
         return z,dict(dataset=ds,version=ver,person=person,session=session,events=len(ev),
             event_counts={str(k):int((ev.value==k).sum()) for k in expected},source={s:m[stem+s]["checksum"] for s in suff})
     finally:raw.close()
 
 EXT_DS="on004362";EXT_VER="v2.0.0"
 EXT_PEOPLE=(103,104,107);EXT_RUNS=(1,2,4,6,8,10,12,14)
-def external(person,run,root=Path("data/cognitive_v65"),prepare=False):
+def external(person,run,root=Path("data/cognitive_v65"),prepare=False,extractor=None):
     """Independent EEGMMIDB device and study. Rest, left/right MI and
     both-fists/feet MI as non-target tasks; no physical EOG channel."""
     import mne,pandas as pd
@@ -184,6 +184,6 @@ def external(person,run,root=Path("data/cognitive_v65"),prepare=False):
             for ph in range(min((end-int(st))//fs,4) if code else (end-int(st))//fs):
                 starts.append(int(st)+ph*fs);y.append(label);kind.append(name);tr.append(i);phase.append(ph)
         if not starts or np.any(np.diff(starts)<fs):raise ValueError("external window order")
-        z=from_raw(raw,np.array(starts),y,kind,tr,phase,person,run,"external")
+        z=(from_raw if extractor is None else extractor)(raw,np.array(starts),y,kind,tr,phase,person,run,"external")
         return z,dict(dataset=EXT_DS,version=EXT_VER,person=person,run=run,events=len(ev),source={s:manifest[stem+s]["checksum"] for s in suf})
     finally:raw.close()

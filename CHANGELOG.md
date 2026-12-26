@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.6.0 — 2026-12-26
+
+- Independently screened physical central, lateral and cognitive module features with trained smaller-montage alternatives; missing evidence remains abstention.
+- Nested 5/10/20 whole-trial direction-only spatial adaptation, fit-only nonzero 6–8 Hz weighting, all-window and complete-trial risk accounting.
+- Frozen EEGMMIDB participant-held and native later-date evaluation; separate independent witness-threshold diagnostic on additional held participants. No risk-qualified policy promotion; offline research only.
+
 ## 6.5.0 — 2026-12-26
 
 - Matched 6–8 Hz direct attenuation, ablation, denominator isolation and fit-only evidence weighting; exact low-band classifier contribution audit.

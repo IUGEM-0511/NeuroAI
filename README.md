@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v6.6.0 — Module-level quality and few-shot direction transfer
+
+Independent physical-channel screens, trained smaller-montage alternatives, 5/10/20 whole-trial direction adaptation and nonzero 6–8 Hz weighting. Newly held EEGMMIDB participants and later-date native validation demonstrate additional quality eligibility but not safe command recovery. [Protocol, results and limitations](docs/v6.6.0-module-transfer.md).
+
 ## v5.9.0 — Ocular identifiability and few-shot spatial demixing
 
 Independent eye-condition confidence, disjoint transfer-fit/tune/confirmation, electrode-specific gain learning, and Hann-tapered Mu/Beta subspace protection. Historical few-shot adequacy and held BNCI motor-imagery comparisons retain raw/fixed/dynamic/protected/spatial ablations. Separate independent physical-EOG calibration and optical blink-label experiments; no live-policy promotion. [Protocol and limitations](docs/v5.9.0-identifiable-ocular.md).
