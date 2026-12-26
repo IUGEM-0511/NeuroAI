@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.7.0 — 2026-12-27
+
+- Causal rolling and preceding event-relative 6–30 Hz log-power changes (ERD/ERS-inspired) with strict measured reference quality; matched absolute and hybrid feature ablations.
+- Separately fitted central detection, lateral direction and cognitive rejection heads; nested whole-group 5/10/20-label adaptation, including a negative-only individualized cognitive reference.
+- Independently confirmed per-module selection, paired command risk gates and new held device/cognitive-task challenges. Offline research only; no operational policy change.
+
 ## 6.6.0 — 2026-12-26
 
 - Independently screened physical central, lateral and cognitive module features with trained smaller-montage alternatives; missing evidence remains abstention.

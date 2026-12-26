@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v6.7.0 — Cross-device relative rhythms and module-level personal calibration
+
+Matched absolute, causal rolling-reference, preceding event-reference and hybrid 6–30 Hz features. Separate motion/direction/cognition adaptation with whole-trial budgets and a negative-only personal cognitive reference; held EEGMMIDB and independent Dreyer motor imagery and SSVEP/P300 checks. [Protocol and limitations](docs/v6.7.0-rhythm-alignment.md).
+
 ## v6.6.0 — Module-level quality and few-shot direction transfer
 
 Independent physical-channel screens, trained smaller-montage alternatives, 5/10/20 whole-trial direction adaptation and nonzero 6–8 Hz weighting. Newly held EEGMMIDB participants and later-date native validation demonstrate additional quality eligibility but not safe command recovery. [Protocol, results and limitations](docs/v6.6.0-module-transfer.md).
