@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.8.0 — 2026-12-27
+
+- Robust individual reference plausibility and independent chronological whole-run feature selection; Mu/Beta signed stability and quality-conditioned source fallback.
+- Exact negative-only cognitive logit-shift analysis with one-sided clamp ablation; matched group-level comparisons and independent historical risk confirmation.
+- Expanded Dreyer and EEGMMIDB cohorts, new pinned Leeuwis2021 data and P300 challenge; real reference-pair instability audit. Missing physical channels remain unavailable. No operational command policy change.
+
 ## 6.7.0 — 2026-12-27
 
 - Causal rolling and preceding event-relative 6–30 Hz log-power changes (ERD/ERS-inspired) with strict measured reference quality; matched absolute and hybrid feature ablations.

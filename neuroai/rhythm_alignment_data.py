@@ -25,7 +25,7 @@ def reference_ends(starts,phase,fs,anchors=None):
     if a.shape!=starts.shape:raise ValueError("anchor shape")
     return {"rolling":starts,"event":np.minimum(starts,a)}
 
-def extract(raw,starts,y,kind,trial,phase,person,session,domain,anchors=None):
+def extract(raw,starts,y,kind,trial,phase,person,session,domain,anchors=None,reference_diagnostics=False):
     names={k.upper():k for k in raw.ch_names};want=[k for k in mt.CHANNELS if k.upper() in names]
     if not want:raise ValueError("no physical montage")
     fs=int(raw.info["sfreq"])
@@ -44,6 +44,7 @@ def extract(raw,starts,y,kind,trial,phase,person,session,domain,anchors=None):
         a=u[k][idx].copy();z["abs_"+k]=a
         for mode,ref in refs.items():
             b=np.full_like(a,np.nan);q=(ref>=0).all(1)
+            pair_diff=np.full_like(a,np.nan)
             if q.any():
                 ii=np.searchsorted(allstarts,ref[q]);v=u[k][ii]
                 # Strictly two measured/screened references; neither a failed
@@ -51,7 +52,10 @@ def extract(raw,starts,y,kind,trial,phase,person,session,domain,anchors=None):
                 valid=np.isfinite(v).all((1,2))&np.isfinite(a[q]).all(1)
                 bx=np.full_like(a[q],np.nan);bx[valid]=a[q][valid]-v[valid].mean(1)
                 b[q]=bx
+                # Two directly measured reference segments, not their mean.
+                pair_diff[q]=np.abs(v[:,0]-v[:,1])
             z[mode+"_"+k]=b
+            if reference_diagnostics:z["refdiff_"+mode+"_"+k]=pair_diff
         z["hybrid_"+k]=np.c_[a,z["rolling_"+k],z["event_"+k]]
     z.update(y=np.asarray(y,int),kind=np.asarray(kind),trial=np.asarray(trial,int),phase=np.asarray(phase,int),
         start=starts/fs,ref_rolling_end=ends["rolling"]/fs,ref_event_end=ends["event"]/fs,
@@ -59,7 +63,7 @@ def extract(raw,starts,y,kind,trial,phase,person,session,domain,anchors=None):
         record=np.full(n,f"{domain}-{person}-{session}"))
     return z
 
-def dreyer(person,run,root=DREYER_ROOT,prepare=False):
+def dreyer(person,run,root=DREYER_ROOT,prepare=False,extractor=extract):
     """Independent published g.USBAmp study; BIDS cue/physical annotations agree.
     Only three late 1-s MI windows after 1.25-s cue and two pre-cue fixation
     windows. Fixation is a nonmotor proxy, not continuous free cognition.
@@ -107,7 +111,7 @@ def dreyer(person,run,root=DREYER_ROOT,prepare=False):
                 if ph<0 and j and k<t[j-1]+5*fs:continue
                 st.append(k);yy.append(int(c) if ph>=0 else 0);kind.append("hand" if ph>=0 else "fixation")
                 trial.append(j);phase.append(ph);a.append(s)
-        z=extract(raw,st,yy,kind,trial,phase,person,run,"dreyer",anchors=a)
+        z=extractor(raw,st,yy,kind,trial,phase,person,run,"dreyer",anchors=a)
         return z,dict(dataset=DREYER_DS,version=DREYER_VER,person=person,run=run,events=len(ev),rate=fs,
                       source={s:manifest[stem+s]["checksum"] for s in suffixes})
     finally:raw.close()

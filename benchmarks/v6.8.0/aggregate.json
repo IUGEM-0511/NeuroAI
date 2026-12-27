@@ -1,0 +1,1149 @@
+{
+  "route": null,
+  "held": {
+    "dreyer": {
+      "windows": 3200,
+      "hand": 1920,
+      "negatives": 1280,
+      "group_auc": {
+        "abs": {
+          "groups": [
+            639,
+            639
+          ],
+          "common": 3184,
+          "baseline": 0.46879293497028074,
+          "auc": 0.5544706248270356,
+          "gain": 0.08567768985675484
+        },
+        "rolling": {
+          "groups": [
+            639,
+            639
+          ],
+          "common": 3184,
+          "baseline": 0.46879293497028074,
+          "auc": 0.5628586332811685,
+          "gain": 0.09406569831088774
+        },
+        "event": {
+          "groups": [
+            639,
+            639
+          ],
+          "common": 3184,
+          "baseline": 0.46879293497028074,
+          "auc": 0.5744818414923553,
+          "gain": 0.10568890652207452
+        },
+        "hybrid": {
+          "groups": [
+            639,
+            639
+          ],
+          "common": 3184,
+          "baseline": 0.46879293497028074,
+          "auc": 0.5734777295314226,
+          "gain": 0.10468479456114188
+        },
+        "selected": {
+          "groups": [
+            639,
+            639
+          ],
+          "common": 3184,
+          "baseline": 0.46879293497028074,
+          "auc": 0.5405551024806463,
+          "gain": 0.07176216751036557
+        }
+      },
+      "quality": {
+        "abs": 3179,
+        "rolling": 3059,
+        "event": 3031,
+        "hybrid": 2922
+      },
+      "cognitive": {
+        "negative": {
+          "fixation": {
+            "n": 1269,
+            "source": 431,
+            "personal": 451,
+            "clamped": 413
+          }
+        },
+        "hand": {
+          "n": 1910,
+          "source": 588,
+          "personal": 623,
+          "clamped": 571
+        }
+      },
+      "risk": {
+        "base": {
+          "windows": 3200,
+          "hand": [
+            960,
+            960
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "fixation": {
+              "n": 1280,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            320,
+            320
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 3200,
+          "hand": [
+            960,
+            960
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "fixation": {
+              "n": 1280,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            320,
+            320
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 0,
+        "lost_correct": 0,
+        "gained_correct": 0,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "illustrative_risk": {
+        "base": {
+          "windows": 3200,
+          "hand": [
+            960,
+            960
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "fixation": {
+              "n": 1280,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            320,
+            320
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 3200,
+          "hand": [
+            960,
+            960
+          ],
+          "correct": [
+            45,
+            20
+          ],
+          "wrong": [
+            11,
+            26
+          ],
+          "negatives": {
+            "fixation": {
+              "n": 1280,
+              "false": 68
+            }
+          },
+          "trial_n": [
+            320,
+            320
+          ],
+          "trial_correct": [
+            1,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            1
+          ]
+        },
+        "new_errors": 105,
+        "lost_correct": 0,
+        "gained_correct": 65,
+        "new_trial_errors": 1,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "excluded": {}
+    },
+    "external": {
+      "windows": 1440,
+      "hand": 240,
+      "negatives": 1200,
+      "group_auc": {
+        "abs": {
+          "groups": [
+            298,
+            60
+          ],
+          "common": 1333,
+          "baseline": 0.4537472035794184,
+          "auc": 0.5036353467561521,
+          "gain": 0.04988814317673368
+        },
+        "rolling": {
+          "groups": [
+            298,
+            60
+          ],
+          "common": 1333,
+          "baseline": 0.4537472035794184,
+          "auc": 0.421420581655481,
+          "gain": -0.03232662192393737
+        },
+        "event": {
+          "groups": [
+            298,
+            60
+          ],
+          "common": 1333,
+          "baseline": 0.4537472035794184,
+          "auc": 0.46269574944071584,
+          "gain": 0.008948545861297452
+        },
+        "hybrid": {
+          "groups": [
+            298,
+            60
+          ],
+          "common": 1333,
+          "baseline": 0.4537472035794184,
+          "auc": 0.4757270693512303,
+          "gain": 0.021979865771811935
+        },
+        "selected": {
+          "groups": [
+            298,
+            60
+          ],
+          "common": 1333,
+          "baseline": 0.4537472035794184,
+          "auc": 0.4587807606263982,
+          "gain": 0.005033557046979831
+        }
+      },
+      "quality": {
+        "abs": 1316,
+        "rolling": 1041,
+        "event": 1005,
+        "hybrid": 822
+      },
+      "cognitive": {
+        "negative": {
+          "both_hands": {
+            "n": 172,
+            "source": 131,
+            "personal": 116,
+            "clamped": 116
+          },
+          "feet": {
+            "n": 187,
+            "source": 155,
+            "personal": 144,
+            "clamped": 143
+          },
+          "rest": {
+            "n": 553,
+            "source": 450,
+            "personal": 404,
+            "clamped": 401
+          }
+        },
+        "hand": {
+          "n": 197,
+          "source": 154,
+          "personal": 140,
+          "clamped": 140
+        }
+      },
+      "risk": {
+        "base": {
+          "windows": 1440,
+          "hand": [
+            112,
+            128
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "both_hands": {
+              "n": 240,
+              "false": 0
+            },
+            "feet": {
+              "n": 240,
+              "false": 0
+            },
+            "rest": {
+              "n": 720,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            28,
+            32
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 1440,
+          "hand": [
+            112,
+            128
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "both_hands": {
+              "n": 240,
+              "false": 0
+            },
+            "feet": {
+              "n": 240,
+              "false": 0
+            },
+            "rest": {
+              "n": 720,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            28,
+            32
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 0,
+        "lost_correct": 0,
+        "gained_correct": 0,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "illustrative_risk": {
+        "base": {
+          "windows": 1440,
+          "hand": [
+            112,
+            128
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "both_hands": {
+              "n": 240,
+              "false": 0
+            },
+            "feet": {
+              "n": 240,
+              "false": 0
+            },
+            "rest": {
+              "n": 720,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            28,
+            32
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 1440,
+          "hand": [
+            112,
+            128
+          ],
+          "correct": [
+            7,
+            16
+          ],
+          "wrong": [
+            8,
+            9
+          ],
+          "negatives": {
+            "both_hands": {
+              "n": 240,
+              "false": 32
+            },
+            "feet": {
+              "n": 240,
+              "false": 34
+            },
+            "rest": {
+              "n": 720,
+              "false": 95
+            }
+          },
+          "trial_n": [
+            28,
+            32
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 178,
+        "lost_correct": 0,
+        "gained_correct": 23,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "excluded": {}
+    },
+    "leeuwis": {
+      "windows": 2880,
+      "hand": 1920,
+      "negatives": 960,
+      "group_auc": {
+        "abs": {
+          "groups": [
+            479,
+            480
+          ],
+          "common": 2878,
+          "baseline": 0.45489735560194844,
+          "auc": 0.4709986082115518,
+          "gain": 0.016101252609603378
+        },
+        "rolling": {
+          "groups": [
+            479,
+            480
+          ],
+          "common": 2878,
+          "baseline": 0.45489735560194844,
+          "auc": 0.6061282185107864,
+          "gain": 0.15123086290883792
+        },
+        "event": {
+          "groups": [
+            479,
+            480
+          ],
+          "common": 2878,
+          "baseline": 0.45489735560194844,
+          "auc": 0.5158359429366736,
+          "gain": 0.060938587334725125
+        },
+        "hybrid": {
+          "groups": [
+            479,
+            480
+          ],
+          "common": 2878,
+          "baseline": 0.45489735560194844,
+          "auc": 0.45879871259568544,
+          "gain": 0.003901356993737004
+        },
+        "selected": {
+          "groups": [
+            479,
+            480
+          ],
+          "common": 2878,
+          "baseline": 0.45489735560194844,
+          "auc": 0.4731384829505916,
+          "gain": 0.018241127348643138
+        }
+      },
+      "quality": {
+        "abs": 2877,
+        "rolling": 1871,
+        "event": 1879,
+        "hybrid": 1785
+      },
+      "cognitive": {
+        "negative": {
+          "precue": {
+            "n": 0,
+            "source": 0,
+            "personal": 0,
+            "clamped": 0
+          }
+        },
+        "hand": {
+          "n": 0,
+          "source": 0,
+          "personal": 0,
+          "clamped": 0
+        }
+      },
+      "risk": {
+        "base": {
+          "windows": 2880,
+          "hand": [
+            960,
+            960
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "precue": {
+              "n": 960,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            240,
+            240
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 2880,
+          "hand": [
+            960,
+            960
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "precue": {
+              "n": 960,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            240,
+            240
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 0,
+        "lost_correct": 0,
+        "gained_correct": 0,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "illustrative_risk": {
+        "base": {
+          "windows": 2880,
+          "hand": [
+            960,
+            960
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "precue": {
+              "n": 960,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            240,
+            240
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 2880,
+          "hand": [
+            960,
+            960
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "precue": {
+              "n": 960,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            240,
+            240
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 0,
+        "lost_correct": 0,
+        "gained_correct": 0,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "excluded": {}
+    },
+    "cognitive": {
+      "windows": 366,
+      "hand": 0,
+      "negatives": 366,
+      "group_auc": {
+        "abs": {
+          "groups": [
+            84,
+            0
+          ],
+          "common": 366,
+          "baseline": null,
+          "auc": null,
+          "gain": null
+        },
+        "rolling": {
+          "groups": [
+            84,
+            0
+          ],
+          "common": 366,
+          "baseline": null,
+          "auc": null,
+          "gain": null
+        },
+        "event": {
+          "groups": [
+            84,
+            0
+          ],
+          "common": 366,
+          "baseline": null,
+          "auc": null,
+          "gain": null
+        },
+        "hybrid": {
+          "groups": [
+            84,
+            0
+          ],
+          "common": 366,
+          "baseline": null,
+          "auc": null,
+          "gain": null
+        },
+        "selected": {
+          "groups": [
+            84,
+            0
+          ],
+          "common": 366,
+          "baseline": null,
+          "auc": null,
+          "gain": null
+        }
+      },
+      "quality": {
+        "abs": 0,
+        "rolling": 0,
+        "event": 0,
+        "hybrid": 0
+      },
+      "cognitive": {
+        "negative": {
+          "p300": {
+            "n": 366,
+            "source": 25,
+            "personal": 34,
+            "clamped": 23
+          }
+        },
+        "hand": {
+          "n": 0,
+          "source": 0,
+          "personal": 0,
+          "clamped": 0
+        }
+      },
+      "risk": {
+        "base": {
+          "windows": 366,
+          "hand": [
+            0,
+            0
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "p300": {
+              "n": 366,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            0,
+            0
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 366,
+          "hand": [
+            0,
+            0
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "p300": {
+              "n": 366,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            0,
+            0
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 0,
+        "lost_correct": 0,
+        "gained_correct": 0,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "illustrative_risk": {
+        "base": {
+          "windows": 366,
+          "hand": [
+            0,
+            0
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "p300": {
+              "n": 366,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            0,
+            0
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 366,
+          "hand": [
+            0,
+            0
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "p300": {
+              "n": 366,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            0,
+            0
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 0,
+        "lost_correct": 0,
+        "gained_correct": 0,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "excluded": {}
+    }
+  },
+  "availability_by_kind": {
+    "dreyer": {
+      "abs": {
+        "fixation": {
+          "n": 1280,
+          "available": 1271
+        },
+        "hand": {
+          "n": 1920,
+          "available": 1908
+        }
+      },
+      "rolling": {
+        "fixation": {
+          "n": 1280,
+          "available": 1203
+        },
+        "hand": {
+          "n": 1920,
+          "available": 1856
+        }
+      },
+      "event": {
+        "fixation": {
+          "n": 1280,
+          "available": 1203
+        },
+        "hand": {
+          "n": 1920,
+          "available": 1828
+        }
+      },
+      "hybrid": {
+        "fixation": {
+          "n": 1280,
+          "available": 1203
+        },
+        "hand": {
+          "n": 1920,
+          "available": 1719
+        }
+      }
+    },
+    "external": {
+      "abs": {
+        "both_hands": {
+          "n": 240,
+          "available": 221
+        },
+        "feet": {
+          "n": 240,
+          "available": 230
+        },
+        "hand": {
+          "n": 240,
+          "available": 231
+        },
+        "rest": {
+          "n": 720,
+          "available": 634
+        }
+      },
+      "rolling": {
+        "both_hands": {
+          "n": 240,
+          "available": 176
+        },
+        "feet": {
+          "n": 240,
+          "available": 190
+        },
+        "hand": {
+          "n": 240,
+          "available": 196
+        },
+        "rest": {
+          "n": 720,
+          "available": 479
+        }
+      },
+      "event": {
+        "both_hands": {
+          "n": 240,
+          "available": 167
+        },
+        "feet": {
+          "n": 240,
+          "available": 162
+        },
+        "hand": {
+          "n": 240,
+          "available": 184
+        },
+        "rest": {
+          "n": 720,
+          "available": 492
+        }
+      },
+      "hybrid": {
+        "both_hands": {
+          "n": 240,
+          "available": 134
+        },
+        "feet": {
+          "n": 240,
+          "available": 134
+        },
+        "hand": {
+          "n": 240,
+          "available": 158
+        },
+        "rest": {
+          "n": 720,
+          "available": 396
+        }
+      }
+    },
+    "leeuwis": {
+      "abs": {
+        "hand": {
+          "n": 1920,
+          "available": 1919
+        },
+        "precue": {
+          "n": 960,
+          "available": 958
+        }
+      },
+      "rolling": {
+        "hand": {
+          "n": 1920,
+          "available": 1871
+        },
+        "precue": {
+          "n": 960,
+          "available": 0
+        }
+      },
+      "event": {
+        "hand": {
+          "n": 1920,
+          "available": 1879
+        },
+        "precue": {
+          "n": 960,
+          "available": 0
+        }
+      },
+      "hybrid": {
+        "hand": {
+          "n": 1920,
+          "available": 1785
+        },
+        "precue": {
+          "n": 960,
+          "available": 0
+        }
+      }
+    },
+    "cognitive": {
+      "abs": {
+        "p300": {
+          "n": 366,
+          "available": 0
+        }
+      },
+      "rolling": {
+        "p300": {
+          "n": 366,
+          "available": 0
+        }
+      },
+      "event": {
+        "p300": {
+          "n": 366,
+          "available": 0
+        }
+      },
+      "hybrid": {
+        "p300": {
+          "n": 366,
+          "available": 0
+        }
+      }
+    }
+  },
+  "fit_windows": 5670,
+  "scope": "Offline descriptive, matched source comparator, no operational release. No raw EEG or individual-level results."
+}
