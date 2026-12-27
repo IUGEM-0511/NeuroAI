@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v6.9.0 — Same-phase reference and motor-specific evidence separation
+
+Metadata-only shortcut audit; paired same-task-phase AUROC, independent baseline stationarity/plausibility, two-class few-shot cognitive boundaries and frozen chronological selection. Original Scherer2015 multi-task EEG with distinct-date held subjects and EEGMMIDB active-task controls. Offline only. [Protocol, results and limitations](docs/v6.9.0-same-phase.md).
+
 ## v6.8.0 — Personal baseline reliability and cross-device evidence selection
 
 Robust earlier nonmotor baseline plausibility, whole-run personal absolute/relative feature selection, Mu/Beta stability checks and negative-only cognitive logit-shift diagnosis. Expanded Dreyer/EEGMMIDB and independent Leeuwis2021 device challenges. Offline research only; no operational command changes. [Protocol and results](docs/v6.8.0-baseline-reliability.md).

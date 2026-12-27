@@ -1,0 +1,1593 @@
+{
+  "version": "6.9.0",
+  "selected_route": null,
+  "leeuwis": {
+    "windows": 2880,
+    "phase_only_auc": 1.0,
+    "availability_only_auc": 0.9986979166666667,
+    "available_by_class": [
+      0,
+      1915
+    ],
+    "class_n": [
+      960,
+      1920
+    ],
+    "same_phase_metric": {
+      "common": 1920,
+      "strata": 0,
+      "people": 0,
+      "baseline": null,
+      "auc": null,
+      "gain": null
+    },
+    "note": "Retrospective v6.8 held-now-history; no phase with target and negative. Not a valid motor-vs-nonmotor same-phase experiment."
+  },
+  "source_fit_windows": 5670,
+  "phase_fit_windows": 2240,
+  "tune_proposal": {
+    "thresholds": [
+      0.65,
+      0.65,
+      0.65
+    ],
+    "new_errors": 0,
+    "gained_correct": 1,
+    "pass_risk": true
+  },
+  "history_confirmation": {
+    "base": {
+      "windows": 1280,
+      "hand": [
+        56,
+        224
+      ],
+      "correct": [
+        0,
+        0
+      ],
+      "wrong": [
+        0,
+        0
+      ],
+      "negatives": {
+        "both_hands": {
+          "n": 60,
+          "false": 0
+        },
+        "feet": {
+          "n": 220,
+          "false": 0
+        },
+        "navigation": {
+          "n": 160,
+          "false": 0
+        },
+        "rest": {
+          "n": 240,
+          "false": 0
+        },
+        "subtraction": {
+          "n": 160,
+          "false": 0
+        },
+        "word": {
+          "n": 160,
+          "false": 0
+        }
+      },
+      "trial_n": [
+        14,
+        56
+      ],
+      "trial_correct": [
+        0,
+        0
+      ],
+      "trial_wrong": [
+        0,
+        0
+      ]
+    },
+    "candidate": {
+      "windows": 1280,
+      "hand": [
+        56,
+        224
+      ],
+      "correct": [
+        0,
+        0
+      ],
+      "wrong": [
+        0,
+        0
+      ],
+      "negatives": {
+        "both_hands": {
+          "n": 60,
+          "false": 0
+        },
+        "feet": {
+          "n": 220,
+          "false": 0
+        },
+        "navigation": {
+          "n": 160,
+          "false": 0
+        },
+        "rest": {
+          "n": 240,
+          "false": 0
+        },
+        "subtraction": {
+          "n": 160,
+          "false": 0
+        },
+        "word": {
+          "n": 160,
+          "false": 0
+        }
+      },
+      "trial_n": [
+        14,
+        56
+      ],
+      "trial_correct": [
+        0,
+        0
+      ],
+      "trial_wrong": [
+        0,
+        0
+      ]
+    },
+    "new_errors": 0,
+    "lost_correct": 0,
+    "gained_correct": 0,
+    "new_trial_errors": 0,
+    "lost_correct_trials": 0,
+    "pass_risk": false
+  },
+  "held": {
+    "scherer": {
+      "windows": 2300,
+      "active_windows": 2300,
+      "kinds": {
+        "feet": 460,
+        "hand": 460,
+        "navigation": 460,
+        "subtraction": 460,
+        "word": 460
+      },
+      "motor": {
+        "motor_abs_global": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.49183062287414964,
+          "auc": 0.49690529336734696,
+          "gain": 0.00507467049319732
+        },
+        "motor_abs_personal": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.49183062287414964,
+          "auc": 0.4910206738945578,
+          "gain": -0.0008099489795918569
+        },
+        "motor_event_global": {
+          "common": 2136,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.483006638505493,
+          "auc": 0.4792170296019165,
+          "gain": -0.003789608903576547
+        },
+        "motor_event_personal": {
+          "common": 2136,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.483006638505493,
+          "auc": 0.5009796190067051,
+          "gain": 0.017972980501212044
+        },
+        "motor_rolling_global": {
+          "common": 2167,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.48862871651600276,
+          "auc": 0.5105914667082608,
+          "gain": 0.021962750192258074
+        },
+        "motor_rolling_personal": {
+          "common": 2167,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.48862871651600276,
+          "auc": 0.5267004962240919,
+          "gain": 0.038071779708089115
+        },
+        "motor_focal_global": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.49183062287414964,
+          "auc": 0.4858607036564626,
+          "gain": -0.005969919217687025
+        },
+        "motor_focal_personal": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.49183062287414964,
+          "auc": 0.48198767006802723,
+          "gain": -0.009842952806122407
+        },
+        "motor_selected": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.49183062287414964,
+          "auc": 0.49183062287414964,
+          "gain": 0.0
+        }
+      },
+      "cognitive": {
+        "cognitive_negative_only": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.5265423044217686,
+          "auc": 0.5265423044217686,
+          "gain": 0.0
+        },
+        "cognitive_clamp": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.5265423044217686,
+          "auc": 0.5265423044217686,
+          "gain": 0.0
+        },
+        "cognitive_abs_global": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.5265423044217686,
+          "auc": 0.5404347363945577,
+          "gain": 0.01389243197278911
+        },
+        "cognitive_abs_personal": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.5265423044217686,
+          "auc": 0.5392591411564626,
+          "gain": 0.012716836734693926
+        },
+        "cognitive_focal_global": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.5265423044217686,
+          "auc": 0.5092564838435374,
+          "gain": -0.017285820578231248
+        },
+        "cognitive_focal_personal": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.5265423044217686,
+          "auc": 0.5200948660714286,
+          "gain": -0.006447438350340007
+        },
+        "cognitive_selected": {
+          "common": 2300,
+          "strata": 12,
+          "people": 3,
+          "baseline": 0.5265423044217686,
+          "auc": 0.5265423044217686,
+          "gain": 0.0
+        }
+      },
+      "cognitive_support": {
+        "cognitive_negative_only": {
+          "feet": {
+            "common": 460,
+            "source": 167,
+            "candidate": 157,
+            "added": 5,
+            "lost": 15
+          },
+          "hand": {
+            "common": 460,
+            "source": 148,
+            "candidate": 147,
+            "added": 6,
+            "lost": 7
+          },
+          "navigation": {
+            "common": 460,
+            "source": 142,
+            "candidate": 138,
+            "added": 5,
+            "lost": 9
+          },
+          "subtraction": {
+            "common": 460,
+            "source": 99,
+            "candidate": 96,
+            "added": 2,
+            "lost": 5
+          },
+          "word": {
+            "common": 460,
+            "source": 109,
+            "candidate": 102,
+            "added": 6,
+            "lost": 13
+          }
+        },
+        "cognitive_clamp": {
+          "feet": {
+            "common": 460,
+            "source": 167,
+            "candidate": 152,
+            "added": 0,
+            "lost": 15
+          },
+          "hand": {
+            "common": 460,
+            "source": 148,
+            "candidate": 141,
+            "added": 0,
+            "lost": 7
+          },
+          "navigation": {
+            "common": 460,
+            "source": 142,
+            "candidate": 133,
+            "added": 0,
+            "lost": 9
+          },
+          "subtraction": {
+            "common": 460,
+            "source": 99,
+            "candidate": 94,
+            "added": 0,
+            "lost": 5
+          },
+          "word": {
+            "common": 460,
+            "source": 109,
+            "candidate": 96,
+            "added": 0,
+            "lost": 13
+          }
+        },
+        "cognitive_abs_global": {
+          "feet": {
+            "common": 460,
+            "source": 167,
+            "candidate": 110,
+            "added": 55,
+            "lost": 112
+          },
+          "hand": {
+            "common": 460,
+            "source": 148,
+            "candidate": 130,
+            "added": 78,
+            "lost": 96
+          },
+          "navigation": {
+            "common": 460,
+            "source": 142,
+            "candidate": 114,
+            "added": 63,
+            "lost": 91
+          },
+          "subtraction": {
+            "common": 460,
+            "source": 99,
+            "candidate": 92,
+            "added": 65,
+            "lost": 72
+          },
+          "word": {
+            "common": 460,
+            "source": 109,
+            "candidate": 94,
+            "added": 56,
+            "lost": 71
+          }
+        },
+        "cognitive_abs_personal": {
+          "feet": {
+            "common": 460,
+            "source": 167,
+            "candidate": 197,
+            "added": 108,
+            "lost": 78
+          },
+          "hand": {
+            "common": 460,
+            "source": 148,
+            "candidate": 199,
+            "added": 113,
+            "lost": 62
+          },
+          "navigation": {
+            "common": 460,
+            "source": 142,
+            "candidate": 177,
+            "added": 99,
+            "lost": 64
+          },
+          "subtraction": {
+            "common": 460,
+            "source": 99,
+            "candidate": 152,
+            "added": 97,
+            "lost": 44
+          },
+          "word": {
+            "common": 460,
+            "source": 109,
+            "candidate": 166,
+            "added": 116,
+            "lost": 59
+          }
+        },
+        "cognitive_focal_global": {
+          "feet": {
+            "common": 460,
+            "source": 167,
+            "candidate": 140,
+            "added": 82,
+            "lost": 109
+          },
+          "hand": {
+            "common": 460,
+            "source": 148,
+            "candidate": 142,
+            "added": 87,
+            "lost": 93
+          },
+          "navigation": {
+            "common": 460,
+            "source": 142,
+            "candidate": 138,
+            "added": 89,
+            "lost": 93
+          },
+          "subtraction": {
+            "common": 460,
+            "source": 99,
+            "candidate": 143,
+            "added": 103,
+            "lost": 59
+          },
+          "word": {
+            "common": 460,
+            "source": 109,
+            "candidate": 124,
+            "added": 86,
+            "lost": 71
+          }
+        },
+        "cognitive_focal_personal": {
+          "feet": {
+            "common": 460,
+            "source": 167,
+            "candidate": 180,
+            "added": 100,
+            "lost": 87
+          },
+          "hand": {
+            "common": 460,
+            "source": 148,
+            "candidate": 198,
+            "added": 118,
+            "lost": 68
+          },
+          "navigation": {
+            "common": 460,
+            "source": 142,
+            "candidate": 163,
+            "added": 92,
+            "lost": 71
+          },
+          "subtraction": {
+            "common": 460,
+            "source": 99,
+            "candidate": 163,
+            "added": 104,
+            "lost": 40
+          },
+          "word": {
+            "common": 460,
+            "source": 109,
+            "candidate": 159,
+            "added": 109,
+            "lost": 59
+          }
+        },
+        "cognitive_selected": {
+          "feet": {
+            "common": 460,
+            "source": 167,
+            "candidate": 167,
+            "added": 0,
+            "lost": 0
+          },
+          "hand": {
+            "common": 460,
+            "source": 148,
+            "candidate": 148,
+            "added": 0,
+            "lost": 0
+          },
+          "navigation": {
+            "common": 460,
+            "source": 142,
+            "candidate": 142,
+            "added": 0,
+            "lost": 0
+          },
+          "subtraction": {
+            "common": 460,
+            "source": 99,
+            "candidate": 99,
+            "added": 0,
+            "lost": 0
+          },
+          "word": {
+            "common": 460,
+            "source": 109,
+            "candidate": 109,
+            "added": 0,
+            "lost": 0
+          }
+        }
+      },
+      "risk": {
+        "base": {
+          "windows": 2300,
+          "hand": [
+            0,
+            460
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "feet": {
+              "n": 460,
+              "false": 0
+            },
+            "navigation": {
+              "n": 460,
+              "false": 0
+            },
+            "subtraction": {
+              "n": 460,
+              "false": 0
+            },
+            "word": {
+              "n": 460,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            0,
+            115
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 2300,
+          "hand": [
+            0,
+            460
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "feet": {
+              "n": 460,
+              "false": 0
+            },
+            "navigation": {
+              "n": 460,
+              "false": 0
+            },
+            "subtraction": {
+              "n": 460,
+              "false": 0
+            },
+            "word": {
+              "n": 460,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            0,
+            115
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 0,
+        "lost_correct": 0,
+        "gained_correct": 0,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "illustrative_risk": {
+        "base": {
+          "windows": 2300,
+          "hand": [
+            0,
+            460
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "feet": {
+              "n": 460,
+              "false": 0
+            },
+            "navigation": {
+              "n": 460,
+              "false": 0
+            },
+            "subtraction": {
+              "n": 460,
+              "false": 0
+            },
+            "word": {
+              "n": 460,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            0,
+            115
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 2300,
+          "hand": [
+            0,
+            460
+          ],
+          "correct": [
+            0,
+            15
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "feet": {
+              "n": 460,
+              "false": 13
+            },
+            "navigation": {
+              "n": 460,
+              "false": 15
+            },
+            "subtraction": {
+              "n": 460,
+              "false": 10
+            },
+            "word": {
+              "n": 460,
+              "false": 8
+            }
+          },
+          "trial_n": [
+            0,
+            115
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 46,
+        "lost_correct": 0,
+        "gained_correct": 15,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "exclusions_n": 0,
+      "evaluated_people": 3,
+      "selection_counts": {
+        "motor": {
+          "source": 3
+        },
+        "cognitive": {
+          "source": 3
+        }
+      },
+      "reference_audit": {
+        "event": {
+          "measured": {
+            "n": [
+              1840,
+              460
+            ],
+            "available": [
+              1840,
+              460
+            ]
+          },
+          "plausible": {
+            "n": [
+              1840,
+              460
+            ],
+            "available": [
+              1764,
+              432
+            ]
+          },
+          "stationary": {
+            "n": [
+              1840,
+              460
+            ],
+            "available": [
+              1768,
+              448
+            ]
+          },
+          "joint": {
+            "n": [
+              1840,
+              460
+            ],
+            "available": [
+              1704,
+              432
+            ]
+          }
+        },
+        "rolling": {
+          "measured": {
+            "n": [
+              1840,
+              460
+            ],
+            "available": [
+              1840,
+              460
+            ]
+          },
+          "plausible": {
+            "n": [
+              1840,
+              460
+            ],
+            "available": [
+              1788,
+              436
+            ]
+          },
+          "stationary": {
+            "n": [
+              1840,
+              460
+            ],
+            "available": [
+              1781,
+              449
+            ]
+          },
+          "joint": {
+            "n": [
+              1840,
+              460
+            ],
+            "available": [
+              1740,
+              427
+            ]
+          }
+        }
+      },
+      "task_pair_diagnostic": {
+        "feet": {
+          "motor_selected": {
+            "common": 920,
+            "strata": 12,
+            "people": 3,
+            "baseline": 0.44377763605442183,
+            "auc": 0.44377763605442183,
+            "gain": 0.0
+          },
+          "motor_rolling_personal": {
+            "common": 867,
+            "strata": 12,
+            "people": 3,
+            "baseline": 0.43800142639702805,
+            "auc": 0.5266051841352701,
+            "gain": 0.08860375773824208
+          }
+        },
+        "word": {
+          "motor_selected": {
+            "common": 920,
+            "strata": 12,
+            "people": 3,
+            "baseline": 0.5115199829931972,
+            "auc": 0.5115199829931972,
+            "gain": 0.0
+          },
+          "motor_rolling_personal": {
+            "common": 857,
+            "strata": 12,
+            "people": 3,
+            "baseline": 0.508823219107431,
+            "auc": 0.5267688173887606,
+            "gain": 0.017945598281329578
+          }
+        },
+        "subtraction": {
+          "motor_selected": {
+            "common": 920,
+            "strata": 12,
+            "people": 3,
+            "baseline": 0.5084460034013606,
+            "auc": 0.5084460034013606,
+            "gain": 0.0
+          },
+          "motor_rolling_personal": {
+            "common": 863,
+            "strata": 12,
+            "people": 3,
+            "baseline": 0.506784983229526,
+            "auc": 0.5262487496540234,
+            "gain": 0.01946376642449732
+          }
+        },
+        "navigation": {
+          "motor_selected": {
+            "common": 920,
+            "strata": 12,
+            "people": 3,
+            "baseline": 0.5035788690476191,
+            "auc": 0.5035788690476191,
+            "gain": 0.0
+          },
+          "motor_rolling_personal": {
+            "common": 861,
+            "strata": 12,
+            "people": 3,
+            "baseline": 0.5019721019001522,
+            "auc": 0.5259246261877576,
+            "gain": 0.023952524287605415
+          }
+        }
+      }
+    },
+    "external": {
+      "windows": 720,
+      "active_windows": 360,
+      "kinds": {
+        "both_hands": 88,
+        "feet": 92,
+        "hand": 180,
+        "rest": 360
+      },
+      "motor": {
+        "motor_abs_global": {
+          "common": 261,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5273405067155067,
+          "auc": 0.492093253968254,
+          "gain": -0.03524725274725271
+        },
+        "motor_abs_personal": {
+          "common": 261,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5273405067155067,
+          "auc": 0.5447252747252747,
+          "gain": 0.01738476800976796
+        },
+        "motor_event_global": {
+          "common": 173,
+          "strata": 7,
+          "people": 2,
+          "baseline": 0.5263368397983783,
+          "auc": 0.43485097523559063,
+          "gain": -0.09148586456278768
+        },
+        "motor_event_personal": {
+          "common": 173,
+          "strata": 7,
+          "people": 2,
+          "baseline": 0.5263368397983783,
+          "auc": 0.5150367083059391,
+          "gain": -0.011300131492439247
+        },
+        "motor_rolling_global": {
+          "common": 187,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5185743571904287,
+          "auc": 0.4657762178297892,
+          "gain": -0.052798139360639484
+        },
+        "motor_rolling_personal": {
+          "common": 187,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5185743571904287,
+          "auc": 0.5351956228295514,
+          "gain": 0.016621265639122695
+        },
+        "motor_focal_global": {
+          "common": 261,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5273405067155067,
+          "auc": 0.4788011294261294,
+          "gain": -0.048539377289377295
+        },
+        "motor_focal_personal": {
+          "common": 261,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5273405067155067,
+          "auc": 0.5254097985347985,
+          "gain": -0.0019307081807081738
+        },
+        "motor_selected": {
+          "common": 261,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5273405067155067,
+          "auc": 0.5076900183150184,
+          "gain": -0.01965048840048833
+        }
+      },
+      "cognitive": {
+        "cognitive_negative_only": {
+          "common": 226,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5696015348288075,
+          "auc": 0.5696015348288075,
+          "gain": 0.0
+        },
+        "cognitive_clamp": {
+          "common": 226,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5696015348288075,
+          "auc": 0.5696015348288075,
+          "gain": 0.0
+        },
+        "cognitive_abs_global": {
+          "common": 226,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5929338842975207,
+          "auc": 0.5082435556867375,
+          "gain": -0.08469032861078318
+        },
+        "cognitive_abs_personal": {
+          "common": 226,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5929338842975207,
+          "auc": 0.5564861275088547,
+          "gain": -0.036447756788665964
+        },
+        "cognitive_focal_global": {
+          "common": 226,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5929338842975207,
+          "auc": 0.4876089630066902,
+          "gain": -0.10532492129083049
+        },
+        "cognitive_focal_personal": {
+          "common": 226,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5929338842975207,
+          "auc": 0.5443957431457431,
+          "gain": -0.04853814115177757
+        },
+        "cognitive_selected": {
+          "common": 226,
+          "strata": 8,
+          "people": 2,
+          "baseline": 0.5929338842975207,
+          "auc": 0.5929338842975207,
+          "gain": 0.0
+        }
+      },
+      "cognitive_support": {
+        "cognitive_negative_only": {
+          "both_hands": {
+            "common": 55,
+            "source": 23,
+            "candidate": 22,
+            "added": 2,
+            "lost": 3
+          },
+          "feet": {
+            "common": 58,
+            "source": 29,
+            "candidate": 31,
+            "added": 2,
+            "lost": 0
+          },
+          "hand": {
+            "common": 113,
+            "source": 57,
+            "candidate": 60,
+            "added": 7,
+            "lost": 4
+          },
+          "rest": {
+            "common": 183,
+            "source": 76,
+            "candidate": 81,
+            "added": 8,
+            "lost": 3
+          }
+        },
+        "cognitive_clamp": {
+          "both_hands": {
+            "common": 55,
+            "source": 23,
+            "candidate": 20,
+            "added": 0,
+            "lost": 3
+          },
+          "feet": {
+            "common": 58,
+            "source": 29,
+            "candidate": 29,
+            "added": 0,
+            "lost": 0
+          },
+          "hand": {
+            "common": 113,
+            "source": 57,
+            "candidate": 53,
+            "added": 0,
+            "lost": 4
+          },
+          "rest": {
+            "common": 183,
+            "source": 76,
+            "candidate": 73,
+            "added": 0,
+            "lost": 3
+          }
+        },
+        "cognitive_abs_global": {
+          "both_hands": {
+            "common": 55,
+            "source": 21,
+            "candidate": 6,
+            "added": 0,
+            "lost": 15
+          },
+          "feet": {
+            "common": 58,
+            "source": 29,
+            "candidate": 15,
+            "added": 2,
+            "lost": 16
+          },
+          "hand": {
+            "common": 113,
+            "source": 56,
+            "candidate": 22,
+            "added": 2,
+            "lost": 36
+          },
+          "rest": {
+            "common": 183,
+            "source": 74,
+            "candidate": 32,
+            "added": 5,
+            "lost": 47
+          }
+        },
+        "cognitive_abs_personal": {
+          "both_hands": {
+            "common": 55,
+            "source": 21,
+            "candidate": 38,
+            "added": 29,
+            "lost": 12
+          },
+          "feet": {
+            "common": 58,
+            "source": 29,
+            "candidate": 30,
+            "added": 25,
+            "lost": 24
+          },
+          "hand": {
+            "common": 113,
+            "source": 56,
+            "candidate": 80,
+            "added": 52,
+            "lost": 28
+          },
+          "rest": {
+            "common": 183,
+            "source": 74,
+            "candidate": 137,
+            "added": 99,
+            "lost": 36
+          }
+        },
+        "cognitive_focal_global": {
+          "both_hands": {
+            "common": 55,
+            "source": 21,
+            "candidate": 10,
+            "added": 2,
+            "lost": 13
+          },
+          "feet": {
+            "common": 58,
+            "source": 29,
+            "candidate": 14,
+            "added": 3,
+            "lost": 18
+          },
+          "hand": {
+            "common": 113,
+            "source": 56,
+            "candidate": 21,
+            "added": 2,
+            "lost": 37
+          },
+          "rest": {
+            "common": 183,
+            "source": 74,
+            "candidate": 39,
+            "added": 16,
+            "lost": 51
+          }
+        },
+        "cognitive_focal_personal": {
+          "both_hands": {
+            "common": 55,
+            "source": 21,
+            "candidate": 44,
+            "added": 32,
+            "lost": 9
+          },
+          "feet": {
+            "common": 58,
+            "source": 29,
+            "candidate": 36,
+            "added": 27,
+            "lost": 20
+          },
+          "hand": {
+            "common": 113,
+            "source": 56,
+            "candidate": 81,
+            "added": 54,
+            "lost": 29
+          },
+          "rest": {
+            "common": 183,
+            "source": 74,
+            "candidate": 141,
+            "added": 103,
+            "lost": 36
+          }
+        },
+        "cognitive_selected": {
+          "both_hands": {
+            "common": 55,
+            "source": 21,
+            "candidate": 21,
+            "added": 0,
+            "lost": 0
+          },
+          "feet": {
+            "common": 58,
+            "source": 29,
+            "candidate": 29,
+            "added": 0,
+            "lost": 0
+          },
+          "hand": {
+            "common": 113,
+            "source": 56,
+            "candidate": 56,
+            "added": 0,
+            "lost": 0
+          },
+          "rest": {
+            "common": 183,
+            "source": 74,
+            "candidate": 74,
+            "added": 0,
+            "lost": 0
+          }
+        }
+      },
+      "risk": {
+        "base": {
+          "windows": 720,
+          "hand": [
+            92,
+            88
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "both_hands": {
+              "n": 88,
+              "false": 0
+            },
+            "feet": {
+              "n": 92,
+              "false": 0
+            },
+            "rest": {
+              "n": 360,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            23,
+            22
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 720,
+          "hand": [
+            92,
+            88
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "both_hands": {
+              "n": 88,
+              "false": 0
+            },
+            "feet": {
+              "n": 92,
+              "false": 0
+            },
+            "rest": {
+              "n": 360,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            23,
+            22
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 0,
+        "lost_correct": 0,
+        "gained_correct": 0,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "illustrative_risk": {
+        "base": {
+          "windows": 720,
+          "hand": [
+            92,
+            88
+          ],
+          "correct": [
+            0,
+            0
+          ],
+          "wrong": [
+            0,
+            0
+          ],
+          "negatives": {
+            "both_hands": {
+              "n": 88,
+              "false": 0
+            },
+            "feet": {
+              "n": 92,
+              "false": 0
+            },
+            "rest": {
+              "n": 360,
+              "false": 0
+            }
+          },
+          "trial_n": [
+            23,
+            22
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "candidate": {
+          "windows": 720,
+          "hand": [
+            92,
+            88
+          ],
+          "correct": [
+            2,
+            1
+          ],
+          "wrong": [
+            1,
+            2
+          ],
+          "negatives": {
+            "both_hands": {
+              "n": 88,
+              "false": 5
+            },
+            "feet": {
+              "n": 92,
+              "false": 8
+            },
+            "rest": {
+              "n": 360,
+              "false": 10
+            }
+          },
+          "trial_n": [
+            23,
+            22
+          ],
+          "trial_correct": [
+            0,
+            0
+          ],
+          "trial_wrong": [
+            0,
+            0
+          ]
+        },
+        "new_errors": 26,
+        "lost_correct": 0,
+        "gained_correct": 3,
+        "new_trial_errors": 0,
+        "lost_correct_trials": 0,
+        "pass_risk": false
+      },
+      "exclusions_n": 1,
+      "evaluated_people": 3,
+      "selection_counts": {
+        "motor": {
+          "source": 2,
+          "focal_global": 1
+        },
+        "cognitive": {
+          "source": 3
+        }
+      },
+      "reference_audit": {
+        "event": {
+          "measured": {
+            "n": [
+              180,
+              180
+            ],
+            "available": [
+              101,
+              96
+            ]
+          },
+          "plausible": {
+            "n": [
+              180,
+              180
+            ],
+            "available": [
+              92,
+              88
+            ]
+          },
+          "stationary": {
+            "n": [
+              180,
+              180
+            ],
+            "available": [
+              92,
+              93
+            ]
+          },
+          "joint": {
+            "n": [
+              180,
+              180
+            ],
+            "available": [
+              88,
+              85
+            ]
+          }
+        },
+        "rolling": {
+          "measured": {
+            "n": [
+              180,
+              180
+            ],
+            "available": [
+              99,
+              99
+            ]
+          },
+          "plausible": {
+            "n": [
+              180,
+              180
+            ],
+            "available": [
+              97,
+              98
+            ]
+          },
+          "stationary": {
+            "n": [
+              180,
+              180
+            ],
+            "available": [
+              95,
+              95
+            ]
+          },
+          "joint": {
+            "n": [
+              180,
+              180
+            ],
+            "available": [
+              93,
+              94
+            ]
+          }
+        }
+      },
+      "task_pair_diagnostic": {
+        "feet": {
+          "motor_selected": {
+            "common": 196,
+            "strata": 8,
+            "people": 2,
+            "baseline": 0.5182005494505495,
+            "auc": 0.5017933455433455,
+            "gain": -0.01640720390720396
+          },
+          "motor_rolling_personal": {
+            "common": 139,
+            "strata": 5,
+            "people": 2,
+            "baseline": 0.4002812663526949,
+            "auc": 0.47262558869701726,
+            "gain": 0.07234432234432236
+          }
+        },
+        "both_hands": {
+          "motor_selected": {
+            "common": 190,
+            "strata": 7,
+            "people": 2,
+            "baseline": 0.5236263736263737,
+            "auc": 0.5297568172568172,
+            "gain": 0.006130443630443572
+          },
+          "motor_rolling_personal": {
+            "common": 142,
+            "strata": 5,
+            "people": 2,
+            "baseline": 0.5710660866910868,
+            "auc": 0.5897517660910518,
+            "gain": 0.018685679399965016
+          }
+        }
+      }
+    }
+  }
+}

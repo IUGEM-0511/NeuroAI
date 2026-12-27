@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.9.0 — 2026-12-27
+
+- Audited phase/reference-availability shortcuts; introduced within-person, within-phase whole-trial matched AUROC and class-balanced reference coverage.
+- Separated reference plausibility from measured temporal disagreement, with whole-person chronological feature selection and no per-window fallback mixing.
+- Verified original Scherer2015 two-date multi-task MAT recordings; compared dual-class personalized cognitive evidence versus negative-only offset and clamp. New active EEGMMIDB held subjects and independently confirmed risk gating. No operational command-policy change.
+
 ## 6.8.0 — 2026-12-27
 
 - Robust individual reference plausibility and independent chronological whole-run feature selection; Mu/Beta signed stability and quality-conditioned source fallback.
