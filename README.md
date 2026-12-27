@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v7.0.0 — Individual movement-specific spatiotemporal evidence and experimental controls
+
+Independent hand, left/right/feet and motor-vs-cognition heads; nine measured sensorimotor electrodes with local spatial derivations and causal Mu/Beta trajectory features. Whole-trial permutation, pre-reference, metadata and channel-mirror controls; expanded historical Scherer/BNCI/EEGMMIDB and predeclared new held Scherer/active EEGMMIDB. No hardware command promotion. [Protocol, results and limitations](docs/v7.0.0-physio-trajectory.md).
+
 ## v6.9.0 — Same-phase reference and motor-specific evidence separation
 
 Metadata-only shortcut audit; paired same-task-phase AUROC, independent baseline stationarity/plausibility, two-class few-shot cognitive boundaries and frozen chronological selection. Original Scherer2015 multi-task EEG with distinct-date held subjects and EEGMMIDB active-task controls. Offline only. [Protocol, results and limitations](docs/v6.9.0-same-phase.md).

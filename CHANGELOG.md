@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.0.0 — 2026-12-27
+
+- Independent left/right/feet, hand and motor-vs-ordinary-cognition heads; physical nine-channel sensorimotor map, local waveform derivations and causal trajectory features with reference and personal calibration guards.
+- Real randomized same-stage multi-effector BNCI and Scherer historical source expansion; new held Scherer dates and new EEGMMIDB active records. Metadata-only, reference-only, whole-active-trial permutation and artificial physical mirror diagnostic controls.
+- Historical tune/check lock, frozen linear parameter rehydration and strict paired risk audit; offline research only, no command policy promotion.
+
 ## 6.9.0 — 2026-12-27
 
 - Audited phase/reference-availability shortcuts; introduced within-person, within-phase whole-trial matched AUROC and class-balanced reference coverage.
