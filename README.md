@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v7.8.0 — Conditional evidence reliability and independent nonmotor counterevidence
+
+Frozen relative motor candidates; disjoint EEG-only score/support ranking and frontal/parietal counterevidence witness; independent cutoff selection with zero allowed newly motor-labelled negative calibration windows (no netting). Keep the original lightweight spatial personal calibration. New source-pinned cross-domain and cross-session challenges, whole-trial and participant-level validation, metadata/pre-reference/shuffle controls. Offline only; no operational threshold change. [Protocol and limitations](docs/v7.8.0-evidence-reliability.md).
+
 ## v7.7.0 — Relative neural support and motor/cognition alignment
 
 Independent absolute-vs-relative support diagnostics, bounded class-consistent early-trial calibration, multi-domain lightweight Mu/Beta spatial arm and positive-only anchor distance probe. New Forenzo, Triana and Brandl participants; motor-labelled false transitions audited without netting. No claim of device-causal separation and no new command policy; strict matched-stimulus evidence remains required. [Protocol and limitations](docs/v7.7.0-support-alignment.md).

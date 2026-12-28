@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.8.0 — 2026-12-28
+
+- Add candidate-conditioned EEG score/support ranking and separate frontal/parietal nonmotor counterevidence; retain frozen lightweight spatial head and earlier whole-trial personal adaptation.
+- Freeze independent threshold selection with strict zero newly motor-labelled negatives and report paired additive transitions, distinct trial counts and control diagnostics.
+- Validate additional independent source-pinned cohorts, including a new blocked cognitive/motor source; no identical-stimulus intervention or command promotion.
+
 ## 7.7.0 — 2026-12-28
 
 - Separate relative spectral/topographic support from motor evidence; compare common log-power offset invariance, empirical distance/probability support, and matched motor/coexistence projections.
