@@ -1,5 +1,12 @@
 # Changelog
 
+## 8.3.0 — 2026-12-28
+
+- Add source-pinned native-clock pre-button windows, single-use within-run target-delay matching and passive auditory control.
+- Compare independent central rhythms and slow contrast with peripheral, high-frequency/EOG, metadata and matched-label permutation control models.
+- Audit synchronized physical EMG burst eligibility and concurrent muscular-energy associations on a second source; distinguish proxy onset, instructed withholding and subjective authorization.
+- Preserve the previous operational route; fail closed without independent voluntary execute/cancel and confound controls.
+
 ## 8.2.0 — 2026-12-28
 
 - Add source-pinned cue, anticipation, target, retrospective movement onset, and instructed task stage evaluation.
