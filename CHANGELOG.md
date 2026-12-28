@@ -1,5 +1,12 @@
 # Changelog
 
+## 8.2.0 — 2026-12-28
+
+- Add source-pinned cue, anticipation, target, retrospective movement onset, and instructed task stage evaluation.
+- Test regularized spatial probes and nonmotor-conditioned residual across disjoint participant cohorts; compare negative controls and phase-specific false acceptance.
+- Audit historical Forenzo sham evidence, expand four-date Stieger cohort, preserve v8.1 shared prior and safety gate.
+- Never equate an imagined movement, preparatory state, task instruction or press annotation with explicit command authorization.
+
 ## 8.1.0 — 2026-12-28
 
 - Add paired pre/post increment, conditional nonmotor residual and context-stability weighted spatial evidence research heads.

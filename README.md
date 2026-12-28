@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v8.2.0 — Preparation, imagery and movement-execution evidence separation
+
+Event-grounded stage probes on separate held participants: identical warning cue with variable target delay and Go/No-Go/cue-only outcomes, self-paced movement-aligned epochs, and fixed-order rest/imagery/execution triplets. Preserve the v8.1 conditional residual and four-date monitoring as independent diagnostics, decompose Forenzo historical sham control, and fail closed without a verified intentional-command signal. [Protocol and limitations](docs/v8.2.0-intent-stages.md).
+
 ## v8.1.0 — Cross-date evidence failure and paired temporal deconfounding
 
 Compare pre-marker, post-marker, paired increment, nonmotor-conditioned residual, context-stable spatial evidence, nuisance and shuffled-label controls. Preserve v8.0 autonomous calibration as a comparator; new personalization requires two disjoint monitoring dates. Independent source-pinned participants, separate historical longitudinal replication, and strict no-promotion policy without randomized matched stimuli. [Protocol and limitations](docs/v8.1.0-temporal-deconfound.md).
