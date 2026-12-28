@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v7.7.0 — Relative neural support and motor/cognition alignment
+
+Independent absolute-vs-relative support diagnostics, bounded class-consistent early-trial calibration, multi-domain lightweight Mu/Beta spatial arm and positive-only anchor distance probe. New Forenzo, Triana and Brandl participants; motor-labelled false transitions audited without netting. No claim of device-causal separation and no new command policy; strict matched-stimulus evidence remains required. [Protocol and limitations](docs/v7.7.0-support-alignment.md).
+
 ## v7.6.0 — Motor/cognition coexistence evidence and unknown-state calibration
 
 Three-state MI/attention/coexistence annotation, lightweight motor witness with matched-condition invariance penalty, participant-disjoint model selection and empirical independent unknown-state support. New Forenzo participants and separate positive-only distraction-device challenge; preserve original detector when both contrasts fail independent admission. No command policy changes, no safety claim: identical-stimulus randomized mixed-task evidence is still required. [Protocol and limitations](docs/v7.6.0-coexistence.md).

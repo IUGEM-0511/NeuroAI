@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.7.0 — 2026-12-28
+
+- Separate relative spectral/topographic support from motor evidence; compare common log-power offset invariance, empirical distance/probability support, and matched motor/coexistence projections.
+- Add bounded early whole-trial class-consistent translation and anchored binary head; single-class positive anchor is distance-only, never route authorization.
+- Validate new participant cohorts from Forenzo, Triana and Brandl; audit individual positive and negative motor-route transitions and negative controls. No qualified identical-stimulus mixed-task evidence, risk evaluation, or command changes.
+
 ## 7.6.0 — 2026-12-28
 
 - Model the MI, spatial-attention-only and combined conditions separately; compare twelve lightweight EEG-only motor evidence arms with within-person/date/target invariance regularization and independent calibration selection.

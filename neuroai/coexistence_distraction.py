@@ -16,9 +16,10 @@ SCHEMA="coexistence-v76-brandl-positive-only-v1"
 CACHE=Path("data/coexist_v76/brandl/features")
 MANIFEST=Path("data/coexist_v76/brandl/manifest.json")
 
-def extract(p,k,manifest,root):
+def extract(p,k,manifest,root,conditions=None,expected_trials=72):
     import mne
-    stem=f"sub-{p}/ses-0/eeg/sub-{p}_ses-0_task-imagery_run-{CONDITIONS[k]}_recording-{k}"
+    conditions=CONDITIONS if conditions is None else conditions
+    stem=f"sub-{p}/ses-0/eeg/sub-{p}_ses-0_task-imagery_run-{conditions[k]}_recording-{k}"
     checks={};paths={}
     for suffix in ("_eeg.bdf","_events.tsv","_channels.tsv","_eeg.json"):
         rel=stem+suffix;entry=manifest[rel];url="https://data.nemar.org/"+VERSION+"/"+rel
@@ -34,7 +35,7 @@ def extract(p,k,manifest,root):
         fs=int(raw.info["sfreq"])
         if fs!=1000:raise ValueError("sampling")
         ev=dd.events(paths["_events.tsv"],fs,raw.n_times)
-        if len(ev)!=72 or any(abs(d-4.5)>.01 or (v,t) not in (("1","left_hand"),("2","right_hand")) for _,d,v,t in ev):raise ValueError("unexpected trial annotations")
+        if len(ev)!=expected_trials or any(abs(d-4.5)>.01 or (v,t) not in (("1","left_hand"),("2","right_hand")) for _,d,v,t in ev):raise ValueError("unexpected trial annotations")
         on=np.array([a for a,_,_,_ in ev]);target=np.array([int(v) for _,_,v,_ in ev]);start=on+fs
         if (start+fs>raw.n_times).any() or (on[1:]<on[:-1]+4500).any():raise ValueError("trial bounds")
         # Read only the needed 1s chunks; dd.sample_power uses the existing
@@ -46,7 +47,7 @@ def extract(p,k,manifest,root):
             power=dd.sample_power(epochs,np.arange(len(ev))*fs)
     n=len(ev);ref=np.full_like(power,np.nan)
     r=dd.make_rows(power,ref,ref.copy(),np.ones(n,int),np.full(n,k),np.arange(n),np.zeros(n,int),p,0,
-        np.full(n,f"brandl-{p}-{k}"),np.arange(n)/n,"brandl",np.full(n,CONDITIONS[k]))
+        np.full(n,f"brandl-{p}-{k}"),np.arange(n)/n,"brandl",np.full(n,conditions[k]))
     r["target"]=target
     return r,dict(schema=SCHEMA,source=VERSION,person=p,condition=k,checksums=checks,annotated_trials=n,window="1-2s after annotated onset",positive_only=True)
 
