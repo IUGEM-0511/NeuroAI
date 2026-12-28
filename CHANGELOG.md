@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.9.0 — 2026-12-28
+
+- Preserve frozen v7.8 EEG support, spatial and witness priors; add earlier-record anchored rank, nuisance and condition-aware nonmotor evidence.
+- Compare exact whole-trial 5/10/20/40 calibration budgets, task-balanced selection, out-of-trial cross-fitted motor context and unavailable-budget fallback.
+- Expand source-pinned cross-session validation, paired controls, suppression audit and independent no-new-negative cutoff selection. Strict safety admission remains closed.
+
 ## 7.8.0 — 2026-12-28
 
 - Add candidate-conditioned EEG score/support ranking and separate frontal/parietal nonmotor counterevidence; retain frozen lightweight spatial head and earlier whole-trial personal adaptation.

@@ -22,13 +22,14 @@ MODES=("MI","OSA","MIOSA")
 ROOT=Path("data/conditional_v75/raw")
 CACHE=Path("data/conditional_v75/features")
 
-def source(person,session,mode,root,prepare=False):
+def source(person,session,mode,root,prepare=False,run=1):
+    if run not in (1,2,3):raise ValueError("invalid source run")
     root=Path(root);manifest=root/"manifest.json"
     if not manifest.exists():
         if not prepare:raise FileNotFoundError(manifest)
         root.mkdir(parents=True,exist_ok=True)
         with urlopen("https://data.nemar.org/"+VERSION+"/manifest.json",timeout=60) as z:manifest.write_bytes(z.read())
-    stem=f"Subject{person:02d}_Session{session}_LR_{mode}_R01.mat"
+    stem=f"Subject{person:02d}_Session{session}_LR_{mode}_R{run:02d}.mat"
     rel=f"sourcedata/Subject{person:02d}/publicData/{stem}"
     rows={r["path"]:r for r in json.loads(manifest.read_text())};r=rows[rel]
     url="https://data.nemar.org/"+VERSION+"/"+rel
@@ -53,13 +54,13 @@ def valid_trials(latency,duration,target,samples,fs):
     q=(d>=fs)&(start-2*fs>=prev)
     return start,q
 
-def extract(person,session,mode,root=ROOT,prepare=False):
+def extract(person,session,mode,root=ROOT,prepare=False,run=1):
     import h5py,mne
-    path,checksum=source(person,session,mode,root,prepare)
+    path,checksum=source(person,session,mode,root,prepare,run)
     def chars(v):return "".join(chr(int(x)) for x in np.asarray(v).ravel())
     with h5py.File(path) as f:
         g=f["eeg"];fs=int(g["fs"][0,0])
-        if fs!=1000 or chars(g["axis"])!="LR" or chars(g["task"])!=mode or int(chars(g["subject"]))!=person or int(chars(g["session"]))!=session or chars(g["run"])!="R01":raise ValueError("source metadata mismatch")
+        if fs!=1000 or chars(g["axis"])!="LR" or chars(g["task"])!=mode or int(chars(g["subject"]))!=person or int(chars(g["session"]))!=session or chars(g["run"])!=f"R{run:02d}":raise ValueError("source metadata mismatch")
         names=[chars(f[x]) for x in g["labels"][()].ravel()]
         if len(names)!=64 or len(set(names))!=64 or not set(x.upper() for x in dd.CHANNELS)<=set(names):raise ValueError("physical EEG labels")
         data=g["data"];samples=data.shape[0]
@@ -80,9 +81,9 @@ def extract(person,session,mode,root=ROOT,prepare=False):
         cur=dd.sample_power(raw,on)
         ref=dd.sample_power(raw,(on[:,None]-np.array([2,1])*fs).ravel()).reshape(-1,2,7,5).mean(1)
         raw.close()
-    rec=np.full(len(tr),f"forenzo-{person}-{session}-{mode}")
+    rec=np.full(len(tr),f"forenzo-{person}-{session}-{mode}"+(f"-R{run:02d}" if run!=1 else ""))
     r=dd.make_rows(cur,ref,np.full_like(cur,np.nan),np.full(len(tr),int(mode!="OSA")),
-        np.full(len(tr),mode),tr,np.zeros(len(tr),int),person,session,rec,tr/25,"forenzo",np.zeros(len(tr),int))
+        np.full(len(tr),mode),tr,np.zeros(len(tr),int),person,session,rec,tr/25,"forenzo",np.full(len(tr),run-1,int))
     r["target"]=target[valid]
     meta=dict(schema=SCHEMA,source=VERSION,checksum=checksum,person=person,session=session,mode=mode,
               annotated_trials=25,eligible_trials=len(tr),too_short=int((dur<fs).sum()),reference="two seconds immediately preceding feedback marker; not neutral rest",
