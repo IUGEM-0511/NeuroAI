@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.3.0 — 2026-12-28
+
+- Fit negative-only within-run/phase regularized nuisance projections of central spectral shape and measured-reference log-band changes; compare unprojected, partial and full removal. No causal source-localization claim.
+- Add gain-invariant shape, early whole-trial anchored calibration budgets and leave-one-participant-out shared fitting using only earlier low-cost device records from other participants.
+- Add independent source-verified basketball observation/imagery blocked diagnostic, whole-trial shuffled controls and observed ERD-like effect retention audit. Same-stimulus randomized evidence remains mandatory; no operational risk or command changes.
+
 ## 7.2.0 — 2026-12-28
 
 - Independent motor-whether detection, using lightweight physical C3/Cz/C4 common-mode and spatial contrasts, absolute/relative bands and early whole-trial shrinkage calibration. Existing v7.1 direction code remains intact.
