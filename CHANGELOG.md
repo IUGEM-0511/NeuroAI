@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.5.0 — 2026-12-28
+
+- Assess absolute, relative, spectral-shape and spatial-only Mu/Beta witnesses with disjoint early whole-trial calibration halves and explicit nonqualification.
+- Fit negative-context-specific ridge experts with measured EEG routing, support and confidence guards, exact protected-subspace invariance, and baseline fallback. Audit task-stratified shared components and physical band/reference coverage.
+- Add source-verified Forenzo MI/OSA/MIOSA cross-run, cross-date diagnostic with preserved task/run confounds. Keep lightweight spatial comparator and strict identical-stimulus, negative-control and risk-admission requirements; no new commands.
+
 ## 7.4.0 — 2026-12-28
 
 - Add separate Mu/Beta ERD witnesses and exact common-mode band protection during negative-only statistical nuisance subtraction. Audit sign and removed-effect decomposition, not causal source separation.
