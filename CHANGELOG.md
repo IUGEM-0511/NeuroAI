@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.4.0 — 2026-12-28
+
+- Add separate Mu/Beta ERD witnesses and exact common-mode band protection during negative-only statistical nuisance subtraction. Audit sign and removed-effect decomposition, not causal source separation.
+- Select correction strength on disjoint early whole-trial calibration halves, with explicit zero-correction fallback; exploratory split-half personal witness directions. Preserve uncorrected lightweight and low-cost per-device comparators.
+- Reassess historical held EEG with paired negative controls. Independently randomized identical-stimulus evidence remains required for risk admission; no command policy promotion.
+
 ## 7.3.0 — 2026-12-28
 
 - Fit negative-only within-run/phase regularized nuisance projections of central spectral shape and measured-reference log-band changes; compare unprojected, partial and full removal. No causal source-localization claim.
