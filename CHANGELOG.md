@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.6.0 — 2026-12-28
+
+- Model the MI, spatial-attention-only and combined conditions separately; compare twelve lightweight EEG-only motor evidence arms with within-person/date/target invariance regularization and independent calibration selection.
+- Add EEG-only empirical state support and unknown fallback, whole-trial early-date adaptation, paired cross-run control diagnostics and participant-disjoint new Forenzo evaluation. Retain original spatial baseline if both contrasts do not qualify.
+- Add independent positive-only Brandl distraction evidence audit with no specificity or risk claim. Identical-stimulus randomized mixed-task evidence is still missing; no risk evaluation or command promotion.
+
 ## 7.5.0 — 2026-12-28
 
 - Assess absolute, relative, spectral-shape and spatial-only Mu/Beta witnesses with disjoint early whole-trial calibration halves and explicit nonqualification.

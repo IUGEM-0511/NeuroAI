@@ -2,6 +2,12 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v7.6.0 — Motor/cognition coexistence evidence and unknown-state calibration
+
+Three-state MI/attention/coexistence annotation, lightweight motor witness with matched-condition invariance penalty, participant-disjoint model selection and empirical independent unknown-state support. New Forenzo participants and separate positive-only distraction-device challenge; preserve original detector when both contrasts fail independent admission. No command policy changes, no safety claim: identical-stimulus randomized mixed-task evidence is still required. [Protocol and limitations](docs/v7.6.0-coexistence.md).
+
+Recent related research: [v7.5 conditional interference](docs/v7.5.0-conditional-intent.md), [v7.4 rhythm protection](docs/v7.4.0-protected-intent.md), [v7.3 orthogonal evidence](docs/v7.3.0-orthogonal-intent.md), [v7.2 independent intent](docs/v7.2.0-independent-intent.md).
+
 ## v7.1.0 — Individual spatial contrast and matched-cue confounding audit
 
 Physical C3/C4 and Cz-to-lateral log-power contrasts, local waveform spatial evidence, and shrinkage trial-level individual filters. Verified same-run/phase matching; Scherer post-symbol fixation and true pre-symbol reference re-extraction; new three-session Zhou2016 held participants. Reference-only, metadata-only, within-batch whole-trial permutation and separate occipital controls. Historical discrimination gate blocks risk evaluation absent stable evidence and a genuine same-stimulus motor/cognitive intervention. Offline only; no command default changes. [Protocol and limitations](docs/v7.1.0-spatial-contrast.md).
