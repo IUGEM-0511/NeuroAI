@@ -54,7 +54,7 @@ def valid_trials(latency,duration,target,samples,fs,classes=(1,2)):
     q=(d>=fs)&(start-2*fs>=prev)
     return start,q
 
-def extract(person,session,mode,root=ROOT,prepare=False,run=1,axis="LR"):
+def extract(person,session,mode,root=ROOT,prepare=False,run=1,axis="LR",temporal=False):
     import h5py,mne
     path,checksum=source(person,session,mode,root,prepare,run,axis)
     def chars(v):return "".join(chr(int(x)) for x in np.asarray(v).ravel())
@@ -79,7 +79,11 @@ def extract(person,session,mode,root=ROOT,prepare=False,run=1,axis="LR"):
         raw=mne.io.RawArray(x*1e-6,mne.create_info(list(dd.CHANNELS),fs,"eeg"),verbose="ERROR")
         tr=np.flatnonzero(valid);on=start[valid]
         cur=dd.sample_power(raw,on)
-        ref=dd.sample_power(raw,(on[:,None]-np.array([2,1])*fs).ravel()).reshape(-1,2,7,5).mean(1)
+        pre=dd.sample_power(raw,(on[:,None]-np.array([2,1])*fs).ravel()).reshape(-1,2,7,5)
+        ref=pre.mean(1)
+        if temporal:
+            late=np.full_like(cur,np.nan);q=dur[valid]>=2*fs
+            if q.any():late[q]=dd.sample_power(raw,on[q]+fs)
         raw.close()
     rec=np.full(len(tr),f"forenzo-{person}-{session}-{mode}"+(f"-R{run:02d}" if run!=1 else "")+("-2D" if axis=="2D" else ""))
     r=dd.make_rows(cur,ref,np.full_like(cur,np.nan),np.full(len(tr),int(mode!="OSA")),
@@ -90,6 +94,9 @@ def extract(person,session,mode,root=ROOT,prepare=False,run=1,axis="LR"):
               annotated_trials=25,eligible_trials=len(tr),too_short=int((dur<fs).sum()),reference="two seconds immediately preceding feedback marker; not neutral rest",
               strict_gate_eligible=False)
     if axis=="2D":meta.update(axis=axis,source_run=run,schema="stability-v80-forenzo-2d-v1")
+    if temporal:
+        r.update(pre_early=pre[:,0],pre_late=pre[:,1],post_late=late)
+        meta.update(schema="temporal-v81-forenzo-v1",temporal="two separate pre-marker seconds and first two complete post-marker seconds where annotated duration permits; pre is not confirmed absence of imagery")
     return r,meta
 
 def prepare(root,cache,download):

@@ -1,5 +1,12 @@
 # Changelog
 
+## 8.1.0 — 2026-12-28
+
+- Add paired pre/post increment, conditional nonmotor residual and context-stability weighted spatial evidence research heads.
+- Add physically paired pre-to-pre and later post-marker controls, historical-only threshold freeze, task/target stratification, and two-date monitoring with conservative shared fallback.
+- Pin independent Forenzo 2D and Stieger source participants; separate historical NETBCI longitudinal replication. Exclude inconsistent source annotations before scoring.
+- Retain v8.0 autonomous comparator and the unchanged operational route. No command authorization or causal claim.
+
 ## 8.0.0 — 2026-12-28
 
 - Add sequential personal 5/10/20/40 whole-trial budget selection, separately charged 5-per-class date anchor and 10-per-class validation trials, and shared fallback.
