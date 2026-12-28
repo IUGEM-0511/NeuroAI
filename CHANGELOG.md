@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.1.0 — 2026-12-28
+
+- Run/phase-matched physical C3/C4, Cz/lateral and local spatial contrasts, trial-level OAS-regularized individualized filters and absolute/relative feature ablations.
+- Re-extracted Scherer pre-symbol fixation and post-symbol activity using recovered source-verified runs; separate metadata, pre-reference, occipital and within-batch whole-trial label-permutation controls.
+- Historical model/selection lock and new Zhou2016 three-session participant-held evaluation; actual partial blocks retained. Risk evaluation requires stable negative-control superiority and independent same-stimulus task evidence; no operational policy change.
+
 ## 7.0.0 — 2026-12-27
 
 - Independent left/right/feet, hand and motor-vs-ordinary-cognition heads; physical nine-channel sensorimotor map, local waveform derivations and causal trajectory features with reference and personal calibration guards.
