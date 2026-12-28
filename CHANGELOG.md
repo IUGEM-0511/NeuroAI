@@ -1,5 +1,11 @@
 # Changelog
 
+## 8.0.0 — 2026-12-28
+
+- Add sequential personal 5/10/20/40 whole-trial budget selection, separately charged 5-per-class date anchor and 10-per-class validation trials, and shared fallback.
+- Preserve lightweight spatial prior; compare plain, split-half and cross-record effect-weighted shrinkage; calibrate probabilities on earlier out-of-fold training trials and separately audit Brier/log-loss, discrimination and false acceptance.
+- Validate newly acquired three-session Forenzo 2D and CMx7 cohorts; report base false-accept/recall, strict additive transitions and task-specific counterevidence failures. No command promotion or strict causal qualification.
+
 ## 7.9.0 — 2026-12-28
 
 - Preserve frozen v7.8 EEG support, spatial and witness priors; add earlier-record anchored rank, nuisance and condition-aware nonmotor evidence.

@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v8.0.0 — Personal evidence stability and autonomous calibration budget
+
+Preserve the frozen lightweight sensorimotor head; compare anchored personal, split-half-stable and separate-date-anchor-stable profiles with bounded out-of-fold monotonic probability calibration. Choose the first sufficient whole-trial budget on disjoint monitoring trials, account for all labeled trials, and retain shared fallback. Three-date new source-pinned Forenzo 2D and CMx7 validation, separate base detection and additive-error audits. No strict identical-stimulus intervention, operational risk claim or command policy change. [Protocol and limitations](docs/v8.0.0-stability.md).
+
 ## v7.9.0 — Personal motion evidence and conditional nonmotor counterevidence
 
 Freeze the previous lightweight spatial and aligned support experts; learn anchored personal evidence and a condition-aware nonmotor witness from bounded, distinct earlier whole trials. Compare exact 5/10/20/40 per-class budgets, same trial-budget controls and later-record verification. Independent cutoff selection, no netting and no operational command change. [Protocol and limitations](docs/v7.9.0-personal-reliability.md).

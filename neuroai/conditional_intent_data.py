@@ -22,14 +22,14 @@ MODES=("MI","OSA","MIOSA")
 ROOT=Path("data/conditional_v75/raw")
 CACHE=Path("data/conditional_v75/features")
 
-def source(person,session,mode,root,prepare=False,run=1):
-    if run not in (1,2,3):raise ValueError("invalid source run")
+def source(person,session,mode,root,prepare=False,run=1,axis="LR"):
+    if run not in (1,2,3) or axis not in ("LR","2D"):raise ValueError("invalid source run/axis")
     root=Path(root);manifest=root/"manifest.json"
     if not manifest.exists():
         if not prepare:raise FileNotFoundError(manifest)
         root.mkdir(parents=True,exist_ok=True)
         with urlopen("https://data.nemar.org/"+VERSION+"/manifest.json",timeout=60) as z:manifest.write_bytes(z.read())
-    stem=f"Subject{person:02d}_Session{session}_LR_{mode}_R{run:02d}.mat"
+    stem=f"Subject{person:02d}_Session{session}_{axis}_{mode}_R{run:02d}.mat"
     rel=f"sourcedata/Subject{person:02d}/publicData/{stem}"
     rows={r["path"]:r for r in json.loads(manifest.read_text())};r=rows[rel]
     url="https://data.nemar.org/"+VERSION+"/"+rel
@@ -42,10 +42,10 @@ def source(person,session,mode,root,prepare=False,run=1):
         sha_file(tmp,r);tmp.replace(p)
     return p,sha_file(p,r)
 
-def valid_trials(latency,duration,target,samples,fs):
+def valid_trials(latency,duration,target,samples,fs,classes=(1,2)):
     """MATLAB sample numbering: 1-based event onset. No incomplete windows."""
     l=np.asarray(latency,float);d=np.asarray(duration,float);t=np.asarray(target,int)
-    if not (l.shape==d.shape==t.shape==(25,)) or not np.isfinite(l).all() or not np.isfinite(d).all() or not np.isin(t,[1,2]).all():
+    if not (l.shape==d.shape==t.shape==(25,)) or not np.isfinite(l).all() or not np.isfinite(d).all() or not np.isin(t,classes).all():
         raise ValueError("trial annotation")
     if not np.array_equal(l,l.astype(int)) or not np.array_equal(d,d.astype(int)):raise ValueError("noninteger sample clock")
     start=l.astype(int)-1;end=start+d.astype(int)
@@ -54,13 +54,13 @@ def valid_trials(latency,duration,target,samples,fs):
     q=(d>=fs)&(start-2*fs>=prev)
     return start,q
 
-def extract(person,session,mode,root=ROOT,prepare=False,run=1):
+def extract(person,session,mode,root=ROOT,prepare=False,run=1,axis="LR"):
     import h5py,mne
-    path,checksum=source(person,session,mode,root,prepare,run)
+    path,checksum=source(person,session,mode,root,prepare,run,axis)
     def chars(v):return "".join(chr(int(x)) for x in np.asarray(v).ravel())
     with h5py.File(path) as f:
         g=f["eeg"];fs=int(g["fs"][0,0])
-        if fs!=1000 or chars(g["axis"])!="LR" or chars(g["task"])!=mode or int(chars(g["subject"]))!=person or int(chars(g["session"]))!=session or chars(g["run"])!=f"R{run:02d}":raise ValueError("source metadata mismatch")
+        if fs!=1000 or chars(g["axis"])!=axis or chars(g["task"])!=mode or int(chars(g["subject"]))!=person or int(chars(g["session"]))!=session or chars(g["run"])!=f"R{run:02d}":raise ValueError("source metadata mismatch")
         names=[chars(f[x]) for x in g["labels"][()].ravel()]
         if len(names)!=64 or len(set(names))!=64 or not set(x.upper() for x in dd.CHANNELS)<=set(names):raise ValueError("physical EEG labels")
         data=g["data"];samples=data.shape[0]
@@ -70,7 +70,7 @@ def extract(person,session,mode,root=ROOT,prepare=False,run=1):
         lat=np.array([float(f[x][0,0]) for x in ev["latency"][()].ravel()])
         dur=np.array([float(f[x][0,0]) for x in ev["duration"][()].ravel()])
         target=g["targets"][:,0].astype(int)
-        start,valid=valid_trials(lat,dur,target,samples,fs)
+        start,valid=valid_trials(lat,dur,target,samples,fs,(1,2) if axis=="LR" else (1,2,3,4))
         # Original Neuroscan values use microvolts per MOABB source reader.
         # Read only physically named channels, no ancillary signal, no rescaling
         # by performance. DC is centered by the existing fixed one-second filter.
@@ -81,13 +81,15 @@ def extract(person,session,mode,root=ROOT,prepare=False,run=1):
         cur=dd.sample_power(raw,on)
         ref=dd.sample_power(raw,(on[:,None]-np.array([2,1])*fs).ravel()).reshape(-1,2,7,5).mean(1)
         raw.close()
-    rec=np.full(len(tr),f"forenzo-{person}-{session}-{mode}"+(f"-R{run:02d}" if run!=1 else ""))
+    rec=np.full(len(tr),f"forenzo-{person}-{session}-{mode}"+(f"-R{run:02d}" if run!=1 else "")+("-2D" if axis=="2D" else ""))
     r=dd.make_rows(cur,ref,np.full_like(cur,np.nan),np.full(len(tr),int(mode!="OSA")),
         np.full(len(tr),mode),tr,np.zeros(len(tr),int),person,session,rec,tr/25,"forenzo",np.full(len(tr),run-1,int))
     r["target"]=target[valid]
+    if axis=="2D":r["domain"]=np.full(len(tr),"forenzo2d")
     meta=dict(schema=SCHEMA,source=VERSION,checksum=checksum,person=person,session=session,mode=mode,
               annotated_trials=25,eligible_trials=len(tr),too_short=int((dur<fs).sum()),reference="two seconds immediately preceding feedback marker; not neutral rest",
               strict_gate_eligible=False)
+    if axis=="2D":meta.update(axis=axis,source_run=run,schema="stability-v80-forenzo-2d-v1")
     return r,meta
 
 def prepare(root,cache,download):
