@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.2.0 — 2026-12-28
+
+- Independent motor-whether detection, using lightweight physical C3/Cz/C4 common-mode and spatial contrasts, absolute/relative bands and early whole-trial shrinkage calibration. Existing v7.1 direction code remains intact.
+- Offline clock validation for Triana mixed MI/idle runs; independent low-cost motor/rest hardware and historical Scherer ordinary-cognition and Kaya same-cue-content diagnostics. Explicitly distinguish matched timing from identical cue content and separate-session confounding.
+- Train-only model selection, independent check/hold groups, paired run/phase AUC and whole-trial shuffled controls; separate visual observation/fixation and cognitive witnesses. Fail-closed command route, no risk promotion without genuinely independent identical-stimulus evidence.
+
 ## 7.1.0 — 2026-12-28
 
 - Run/phase-matched physical C3/C4, Cz/lateral and local spatial contrasts, trial-level OAS-regularized individualized filters and absolute/relative feature ablations.
