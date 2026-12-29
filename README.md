@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v9.1.0 — Asynchronous authorization and local stop isolation
+
+Audit ordinary response-speed evidence versus same-cue instructed withholding with a fitting-only directional ablation; no new voluntary-cancellation labels or new EEG cohort. Add receiver-clock authenticated frame challenges, independent local latched stop, stale epoch isolation and paired asynchronous fault replay. Actual host UDP loopback with scripted witnesses is an IPC exercise, not a real-world or human safety test. No operational promotion or real actuation. [Research protocol](docs/v9.1.0-async-authorization.md).
+
 ## v9.0.0 — Sustained authorization and paired recovery risk screening
 
 Audit chronology-matched cued withholding on the final untouched subjects of the pinned dataset. Add an isolated virtual two-path health watchdog, session/epoch bound one-use authorization, and fresh explicit confirmation after recoverable faults. Compare ordinary recovery, stricter recovered-frame freshness and no-recovery profiles with paired episode-level risk screens; neither EEG nor link health grants permission. This remains offline virtual research, not a device or real safety certification. [Research protocol](docs/v9.0.0-sustained-authorization.md).

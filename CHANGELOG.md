@@ -1,5 +1,12 @@
 # Changelog
 
+## 9.1.0 — 2026-12-29
+
+- Audit previously evaluated EEG speed/withholding proxies with matched same-marker Go speed pairs, cross-condition probes, fitting-only discriminant projection and paired permutation control. No claim of voluntary cancellation.
+- Introduce receiver-local challenge deadlines and single-frame authenticated explicit witnesses; require independent path health and independently sampled local hold/stop. Replay, old epoch and clock anomalies fail closed.
+- Stress distinct clocks, modeled RTT and common-path faults, local stuck/loss/slow-stop conditions, compare paired risk and availability; exercise real local UDP loopback with scripted faults.
+- No change to operational defaults. No real actuation, clinical safety or external-network guarantee.
+
 ## 9.0.0 — 2026-12-29
 
 - Add frozen final-cohort chronology audit with same-block global minimum-distance matching, fixed trial-order caliper, paired ranking, nuisance controls, and paired-label permutations. Retain prospective cue-cutoff features and descriptive response phases as distinct probes.
