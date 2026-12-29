@@ -78,6 +78,7 @@ def replay(seed, scenario, policy, release, *, trace=False):
     evidence={}
     scheduled_revokes=[]
     late_details=[]
+    emissions=[]
     ignored_old=0
     m.begin(rc(0), "left")
     recover = candidate or (policy.endswith("_recovery") and not policy.endswith("_no_recovery"))
@@ -191,6 +192,7 @@ def replay(seed, scenario, policy, release, *, trace=False):
             observed=set(m.received) if trace else set()
             output=m.virtual_frame(rc(t),t//FRAME,lc(t),predicted="left",quality_ok=True,revision_clear=True,**({"rearm_now":ac(t)} if candidate else {}))
             accepted+=int(was=="proposed" and m.state=="authorized" and m.epoch>1)
+            if trace and output:emissions.append(t)
             intended+=int(active);good+=int(active and output)
             if release is not None and t>=release and output:
                 late+=1;latest=t-release
@@ -206,7 +208,7 @@ def replay(seed, scenario, policy, release, *, trace=False):
                         rearm_sample_age=ac(t)-rearm.last if candidate and rearm.last is not None else None))
     result=dict(intended=intended,good=good,late=late,latest=latest,first_stop=first_stop,
                 recoveries=recoveries,accepted=accepted,local_latch=local_latch)
-    if trace:result.update(late_details=late_details,ignored_old=ignored_old)
+    if trace:result.update(late_details=late_details,ignored_old=ignored_old,emissions=emissions)
     return result
 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 9.5.0 — 2026-12-29
+
+- Add a deny-only virtual execution governor separating reversible virtual state, interruptible partial effects and irreversible actions; enforce declared observation/propagation/brake bounds, distinct actuator feedback, latched stop and verified virtual rollback.
+- Replay the 16 remaining original and 26 shifted v9.4 boundary cases, and compare paired execution effects across 55 fault laws and fixed development/held tapes. Report transient, retained, late-start and full-completion risk without treating rollback as a safety guarantee.
+- Directly acquire and verify 15 public Thapa2025 derivative scalp EEG records with frozen six-person splits; compare within-trial marker-phase probes and pre-marker controls. No independently observed cessation or true autonomous cancellation labels in retrieved files.
+- Preserve operational defaults and no physical actuation. Keep research data and individual features out of the public repository. Synchronize package and packaged dashboard version.
+
 ## 9.4.0 — 2026-12-29
 
 - Reproduce all 22 v9.3 execution-boundary deteriorations; separately stress the actual shifted emission boundary.
