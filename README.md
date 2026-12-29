@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v8.6.0 — Independent revision evidence and revocable authorization
+
+Separate behavioral decision-revision proxies from true spontaneous motor veto, audit matched pre-revision sEEG high-gamma and observable stage proxies against timing and permutation controls, and replay chronological hypothetical cancellation windows. A deny-only revision witness preserves independent explicit authorization, cancellation priority and fail-closed uncertainty. No model can grant permission or actuate a device. [Research protocol](docs/v8.6.0-revision-evidence.md).
+
 ## v8.5.0 — Voluntary-action evidence and revocable virtual authorization
 
 Separate matched self-paced movement-readiness proxies, eventual free target choice and externally cued stopping diagnostics from explicit authorization. Use native-clock synchronized acceleration and multi-duration past-only EEG, independent recording-date and participant validation, and nuisance/within-pair negative controls. An isolated virtual-command state machine requires independent confirmation, prioritizes cancellation, and expires uncertain or stale evidence. No device actuation or voluntary-veto ground truth is asserted. [Research protocol](docs/v8.5.0-revocable-intent.md).

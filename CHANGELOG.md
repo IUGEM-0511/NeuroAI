@@ -1,5 +1,13 @@
 # Changelog
 
+## 8.6.0 — 2026-12-29
+
+- Validate native behavioral and neural sample clocks for decision-revision proxies; reject missing or inconsistent event times.
+- Compare matched same-direction pre-revision HGA, baseline and chronology controls, with held participants and within-pair/triple label permutations.
+- Audit hypothetical wait, late cancellation and dropout using chronological behavioral replay, not real consent or device latency.
+- Add a deny-only revision guard on the existing revocable virtual authorization gate. Uncertain or suspected cancellation never authorizes emission.
+- Preserve independent voluntary-motor-veto admission requirements. Do not promote offline proxy models, runtime thresholds or real device control.
+
 ## 8.5.0 — 2026-12-29
 
 - Add native-clock voluntary reach/grasp diagnostics, independently guarded by synchronized acceleration, with long and short EEG window cohorts and a missing-marker exclusion.
