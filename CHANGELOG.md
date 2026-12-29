@@ -1,5 +1,12 @@
 # Changelog
 
+## 8.4.0 — 2026-12-29
+
+- Parse source-native stop-task markers and measured bilateral thumb EMG; match success/failure within subject, block, arrow and actual stop delay, without trial reuse.
+- Add independent Mu/Beta, readiness-like local slope, combined and baseline-relative probes with explicit order, pre-cue, peripheral, artifact, physical EMG and label-permutation controls.
+- Add independent measured multimuscle EMG and mechanical contact/lift validation on instructed grasping data; enforce minimum independent matched sample support.
+- Retain the existing command route: neither externally triggered stopping nor preparation constitutes authorization, and new evidence requires research admission.
+
 ## 8.3.0 — 2026-12-28
 
 - Add source-pinned native-clock pre-button windows, single-use within-run target-delay matching and passive auditory control.

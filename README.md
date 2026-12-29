@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v8.4.0 — Matched stopping outcomes and EMG-guarded decision diagnostics
+
+Compare identical stop stimuli within participant/block and matched stop-signal delays using native-clock EEG and physical bilateral thumb EMG; independently audit pre-grasp EEG with 13 physical EMG channels and touch/lift triggers. Separate local readiness-like voltage trajectories and Mu/Beta rhythm probes; retain trial-order, pre-cue, peripheral, artifact, EMG and within-pair permutation controls. External stopping is not voluntary cancellation. No operational promotion. [Research protocol](docs/v8.4.0-decision-evidence.md).
+
 ## v8.3.0 — Pre-execution neural evidence and motor-decision diagnostics
 
 Native-clock past-only windows before button response, within-run matched Go/No-Go pseudoresponses, separate passive auditory cues, central Mu/Beta and slope probes, EOG/high-frequency and trial-order controls, and an independent synchronized EEG/EMG burst-eligibility audit. No voluntary execute/cancel ground truth or operational promotion. [Protocol and limitations](docs/v8.3.0-predecision.md).
