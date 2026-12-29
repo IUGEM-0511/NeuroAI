@@ -1,5 +1,13 @@
 # Changelog
 
+## 8.8.0 — 2026-12-29
+
+- Freeze the original fitting participants and evaluate Beta specificity on previously unevaluated held people, with within-block matching, paired permutation and nuisance controls.
+- Audit ordinary correct Go trials, slow/fast response strata, recorded-date movement-only windows and post-button/pseudo-response bands without inferring spontaneous cancellation or measured movement offset.
+- Add a separate virtual authorization transport monitor: explicit confirmation, authenticated command/epoch binding, monotonic sequence, one-use freshness credit, independent watchdog, expiry and revoke priority.
+- Inject deterministic delay, jitter, drop, outage, duplicate, reorder and lost-revoke scenarios; measure intended and post-release frames separately.
+- Keep EEG-only cancellation and real-world actuation disallowed. No experimental output, derived EEG or private correspondence is published.
+
 ## 8.7.0 — 2026-12-29
 
 - Validate source hashes, native EEG trigger clock, stimulus/outcome consistency, and guarded past-only scalp rhythm windows.

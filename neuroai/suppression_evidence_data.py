@@ -74,9 +74,9 @@ def windows(raw,t,fs):
     a=spectrum(raw[t-gap-n:t-gap],fs);b=spectrum(raw[t:t+n],fs)
     return None if a is None or b is None else np.stack((a,b))
 
-def extract(raw_root,manifest,root):
+def extract(raw_root,manifest,root,participants=FIT+HELD):
     by={r["path"]:r for r in manifest};root=Path(root);root.mkdir(parents=True,exist_ok=True)
-    for p in FIT+HELD:
+    for p in participants:
         stem=f"sub-{p:03d}/eeg/sub-{p:03d}_task-gonogo_run-01"
         files={s:Path(raw_root)/(stem+s) for s in ("_eeg.vhdr","_eeg.eeg","_events.tsv","_channels.tsv")}
         for s,f in files.items():verify(f,by[stem+s])
