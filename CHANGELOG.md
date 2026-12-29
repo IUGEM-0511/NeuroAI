@@ -1,5 +1,12 @@
 # Changelog
 
+## 9.6.0 — 2026-12-29
+
+- Add deny-only virtual stage approval, single-use independent effect escrow, impact-specific transient/retained budgets, feedback count verification, and terminal revoke/stop handling. Separate transient exposure from retained effects.
+- Replay 42 historical boundary cases, original held fault tapes and new seeded 61-law development/held screens, including stage approval faults, brake/feedback faults and explicit escrow cap failure. Do not promote any new recovery profile.
+- Acquire nine SenseFOG public scalp EEG/EMG recordings, checksum authors' independent gait-stop annotations, compare pre-stop and matched walking with fixed held subjects and elapsed-time negative control. Report strict and exploratory robust QC; no validated neural authorization, true pre-initiation cancellation or cross-date claim.
+- Preserve previous defaults; sync package/dashboard version, keep participant-level data and private experiments outside GitHub.
+
 ## 9.5.0 — 2026-12-29
 
 - Add a deny-only virtual execution governor separating reversible virtual state, interruptible partial effects and irreversible actions; enforce declared observation/propagation/brake bounds, distinct actuator feedback, latched stop and verified virtual rollback.

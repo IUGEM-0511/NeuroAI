@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v9.6.0 — Staged execution risk budgets and residual-effect isolation
+
+Add a research-only deny gate with independently capped stage permits, current stage-specific approval, explicit stopped/count feedback, impact-dependent transient and retained budgets, and separate residual-risk scoring. Replay all 42 historical boundary cases and 61 paired fault laws; cap overrun and hidden false-consent still defeat declared bounds. Newly acquire SenseFOG scalp EEG and EMG with authors' verified self-selected gait-stop annotations. Same-session pre-stop analysis has strong elapsed-time confounds and does not establish neural consent/cancellation evidence. No physical actuator, operational promotion, or individual data in public repository. [Research protocol](docs/v9.6.0-staged-execution.md).
+
 ## v9.5.0 — Virtual execution reversibility and unobservable authorization risk
 
 Add a deny-only post-dispatch virtual action governor with bounded observation and braking assumptions, distinct halt/restore feedback, irreversible-action denial and explicit residual-risk accounting. Reproduce the 16 original and 26 shifted v9.4 boundary deteriorations. Compare complete, interrupted and reverted virtual effects under paired fault laws; hidden common false-consent remains unobservable and no profile is promoted. Independently inspect newly acquired public Thapa2025 marker-relative scalp EEG phases; the downloaded derivative has no independently verified motion cessation or autonomous cancellation labels. No actual actuator or neural authorization. [Research protocol](docs/v9.5.0-execution-isolation.md).
