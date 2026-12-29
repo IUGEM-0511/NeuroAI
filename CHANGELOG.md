@@ -1,5 +1,12 @@
 # Changelog
 
+## 9.0.0 — 2026-12-29
+
+- Add frozen final-cohort chronology audit with same-block global minimum-distance matching, fixed trial-order caliper, paired ranking, nuisance controls, and paired-label permutations. Retain prospective cue-cutoff features and descriptive response phases as distinct probes.
+- Introduce independent revoke-path authenticated liveness, clock/health watchdog, session/epoch isolation, explicit same-command re-proposals, and optional stricter recovered-frame freshness. Health alone cannot grant or revive credit.
+- Compare multiple recovery policies in common seeded fault cases, including asynchronous user-release phase, correlated path loss, delayed/stale witnesses and path-health failure. Measure newly affected episodes and one-sided uncertainty separately from throughput.
+- Keep all existing default paths unchanged; no neural-only authorization or real actuation. No raw EEG, derived individual records, or experimental outputs in repository.
+
 ## 8.9.0 — 2026-12-29
 
 - Add cue-aligned readiness-like slow voltage and central Beta spatial probes, a response-aligned descriptive audit, true recorded-channel quality checks before re-referencing, and a new frozen held-person cohort.
