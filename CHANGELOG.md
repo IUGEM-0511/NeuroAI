@@ -1,5 +1,13 @@
 # Changelog
 
+## 8.5.0 — 2026-12-29
+
+- Add native-clock voluntary reach/grasp diagnostics, independently guarded by synchronized acceleration, with long and short EEG window cohorts and a missing-marker exclusion.
+- Separate matched earlier/later execution timing and freely selected target classification; retain a separate external-stop comparison, not a self-chosen veto model.
+- Validate fitting day one versus held people and recorded later dates; compare slow voltage, Mu/Beta, paired baseline, nuisance signals, trial order and label permutations.
+- Add a research-only revocable virtual authorization gate with independent explicit confirmation, one-use tokens, cancellation priority, freshness/expiry, and fail-closed uncertainty.
+- Preserve the existing virtual command path and forbid operational promotion; no raw data, derived EEG features, or experiment outputs in the repository.
+
 ## 8.4.0 — 2026-12-29
 
 - Parse source-native stop-task markers and measured bilateral thumb EMG; match success/failure within subject, block, arrow and actual stop delay, without trial reuse.
