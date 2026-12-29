@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v8.9.0 — Cancellation evidence decomposition and virtual dual-path recovery
+
+Separate cue-aligned readiness-like slow voltage, spatial Beta and response-aligned descriptive changes on frozen fit/held cohorts. Retain same-block matching, negative controls, paired permutations and ordinary Go false-veto diagnostics. Add an independent revoke-only virtual path and fresh-epoch explicit re-confirmation after recoverable transport faults. Compare availability and post-release output under single-path, dual-path and experimental recovery policies; recovery is not admitted as a default. No prediction grants authorization, no actual device actuation. [Research protocol](docs/v8.9.0-revoke-recovery.md).
+
 ## v8.8.0 — Cancellation-specificity and independent authorization transport
 
 Freeze the old fitting cohort and test central Beta, spatial contrast, Mu, frontal Theta and nuisance probes on new people. Separate externally instructed withholding, normal responses and post-button rhythmic changes; none establish voluntary cancellation. Add a virtual-only, authenticated single-use heartbeat monitor with a receiver-side watchdog, strict epoch/sequence binding and same-tick revoke precedence; compare communication fault profiles without inferring real-world timing or safety. [Research protocol](docs/v8.8.0-authorization-transport.md).

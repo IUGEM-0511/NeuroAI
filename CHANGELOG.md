@@ -1,5 +1,12 @@
 # Changelog
 
+## 8.9.0 — 2026-12-29
+
+- Add cue-aligned readiness-like slow voltage and central Beta spatial probes, a response-aligned descriptive audit, true recorded-channel quality checks before re-referencing, and a new frozen held-person cohort.
+- Compare same-block matched and natural-prior outcomes, pre-cue, posterior, frontal, high-frequency, chronology and pair-permutation controls; measure false veto on ordinary Go responses.
+- Add a separate authenticated virtual revoke-only path with current and historical same-session epoch veto precedence. Recovery after communication faults requires a fresh same-command proposal and an explicitly signed current-epoch confirmation.
+- Simulate independent and correlated path failures, delayed and lost revoke, duplicate, reorder and jitter, evaluating availability and post-release output. Recovery remains experimental; no neural-only authorization or hardware use.
+
 ## 8.8.0 — 2026-12-29
 
 - Freeze the original fitting participants and evaluate Beta specificity on previously unevaluated held people, with within-block matching, paired permutation and nuisance controls.
