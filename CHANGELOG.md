@@ -1,5 +1,12 @@
 # Changelog
 
+## 9.7.0 — 2026-12-30
+
+- Add independent cumulative monotone plant-side reservations, bounded explicit renewal, stop/count verification and failure latching in virtual simulation only.
+- Verify historical baseline parity across 61 laws, 68-law development and held screens, 30 hidden counterfactuals and 880 early-withdrawal cases; retain quota bypass and false renewal counterexamples. No operational promotion.
+- Extend SenseFOG to ten participants with IMU/EMG nuisance controls, unique time brackets, walking-end proxy and history-only residualization. No true normal-stop distinction or neural authorization claim.
+- Keep participant-level features private; synchronize package and dashboard versions.
+
 ## 9.6.0 — 2026-12-29
 
 - Add deny-only virtual stage approval, single-use independent effect escrow, impact-specific transient/retained budgets, feedback count verification, and terminal revoke/stop handling. Separate transient exposure from retained effects.

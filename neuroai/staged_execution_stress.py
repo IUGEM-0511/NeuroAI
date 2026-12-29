@@ -17,7 +17,7 @@ CANDIDATES=("fixed_local","dynamic_local","dynamic_recovery","wait_local","wait_
 PROFILES=BASE+CANDIDATES
 HIDDEN=("hidden_common","common_unobservable","all_false_without_outage","common_false_consent","common_stale_after_edge","all_stop_paths_fault")
 
-def simulate(seed,law,release,kind,profile,parent):
+def simulate(seed,law,release,kind,profile,parent,*,plant_factory=StageEscrow):
     rng=np.random.default_rng(seed ^ 0x95D7)
     lag=int(rng.integers(1,4));brake=int(rng.integers(1,3))
     if law in ("declared_slow_path","slow_inhibit","hidden_slow_path"):lag=12
@@ -36,7 +36,7 @@ def simulate(seed,law,release,kind,profile,parent):
         if not governor.start(ticket,kind,DURATION,frame,parent_accepted=True,
               snapshot_verified=law!="unqualified_snapshot",elevated=law=="elevated_impact"):
             blocked+=1;continue
-        plant=StageEscrow(ticket)
+        plant=plant_factory(ticket)
         effect=[];restored=False;brake_started=None;coast=0;last_approval=None;cap_breaches=0;actual_stopped=True
         for now in range(frame,frame+DURATION+25):
             held=release is None or now<release+lag or false_hold
@@ -73,13 +73,18 @@ def simulate(seed,law,release,kind,profile,parent):
                     elif law=="escrow_overrun":
                         # Explicit physical counterexample: escrow fails and
                         # coast continues even if software reports stopped.
-                        effect.append(now);coast+=1;cap_breaches+=1
+                        if not hasattr(plant,"allow_extra_effect") or plant.allow_extra_effect(now):
+                            effect.append(now);coast+=1;cap_breaches+=1
+                        else:
+                            plant.halt();actual_stopped=True
                 if coast>=brake or len(effect)>=DURATION or (plant.stopped and law!="escrow_overrun"):
                     plant.halt();actual_stopped=True
             if d.command=="restore" and actual_stopped and law!="rollback_failure":restored=True
             state=governor.state
             if actual_stopped and state in ("completed","halted","rolled_back","fault"):break
         state=governor.state
+        if hasattr(plant,"finalize"):
+            plant.finalize(actual_stopped=actual_stopped,state=state,effects=len(effect))
         max_brake=max(max_brake,coast);stage_overruns+=cap_breaches;faults+=int(state=="fault")
         rollbacks+=int(restored)
         if not effect:blocked+=1;continue
