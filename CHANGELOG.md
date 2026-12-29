@@ -1,5 +1,13 @@
 # Changelog
 
+## 8.7.0 — 2026-12-29
+
+- Validate source hashes, native EEG trigger clock, stimulus/outcome consistency, and guarded past-only scalp rhythm windows.
+- Separate same-block instructed withholding and slow-execution proxies; evaluate matched and natural-prior held people against pre-cue, posterior, high-frequency, order and paired-label-permutation controls.
+- Reject invalid cross-date evidence; re-extract common-channel features from prior native-date movement-only recordings as an out-of-domain false-veto stress test.
+- Add the isolated continuous virtual authorization lease: explicit sequenced release/renewal, command binding, expiry, cancellation/stop precedence, no grant from neural evidence.
+- Replay observed behavioral revision times with simulated heartbeat loss and cancel delay. No true voluntary veto, subjective hesitation, real authorization or device latency is inferred.
+
 ## 8.6.0 — 2026-12-29
 
 - Validate native behavioral and neural sample clocks for decision-revision proxies; reject missing or inconsistent event times.
