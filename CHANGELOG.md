@@ -1,5 +1,13 @@
 # Changelog
 
+## 9.4.0 — 2026-12-29
+
+- Reproduce all 22 v9.3 execution-boundary deteriorations; separately stress the actual shifted emission boundary.
+- Add a declared topology screen for complete observation-path test coverage, shared fault domains and unknown manifests; distinguish diagnostic test paths from physical sensing assumptions.
+- Add a deny-only single-use virtual execution ticket, final locally modeled inhibit and staged emission, retaining independent human authorization, cancellation precedence and conservative fallback.
+- Directly acquire and checksum two previously unevaluated public MetaRDK intracranial HGA records; compare matched perceptual revision feature families and nuisance controls on a frozen historical training cohort. No true motor cancellation, scalp EEG or physical safety claim.
+- Preserve operational defaults; no raw or participant-level derived data committed.
+
 ## 9.3.0 — 2026-12-29
 
 - Reproduce all four v9.2.0 isolated-recovery deteriorations against the frozen cancellation tape.

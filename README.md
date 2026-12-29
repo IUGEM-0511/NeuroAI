@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v9.4.0 — Independent observation paths and execution-boundary constraints
+
+Add declared end-to-end observation-path coverage, known shared fault-domain rejection, and a deny-only virtual inhibit with single-use execution tickets. Reproduce the 22 v9.3 boundary deteriorations and compare immediate and staged emission at the actual execution time; a delay may move rather than remove the vulnerable boundary. Directly verify two new public MetaRDK sEEG HGA decision-revision records against a frozen fitting cohort; these are perceptual changes of mind, not verified voluntary motor cancellation. No physical actuator, neural authorization, or operational promotion. [Research protocol](docs/v9.4.0-path-coverage.md).
+
 ## v9.3.0 — Active authorization evidence diagnostics and execution-time observability
 
 Reproduce the four v9.2.0 isolation-profile risk deteriorations. Add independently nonce-bound active test-path readback and an optional two-input synchronous final-read gate requiring the same modeled receiver tick. Distinguish detectable stuck readback from a common false-consent fault that passes all tests, with matched counterfactual observations and propagation-delay sensitivity. No new verified spontaneous cancellation EEG, physical adapter or operational promotion. [Research protocol](docs/v9.3.0-active-health.md).
