@@ -1,5 +1,13 @@
 # Changelog
 
+## 9.2.0 — 2026-12-29
+
+- Reproduce all 28 v9.1.0 paired risk deteriorations and audit timing of previously generated authorization replies.
+- Add a separate recovery-epoch local witness requiring a fresh low/high transition, bounded dwell and sampling; support causal sampling after remote replies and optional local freshness.
+- Compare four experimental recovery policies, including terminal isolation of unresolved simultaneous path loss; evaluate independent seeded replays and undetectable common false affirmation.
+- Audit public choice-task event metadata, distinguishing observable response trajectories from true voluntary cancellation. No new neural training or raw data publication.
+- No candidate passes risk admission; default paths remain unchanged. No device actuation or physical safety certification.
+
 ## 9.1.0 — 2026-12-29
 
 - Audit previously evaluated EEG speed/withholding proxies with matched same-marker Go speed pairs, cross-condition probes, fitting-only discriminant projection and paired permutation control. No claim of voluntary cancellation.
