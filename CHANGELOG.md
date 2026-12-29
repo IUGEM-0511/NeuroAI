@@ -1,5 +1,13 @@
 # Changelog
 
+## 9.3.0 — 2026-12-29
+
+- Reproduce all four v9.2.0 isolated-recovery deteriorations against the frozen cancellation tape.
+- Add per-frame two-identity nonce-bound active test-path readback and optional new direct local reads at virtual execution; fail closed on missing, malformed, replayed or mismatched evidence.
+- Compare recovery-only diagnostics, recovery-only final read and full-frame diagnostic/commit profiles on paired synthetic cases; keep original stop monitoring in every candidate.
+- Explicitly test detectable stuck readback and an upstream false-consent scenario with identical modeled observations under held and released conditions.
+- Audit public IACKD EEG-hand kinematics event metadata, which represents cued visuomotor conflicts, not autonomous cancellation. No neural model training or operational promotion.
+
 ## 9.2.0 — 2026-12-29
 
 - Reproduce all 28 v9.1.0 paired risk deteriorations and audit timing of previously generated authorization replies.

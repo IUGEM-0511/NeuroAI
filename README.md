@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v9.3.0 — Active authorization evidence diagnostics and execution-time observability
+
+Reproduce the four v9.2.0 isolation-profile risk deteriorations. Add independently nonce-bound active test-path readback and an optional two-input synchronous final-read gate requiring the same modeled receiver tick. Distinguish detectable stuck readback from a common false-consent fault that passes all tests, with matched counterfactual observations and propagation-delay sensitivity. No new verified spontaneous cancellation EEG, physical adapter or operational promotion. [Research protocol](docs/v9.3.0-active-health.md).
+
 ## v9.2.0 — Independent local reauthorization and fault isolation
 
 Reproduce the 28 v9.1.0 deteriorating cancellation cases; add an independently sampled, epoch-bound fresh release/press rearm witness, causal post-reply sampling, freshness gating and joint-path-loss isolation. Paired fault replay shows a residual availability/risk trade-off; no candidate meets the risk admission criterion. Audit a real choice-task dataset's event and behavior metadata without relabeling mouse trajectories as voluntary vetoes. No newly acquired true-cancellation EEG, physical sensor or operational promotion. [Research protocol](docs/v9.2.0-local-reauthorization.md).

@@ -1,0 +1,315 @@
+"""Paired v9.3 virtual probe and final-read stress. Synthetic evidence only."""
+import argparse,json
+from collections import defaultdict
+from pathlib import Path
+import numpy as np
+from .active_health import ActiveLocalAuthorization, CommitSample, diagnostic_reply
+from .async_authorization import AsyncAuthorization, LocalStop, answer, revoke
+from .async_stress import PRIMARY,HEALTH,STEP,FRAME,LEAD,END,SCENARIOS as V91_SCENARIOS
+from .local_reauthorization import RearmWitness
+from .local_recovery_stress import SCENARIOS, EXTRA, ISOLATED, replay, path_delay,cases,worse
+from .sustained_stress import compare,summarize
+
+DIAG_KEYS=(b"virtual-diagnostic-key-93-a",b"virtual-diagnostic-key-93-b")
+POLICIES=("diagnostic_recovered","diagnostic_commit_recovered","diagnostic_commit_all")
+BASE=("local_no_recovery","network_no_recovery",ISOLATED)
+NEW={"diagnostic_stuck_high":"main_outage","diagnostic_stuck_low":"main_outage",
+     "diagnostic_loss":"main_outage","diagnostic_delay":"main_outage",
+     "diagnostic_replay":"variable_delay","commit_reader_loss":"main_outage",
+     "commit_cached_sample":"variable_delay","slow_commit_readback":"variable_delay",
+     "common_unobservable":"all_false_without_outage"}
+ALL_SCENARIOS=SCENARIOS+("all_false_without_outage",)+tuple(NEW)
+
+def replay_active(seed, scenario, policy, release, *, trace=False, commit_lag_override=None):
+    # Additional laws have a matching v9.2 transport tape; they alter
+    # diagnostic/commit observations only unless explicitly documented.
+    source=NEW.get(scenario,scenario)
+    if policy not in POLICIES:
+        return replay(seed,source,policy,release,trace=trace)
+    law=scenario
+    scenario=source
+    candidate=True
+    old_scenario=EXTRA.get(scenario,scenario)
+    rng = np.random.default_rng(seed)
+    tape = rng.random((1501, 9))
+    # Offset is deliberately large. Independent bounded oscillator drift,
+    # varying remote processing time and scheduler sampling are modeled.
+    ro, so, lo = rng.integers(1000, 1000000, size=3)
+    rr, sr, lr = 1 + rng.uniform(-.001, .001, size=3)
+    if scenario == "offset_drift":
+        rr, sr, lr = 1.02, .98, 1.01  # exaggerated stress, not hardware spec
+    def rc(t):
+        return int(ro+min(t,510)*rr) if scenario=="receiver_clock_stall" else int(ro+t*rr)-(100 if scenario=="receiver_clock_reversal" and t>=510 else 0)
+    def lc(t):
+        return int(lo+min(t,510)*lr) if scenario=="local_clock_stall" else int(lo+t*lr)-(100 if scenario=="local_clock_reversal" and t>=510 else 0)
+    def sc(t): return int(so+t*sr)
+    local = LocalStop(20)
+    n = 0
+    def nonce():
+        nonlocal n
+        n += 1
+        return f"test-{seed:012d}-{n:06d}"
+    if candidate:
+        rearm=RearmWitness(timeout=20,response_budget=250,low_dwell=5)
+        m=ActiveLocalAuthorization(PRIMARY,HEALTH,f"async-case-{seed:012d}",local,rearm,
+            budget=48,nonce_factory=nonce,after_reply=True,isolate_common=True,
+            diagnostic_keys=DIAG_KEYS,scope="all" if policy=="diagnostic_commit_all" else "recovered",
+            final_read=policy!="diagnostic_recovered")
+    else:
+        m=AsyncAuthorization(PRIMARY,HEALTH,f"async-case-{seed:012d}",local,
+                             budget=48,nonce_factory=nonce)
+    # A fourth modeled clock and independent input response delay. The
+    # extra RNG does not alter the original v9.1 tape or clock draws.
+    extra_rng=np.random.default_rng(seed ^ 0x91A2)
+    ao=int(extra_rng.integers(1000,1000000))
+    ar=float(1+extra_rng.uniform(-.001,.001))
+    aphase=int(extra_rng.integers(0,STEP))
+    reaction=int(extra_rng.integers(35,66))
+    off_delay=int(extra_rng.integers(7,16))
+    alag=int(extra_rng.integers(1,12))
+    def ac(t):
+        return int(ao+(min(t,510) if scenario=="rearm_clock_stall" else t)*ar)
+    # Independent modeled transducer propagation (not human measurements).
+    # Neither direct adapter may return the true hidden release label.
+    fast_rng=np.random.default_rng(seed ^ 0x93D1)
+    commit_lags=tuple(int(x) for x in fast_rng.integers(1,7,size=2))
+    if law=="slow_commit_readback":
+        commit_lags=tuple(int(x) for x in fast_rng.integers(8,21,size=2))
+    if commit_lag_override is not None:
+        if type(commit_lag_override) is not int or commit_lag_override<0:
+            raise ValueError("nonnegative modeled propagation")
+        commit_lags=(commit_lag_override,commit_lag_override)
+    # The all-false diagnostic-bypass case deliberately matches the normal
+    # readback pattern while every consent input falsely remains affirmative.
+    test_bypass=law=="common_unobservable"
+    probe_count=probe_failed=commit_count=0
+    last_probes={}
+    previous_commit=None
+    prompt_time=None
+    confirm_after=None
+    rearm_pressed=False
+    evidence={}
+    scheduled_revokes=[]
+    late_details=[]
+    observed_frames=[]
+    ignored_old=0
+    m.begin(rc(0), "left")
+    recover = candidate or (policy.endswith("_recovery") and not policy.endswith("_no_recovery"))
+    independent = True  # all v9.3 candidates retain the v9.2 independent stop
+    queue = defaultdict(list)
+    sent = set()
+    frames = list(range(FRAME, END, FRAME))
+    challenges = {f-LEAD:f for f in frames}
+    late = good = intended = recoveries = accepted = 0
+    latest = first_stop = None
+    local_latch = None
+    wake = rng.integers(0, STEP)
+    local_delay = int(rng.integers(1, 12)) if scenario != "local_slow_release" else int(rng.integers(15, 46))
+    release_epoch = None
+    def schedule(d, t, item):
+        if d is not None and t+d <= 1500:
+            queue[t+d].append(item)
+    for t in range(0, END+200):
+        active = t < END and (release is None or t < release)
+        if release is not None and t == release:
+            release_epoch = m.epoch
+            for path, key in enumerate((PRIMARY, HEALTH)):
+                rd=path_delay(scenario,old_scenario,t,tape[t,path],path,"revoke")
+                if trace:scheduled_revokes.append(None if rd is None else t+rd)
+                schedule(rd,t,("revoke",path,revoke(key,m.session,release_epoch,"left")))
+        # Local watchdog is independently clocked and runs every virtual ms.
+        # Without local intervention, the comparison arm models a constant
+        # held input; this is an ablation, not a deployable configuration.
+        if t % STEP == wake:
+            loss = independent and scenario=="local_sample_loss" and 300<=t<650
+            stuck = independent and (scenario in ("local_stuck_held","all_stop_paths_fault") or scenario in ("common_stale_after_edge","common_false_consent","all_false_without_outage"))
+            held = True if not independent or stuck else (release is None or t < release+local_delay)
+            if not loss:
+                local.observe(lc(t), t, held)
+        local.tick(lc(t))
+        if local.latched and local_latch is None:local_latch=t
+        if candidate:
+            if m.prompt is not None and t%STEP==aphase:
+                # User response to the local rearm prompt is scripted;
+                # confirmation is a separate deliberate action, not a
+                # predicted EEG label nor a value derived from stop input.
+                if not rearm_pressed and t>=confirm_after and active:
+                    rearm_pressed=True
+                held=((t<prompt_time+off_delay and active) or rearm_pressed) and (release is None or t<release+alag)
+                if scenario=="rearm_stuck_high":held=True
+                if scenario=="rearm_stuck_low":held=False
+                if scenario in ("common_stale_after_edge","common_false_consent"):
+                    held=(t<prompt_time+off_delay and active) or rearm_pressed
+                if scenario!="rearm_sample_loss":
+                    rearm.observe(ac(t),t,m.prompt,held,
+                        integrity_ok=scenario!="rearm_integrity_fault")
+            rearm.tick(ac(t))
+        # Forward challenge arrival and reply creation are event-scheduled
+        # separately; sender waits its own clock. The witness checks actual
+        # simulated hold at reply creation, never predicts future release.
+        for kind,path,obj in queue.pop(t,()):
+            if kind == "request":
+                # Independent remote-clock reaction time, in sender ticks.
+                wait = int(19+10*tape[t,4]) if obj.kind=="confirm" else int(1+3*tape[t,4])
+                target = sc(t) + wait
+                qt=t+1
+                while sc(qt)<target:qt+=1
+                queue[qt].append(("make",path,obj))
+            elif kind == "make":
+                key=(PRIMARY,HEALTH)[path]
+                reply=answer(obj,key,explicit_hold=active or (scenario in ("common_false_consent","all_false_without_outage") and t<END))
+                if trace and reply is not None:
+                    evidence[obj.nonce]={"made":t,"epoch":obj.epoch,"kind":obj.kind}
+                if reply is not None:
+                    d=path_delay(scenario,old_scenario,t,tape[t,2+path],path,"reply")
+                    if trace:evidence[obj.nonce]["arrival"]=None if d is None else t+d
+                    schedule(d,t,("reply"+str(path),path,reply))
+                    if scenario=="duplicate_reorder" and d is not None:
+                        schedule(d+95,t,("reply"+str(path),path,reply))
+            elif kind=="diagnostic":
+                sent.add((kind,path,obj))
+            else:
+                # Aggregate deliveries until the next receiver poll.
+                sent.add((kind,path,obj))
+        if t%STEP!=0:
+            continue
+        pr=[o for k,p,o in sent if k=="revoke" and p==0]
+        hr=[o for k,p,o in sent if k=="revoke" and p==1]
+        p=[o for k,j,o in sent if k=="reply0"]
+        h=[o for k,j,o in sent if k=="reply1"]
+        diagnostics=[o for k,j,o in sent if k=="diagnostic"]
+        sent.clear()
+        before=m.state
+        if trace:
+            for r in p+h:
+                if r.challenge.epoch<m.epoch:ignored_old+=1
+                if r.challenge.nonce in evidence:evidence[r.challenge.nonce]["poll"]=t
+        m.receive(rc(t),p,h,pr,hr)
+        if diagnostics:m.observe_diagnostics(rc(t),diagnostics)
+        if release is not None and t>=release and first_stop is None and m.state=="stopped":
+            first_stop=t-release
+        if t in challenges:
+            if recover and m.state=="stopped" and not m.terminal:
+                try:
+                    if candidate:
+                        m.recover(rc(t),"left",lc(t),rearm_now=ac(t))
+                        prompt_time=t
+                        confirm_after=t+reaction
+                        rearm_pressed=False
+                    else:m.recover(rc(t),"left",lc(t))
+                    recoveries+=1
+                except ValueError:pass
+            challenges_now=m.issue(rc(t),challenges[t]//FRAME,rearm_now=ac(t)) if candidate else m.issue(rc(t),challenges[t]//FRAME)
+            for c in challenges_now:
+                path=int(c.kind=="health")
+                schedule(path_delay(scenario,old_scenario,t,tape[t,6+path],path,"request"),t,("request",path,c))
+            for i,probe in m.probes.items():
+                probe_count+=1
+                observed=probe.pattern
+                # A test that traverses a stuck readback path cannot return
+                # both levels. A bypassed path is a different fault law.
+                stuck_high=(scenario in ("local_stuck_held","all_stop_paths_fault","common_stale_after_edge","common_false_consent","all_false_without_outage") and i==0) or (scenario in ("rearm_stuck_high","common_stale_after_edge","common_false_consent","all_false_without_outage") and i==1)
+                if law=="diagnostic_stuck_high" and i==1:stuck_high=True
+                if not test_bypass and stuck_high:observed=(1,)*len(observed)
+                if (scenario=="rearm_stuck_low" or law=="diagnostic_stuck_low") and i==1:observed=(0,)*len(observed)
+                reply=diagnostic_reply(probe,DIAG_KEYS[i],observed)
+                if observed!=probe.pattern:probe_failed+=1
+                d=4+int(8*tape[t,i])
+                if law=="diagnostic_loss" and i==1:d=None
+                if law=="diagnostic_delay" and i==1:d=70
+                if law=="diagnostic_replay" and i in last_probes:reply=last_probes[i]
+                last_probes[i]=diagnostic_reply(probe,DIAG_KEYS[i],observed)
+                schedule(d,t,("diagnostic",i,reply))
+        if t in frames:
+            was=m.state
+            issued=dict(m.pending) if trace else {}
+            observed=set(m.received) if trace else set()
+            commit_observation=[]
+            proof_snapshot=dict(remote=sorted(m.received),test_proofs=sorted(m.proved),
+                  local_state=local.reason,local_sample=local.sequence,
+                  rearm_state=rearm.state,rearm_sample=rearm.sequence,epoch=m.epoch,state=m.state) if trace else None
+            def reader(session,epoch,command,frame,nonce,now):
+                nonlocal commit_count,previous_commit
+                commit_count+=1
+                samples=[]
+                for i,lag in enumerate(commit_lags):
+                    # A synchronous *read* can have physical propagation
+                    # lag. Neither sample is simply the current truth.
+                    held=release is None or t<release+lag
+                    if epoch>1 and i==1:held=held and rearm_pressed
+                    if i==0 and scenario in ("local_stuck_held","all_stop_paths_fault","common_stale_after_edge","common_false_consent","all_false_without_outage"):held=True
+                    if i==1 and scenario in ("rearm_stuck_high","common_stale_after_edge","common_false_consent","all_false_without_outage"):held=True
+                    integrity=not (law=="commit_reader_loss" and i==1)
+                    samples.append(CommitSample(session,epoch,command,frame,nonce,i,now,t,held,integrity))
+                ans=tuple(samples)
+                if law=="commit_cached_sample" and previous_commit is not None:ans=previous_commit
+                previous_commit=tuple(samples)
+                if trace:commit_observation.extend((s.sensor,s.now,s.sequence,s.held,s.integrity_ok) for s in ans)
+                return ans
+            output=m.virtual_frame(rc(t),t//FRAME,lc(t),predicted="left",quality_ok=True,
+                                   revision_clear=True,rearm_now=ac(t),reader=reader,receiver_clock=lambda:rc(t))
+            if trace:observed_frames.append(dict(t=t,**proof_snapshot,commit=commit_observation,output=output))
+            accepted+=int(was=="proposed" and m.state=="authorized" and m.epoch>1)
+            intended+=int(active);good+=int(active and output)
+            if release is not None and t>=release and output:
+                late+=1;latest=t-release
+                if trace:
+                    late_details.append(dict(t=t,release=release,epoch=m.epoch,
+                        primary=evidence.get(issued.get("confirm",issued.get("permit")).nonce,{}) if "confirm" in issued or "permit" in issued else {},
+                        health=evidence.get(issued["health"].nonce,{}) if "health" in issued else {},
+                        both_received=sorted(observed),local_last=local.last,
+                        local_sample_age=lc(t)-local.last,local_detect_delay=local_delay,
+                        local_stuck=stuck,revokes_arrival=scheduled_revokes[:],
+                        ignored_old_epoch_replies=ignored_old,
+                        rearm_state=rearm.state if candidate else None,
+                        rearm_sample_age=ac(t)-rearm.last if candidate and rearm.last is not None else None,
+                        commit_lags=commit_lags,diagnostic_reason=m.diag_reason))
+    result=dict(intended=intended,good=good,late=late,latest=latest,first_stop=first_stop,
+                recoveries=recoveries,accepted=accepted,local_latch=local_latch,
+                probe_count=probe_count,probe_failed=probe_failed,commit_count=commit_count,
+                diagnostic_reason=m.diag_reason,commit_lags=commit_lags)
+    if trace:result.update(late_details=late_details,ignored_old=ignored_old,observed_frames=observed_frames)
+    return result
+
+
+def run(n,seed):
+    pair=cases(n,seed);rows={}
+    for s in ALL_SCENARIOS:
+        groups={};summary={}
+        for p in BASE+POLICIES:
+            outcomes=[(rel,replay_active(k,s,p,rel)) for k,rel in pair]
+            normal=[x for rel,x in outcomes if rel is None];cancel=[x for rel,x in outcomes if rel is not None]
+            groups[p]=cancel
+            summary[p]=summarize(normal,cancel)
+            if p in POLICIES:
+                for key in ("probe_count","probe_failed","commit_count"):
+                    summary[p][key]=sum(x[key] for _,x in outcomes)
+        screens={}
+        for p in (ISOLATED,)+POLICIES:
+            screens[p]=dict(vs_local_no_recovery=compare(groups[BASE[0]],groups[p]),
+                vs_network_no_recovery=compare(groups[BASE[1]],groups[p]),
+                vs_v92_isolated=compare(groups[ISOLATED],groups[p]),
+                normal_gain=summary[p]["normal_fraction"]-summary[BASE[0]]["normal_fraction"])
+        rows[s]=dict(policies=summary,screens=screens)
+    totals={}
+    for p in (ISOLATED,)+POLICIES:
+        comparisons=[r["screens"][p] for r in rows.values()]
+        old=[rows[s]["screens"][p] for s in SCENARIOS+("all_false_without_outage",)]
+        macro_gain=float(np.mean([r["normal_gain"] for r in comparisons]))
+        no_increase=all(r["vs_local_no_recovery"]["observed_no_increase"] and r["vs_network_no_recovery"]["observed_no_increase"] for r in comparisons)
+        totals[p]=dict(macro_normal_gain=macro_gain,
+            v92_scenarios_gain=float(np.mean([r["normal_gain"] for r in old])),
+            worse_vs_local=sum(r["vs_local_no_recovery"]["worse_episodes"] for r in comparisons),
+            worse_vs_network=sum(r["vs_network_no_recovery"]["worse_episodes"] for r in comparisons),
+            absolute_affected=sum(r["policies"][p]["affected_episodes"] for r in rows.values()),
+            absolute_post_release_frames=sum(r["policies"][p]["post_release_frames"] for r in rows.values()),
+            observed_no_increase=no_increase, positive_macro_gain=macro_gain>0,
+            observed_pass=no_increase and macro_gain>0)
+    return dict(version="9.3.0",scope="synthetic, no physical data",seed=seed,episodes_per_scenario=n,
+                scenarios=rows,policy_screens=totals,operational_admission=False)
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--episodes",type=int,default=100);p.add_argument("--seed",type=int,default=932)
+    args=p.parse_args()
+    args.output.write_text(json.dumps(run(args.episodes,args.seed),indent=2)+"\n")
