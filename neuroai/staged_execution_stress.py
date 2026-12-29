@@ -17,7 +17,7 @@ CANDIDATES=("fixed_local","dynamic_local","dynamic_recovery","wait_local","wait_
 PROFILES=BASE+CANDIDATES
 HIDDEN=("hidden_common","common_unobservable","all_false_without_outage","common_false_consent","common_stale_after_edge","all_stop_paths_fault")
 
-def simulate(seed,law,release,kind,profile,parent,*,plant_factory=StageEscrow):
+def simulate(seed,law,release,kind,profile,parent,*,plant_factory=StageEscrow,action_duration=None):
     rng=np.random.default_rng(seed ^ 0x95D7)
     lag=int(rng.integers(1,4));brake=int(rng.integers(1,3))
     if law in ("declared_slow_path","slow_inhibit","hidden_slow_path"):lag=12
@@ -32,18 +32,20 @@ def simulate(seed,law,release,kind,profile,parent,*,plant_factory=StageEscrow):
     risk=envelope(kind,law=="elevated_impact")
     first_latch=parent.get("local_latch")
     for frame in parent["emissions"]:
-        ticket=Dispatch("episode:"+str(seed),frame,"frame:"+str(frame),frame,frame+DURATION+2)
-        if not governor.start(ticket,kind,DURATION,frame,parent_accepted=True,
+        duration=DURATION if action_duration is None else action_duration(frame)
+        if type(duration) is not int or not 1<=duration<=DURATION:raise ValueError("virtual duration")
+        ticket=Dispatch("episode:"+str(seed),frame,"frame:"+str(frame),frame,frame+duration+2)
+        if not governor.start(ticket,kind,duration,frame,parent_accepted=True,
               snapshot_verified=law!="unqualified_snapshot",elevated=law=="elevated_impact"):
             blocked+=1;continue
         plant=plant_factory(ticket)
         effect=[];restored=False;brake_started=None;coast=0;last_approval=None;cap_breaches=0;actual_stopped=True
-        for now in range(frame,frame+DURATION+25):
+        for now in range(frame,frame+duration+25):
             held=release is None or now<release+lag or false_hold
             sample=Readback(ticket,now,now,held,law not in ("monitor_bad_integrity","inhibit_stuck"))
             if law in ("monitor_gap","inhibit_dropout","local_sample_loss") and (now+phase)%11==0:sample=None
             if law=="monitor_replay" and now>frame and (now+phase)%11==0:sample=Readback(ticket,now-1,now-1,held,True)
-            boundary=governor.state=="running" and governor.issued==governor.target and governor.issued<DURATION
+            boundary=governor.state=="running" and governor.issued==governor.target and governor.issued<duration
             approval=StageApproval(ticket,governor.stage+1,now,now,held,True) if boundary else None
             if boundary and law=="stage_approval_gap" and (now+phase)%7==0:approval=None
             if boundary and law=="stage_approval_replay" and last_approval is not None and (now+phase)%3==0:approval=last_approval
@@ -67,7 +69,7 @@ def simulate(seed,law,release,kind,profile,parent,*,plant_factory=StageEscrow):
                 plant.revoke()
                 if not actual_stopped and brake_started is None:brake_started=now
             if brake_started is not None and not actual_stopped:
-                if coast<brake and len(effect)<DURATION:
+                if coast<brake and len(effect)<duration:
                     ok=plant.effect(now)
                     if ok:effect.append(now);coast+=1
                     elif law=="escrow_overrun":
@@ -77,7 +79,7 @@ def simulate(seed,law,release,kind,profile,parent,*,plant_factory=StageEscrow):
                             effect.append(now);coast+=1;cap_breaches+=1
                         else:
                             plant.halt();actual_stopped=True
-                if coast>=brake or len(effect)>=DURATION or (plant.stopped and law!="escrow_overrun"):
+                if coast>=brake or len(effect)>=duration or (plant.stopped and law!="escrow_overrun"):
                     plant.halt();actual_stopped=True
             if d.command=="restore" and actual_stopped and law!="rollback_failure":restored=True
             state=governor.state
@@ -92,11 +94,11 @@ def simulate(seed,law,release,kind,profile,parent,*,plant_factory=StageEscrow):
         late=[t for t in effect if release is not None and t>=release]
         if late:
             affected_actions+=1;post_units+=len(late);retained+=0 if restored else len(late)
-            post_starts+=int(effect[0]>=release);post_complete+=int(len(effect)==DURATION)
+            post_starts+=int(effect[0]>=release);post_complete+=int(len(effect)==duration)
             last_delay=max(last_delay,late[-1]-release+1);max_transient=max(max_transient,len(late))
             residual=0 if restored else len(late);max_retained=max(max_retained,residual)
             transient_violation|=len(late)>risk.transient;retained_violation|=residual>risk.retained
-        completed+=int(state=="completed" and len(effect)==DURATION and not restored and (release is None or effect[-1]<release))
+        completed+=int(state=="completed" and len(effect)==duration and not restored and (release is None or effect[-1]<release))
         traces.append(dict(start=frame,effect=effect,state=state,restored=restored,actual_stopped=actual_stopped,
              coast=coast,cap_breaches=cap_breaches))
     return dict(completed=completed,starts=starts,blocked=blocked,post_units=post_units,

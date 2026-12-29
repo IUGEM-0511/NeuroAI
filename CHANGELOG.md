@@ -1,5 +1,12 @@
 # Changelog
 
+## 9.8.0 — 2026-12-30
+
+- Add exact heterogeneous virtual action demand, redundant monotone quota ledgers and independent extra-action confirmation, with elevated-effect cost and explicit shared-reset / bypass counterexamples.
+- Compare paired development/held fault tapes, early withdrawal and legacy exact regression; no safer default recovery policy demonstrated.
+- Audit newly acquired Fischer 2017 EEG/EMG/kinematics, planned terminal pressure taps and cue-triggered successful/failed stopping; detect strong task-time and movement confounds. Reuse SenseFOG checkpoint for cross-fitted motion/EMG residualization; no neural authorization or causality claim.
+- Retain private research data outside GitHub; synchronize package/dashboard versions.
+
 ## 9.7.0 — 2026-12-30
 
 - Add independent cumulative monotone plant-side reservations, bounded explicit renewal, stop/count verification and failure latching in virtual simulation only.

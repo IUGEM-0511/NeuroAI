@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v9.8.0 — Minimal sufficient virtual execution limits and independent stop evidence
+
+Compare exact vs padded action reservations under the same heterogeneous virtual workload; intersect independent retained ledgers, reject unknown state and require fresh explicit confirmation for extra actions. Across 82 fault laws and 2,420 early-withdrawal cases, all-ledger stale restoration / physical bypass defeat limits, and extra-action recovery is not risk-neutral. Audit newly downloaded Fischer 2017 private-research EEG/EMG/kinematics with planned final pressure taps and cue-triggered stopping; strong timing confounds fail neural-evidence admission. Reanalyze SenseFOG by participant cross-fitting. No real actuator, default promotion or participant-level data. [Research protocol](docs/v9.8.0-minimal-execution.md).
+
 ## v9.7.0 — Stop-evidence deconfounding and cumulative virtual-effect limits
 
 Add independent monotone whole-action quota with explicit bounded renewal, retained effect counts and fail-closed state-loss handling. Compare 68 paired fault laws and 880 early-withdrawal cases; independent quota bypass remains a counterexample, and caps sharply limit normal completion. Extend SenseFOG to ten participants using raw EEG/EMG, synchronized inertial data and one author-aligned derivative; time-bracketed walking-end controls and training-only nuisance regression do not establish autonomous cancellation. No default-policy change or real actuator. [Research protocol](docs/v9.7.0-cumulative-quota.md).
