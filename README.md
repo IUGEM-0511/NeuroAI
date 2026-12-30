@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v9.9.0 — Independent durable execution state and condition-matched stop evidence
+
+Add an explicitly provisioned, fail-closed write-ahead execution journal with a retained high-water anchor, no automatic reset or reservation refund, actual subprocess restart tests, and paired common rollback / write omission / bypass fault screens. No candidate is operationally promoted: all-root rollback after restart and physically bypassed gates remain counterexamples, and exact-action recovery increases risk in some cases. Re-estimate cessation with synchronized EMG/goniometer/pressure and independently test six newly downloaded public STOP/IGNORE EEG/EMG participants; the same-cue comparisons fail neural-specific admission. No raw or individual features and no hardware adapter. [Research protocol](docs/v9.9.0-persistent-execution.md).
+
 ## v9.8.0 — Minimal sufficient virtual execution limits and independent stop evidence
 
 Compare exact vs padded action reservations under the same heterogeneous virtual workload; intersect independent retained ledgers, reject unknown state and require fresh explicit confirmation for extra actions. Across 82 fault laws and 2,420 early-withdrawal cases, all-ledger stale restoration / physical bypass defeat limits, and extra-action recovery is not risk-neutral. Audit newly downloaded Fischer 2017 private-research EEG/EMG/kinematics with planned final pressure taps and cue-triggered stopping; strong timing confounds fail neural-evidence admission. Reanalyze SenseFOG by participant cross-fitting. No real actuator, default promotion or participant-level data. [Research protocol](docs/v9.8.0-minimal-execution.md).

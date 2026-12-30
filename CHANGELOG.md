@@ -1,5 +1,12 @@
 # Changelog
 
+## 9.9.0 — 2026-12-30
+
+- Add explicitly provisioned persistent write-ahead journals, retained high-water anchor, pre-effect charging, clean-restart replay rejection and ambiguous active-action denial. Test real file/process crash, missing history, torn writes and coordinated rollback limits.
+- Extend frozen paired virtual stress with 11 storage/restart laws, early-release audit and exact prior parity; no automatic risk-neutral recovery promotion.
+- Re-estimate physical cessation retrospectively with synchronized EMG and motion; exclude time from neural residualization and retain isolated time probes. Newly acquire six OSF STOP/IGNORE EEG/EMG participants, verify files/events, and compare same-cue successful/failed stops against attention-capture controls. No verified autonomous-cancellation or physical device safety claim.
+- Synchronize package/dashboard version and retain private aggregate outputs outside GitHub.
+
 ## 9.8.0 — 2026-12-30
 
 - Add exact heterogeneous virtual action demand, redundant monotone quota ledgers and independent extra-action confirmation, with elevated-effect cost and explicit shared-reset / bypass counterexamples.
