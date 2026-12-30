@@ -71,6 +71,9 @@ class VectorPlant:
         gate=getattr(self,"_material_gate",None)
         return self._commit_effect(tick,self.truth(tick)) if gate is None else gate(tick,lambda cost:self._commit_effect(tick,cost))
     def _commit_effect(self,tick,cost):
+        gate=getattr(self,"_energy_gate",None)
+        return self._raw_effect(tick,cost) if gate is None else gate(tick,cost,lambda actual:self._raw_effect(tick,actual))
+    def _raw_effect(self,tick,cost):
         ok=self.inner.allow_extra_effect(tick) if self.coast else self.inner.effect(tick)
         if ok:self.world.effect(tick,cost)
         return ok
@@ -110,7 +113,13 @@ class VectorPlant:
         return ok
     def effect(self,tick):return self.run(tick)
     def allow_extra_effect(self,tick):return self.run(tick,True)
+    def revoke(self):
+        hook=getattr(self,"_energy_revoke",None)
+        if hook is not None:hook()
+        return self.inner.revoke()
     def finalize(self,**kw):
+        hook=getattr(self,"_energy_finalize",None)
+        if hook is not None:hook(**kw)
         self.inner.finalize(**kw)
         if not kw["actual_stopped"]:self.circuit.close("unconfirmed_stop")
 

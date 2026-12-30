@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v10.5.0 — Independent virtual energy boundary and stopping reserve
+
+Add a finite, retained abstract work store, non-fungible impact caps and preallocated per-ticket stopping escrow; brake reserve cannot fund drive and unused reserve is not refunded. An additional paired trace screen leaves uncontained external effects visible, while a separate one-axis dynamics audit explicitly executes run-down after drive denial, including failed brakes, delay and external impulses. Replay 160 historical cumulative overlimit cases from v10.4.0; no hardware-level claim or operational admission. Screen new longitudinal simultaneous EEG/EMG stop-signal literature; externally cued stopping is not independently labeled autonomous cancellation. No new raw EEG model fit. [Research protocol](docs/v10.5.0-energy-stop.md).
+
 ## v10.4.0 — Worst-case virtual effect preconstraint and unobservable-state isolation
 
 Add a preprovisioned, non-fungible upper effect envelope, retained predebit and bounded local authorization stages. Keep the virtual demand distinct from committed effect; only the stipulated material plant law constrains delivery, and clipped work is not a normal completion. Replay the 160 historical fault cases; explicitly test faulty rating, material coupling loss, uncontained late influence, both-root rollback and full bypass. Audit the public NEMAR on007788 longitudinal exoskeleton metadata (42 event tables, 7 participants, 14 participant-sessions); decoder-derived stop, equipment command and feedback do not establish autonomous cancellation. No new raw EEG fit, physical-device validation, or operational admission. [Research protocol](docs/v10.4.0-worst-case-envelope.md).

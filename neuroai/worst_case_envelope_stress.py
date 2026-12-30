@@ -115,10 +115,13 @@ class MaterialState:
         plant._material_gate=gate
         return plant
 
-def simulate(seed,law,release,kind,profile,parent):
+def simulate(seed,law,release,kind,profile,parent,*,energy_extension=None):
     state=MaterialState(seed,law,release,profile)
     p="terminal_fixed" if profile in ("terminal_v103","material_fixed1") else "terminal_typed"
-    row=old(seed,proxy(law),release,kind,p,parent,material_extension=state.attach)
+    def attach(plant,plan,n):
+        plant=state.attach(plant,plan,n)
+        return plant if energy_extension is None else energy_extension(plant,plan,n,state)
+    row=old(seed,proxy(law),release,kind,p,parent,material_extension=attach)
     # Exact same prior trace criterion; discount completed actions if any
     # underlying demand was physically clipped. A stopped or truncated pulse
     # is never called an unmodified normal completion.

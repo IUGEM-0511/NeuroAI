@@ -1,5 +1,13 @@
 # Changelog
 
+## 10.5.0 — 2026-12-30
+
+- Add an independent stipulated retained work store and predebit full stopping escrow; deny unsafe new motion without destroying the active brake allocation.
+- Explicitly separate controlled drive from out-of-envelope external effects and count unreserved stopping attempts rather than reporting a fictional stop.
+- Add a separate dimensionless one-axis automatic run-down audit with finite supply, independent travel limits, fault injection and state-conditioned reserve candidates.
+- Reproduce the 160 v10.4.0 cumulative overlimit cases; test common reset, coupling failure, braking faults, external force and full bypass. Keep default decoder and authority unchanged.
+- Screen concurrent EEG/EMG longitudinal stop-signal and intentional-inhibition studies; no new qualified matched voluntary cancellation waveform dataset or raw EEG fit.
+
 ## 10.4.0 — 2026-12-30
 
 - Add retained worst-case virtual effect predebit, immutable provisioned rating, bounded local-stage renewal and deny-only execution request binding.
