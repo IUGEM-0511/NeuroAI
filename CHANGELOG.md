@@ -1,5 +1,13 @@
 # Changelog
 
+## 10.7.0 — 2026-12-30
+
+- Add a lightweight model and safety-layer catalog, typed SDK evidence adapter, explicit shared label vocabulary and new offline catalog/integration CLI commands.
+- Integrate existing continuous authorization, fixed local drive envelope and stop escrow in an opt-in single-action virtual trace session; stop-only receipts remain reachable after drive sealing; unconfirmed rest remains explicit and positive inputs never reopen sealed drive.
+- Retain distinct drive/predebit/stop/total accounting, original defaults and historical experiments; do not remove overlapping physical-assumption limits.
+- Compare 1,008 paired interface contracts and four capacity probes; preserve v10.6 entire trace and boundary JSONs (891 exact historical metrics, 218 distinct residual cases).
+- No new EEG fit, actual device or operational admission. Full stack historical fault counterexamples remain unresolved in hardware.
+
 ## 10.6.0 — 2026-12-30
 
 - Add read-only research audit entry points for archived trace replay, full-factorial coupled mechanics faults, dependency-cut analysis, and cross-version contract probes.

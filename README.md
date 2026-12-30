@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v10.7.0 — Research architecture integration and independent stop-path contract
+
+Index nine existing model families and six safety/research layer groups. Normalize typed SDK decisions without granting authority; reject unsupported feet/tongue to up/select mappings. Add an opt-in one-action **virtual** integration candidate using existing continuous authorization, local envelope and stop escrow, with distinct drive denial and prepaid stop-only receipts. Compare 1,008 paired interface cases: reserve reachability in all, no post-seal drive or accounting violation; 756 faulted cases correctly remain stop-unconfirmed. Reproduce both v10.6 historical audit JSONs; no new EEG fit, default change, physical device validation or operational admission. Earlier full-stack research paths remain replayable. Use `neuroai-research architecture` and `neuroai-research integration-audit --output integration.json`. [Research protocol](docs/v10.7.0-system-integration.md).
+
 ## v10.6.0 — Whole-system common-fault and extreme-boundary audit
 
 Audit only: no new protection layer, decoder or default changes. Reproduce 218 distinct residual law/tape cases (176 cumulative, 120 single-step, 78 overlap) and exact archived metrics. Enumerate all 128 combinations of seven stipulated mechanics faults (24,576 paired grid cases); when all factors fail, all 192 cases per profile exceed travel and remain moving. Inspect shared dependency cuts, duplicate accounting and drive-denial/brake-reserve interface conflict. Record ten unverified hardware and physiological evidence requirements. No physical safety claim, new raw EEG fit or operational admission. [Research protocol](docs/v10.6.0-system-boundary.md).

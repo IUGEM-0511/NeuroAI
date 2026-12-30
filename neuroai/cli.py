@@ -21,6 +21,10 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--version",action="version",version=__version__)
     sub=p.add_subparsers(dest="command",required=True)
     sub.add_parser("doctor",help="Report installed optional dependencies.")
+    sub.add_parser("architecture",help="List existing model families and offline integration contracts.")
+    audit=sub.add_parser("integration-audit",help="Run the opt-in synthetic integration contract audit (no hardware).")
+    audit.add_argument("--output",required=True,help="Write aggregate and paired synthetic audit results to JSON.")
+    audit.add_argument("--historical-dir",help="Optional archived v10.6 experiments directory for full regression comparison.")
     d=sub.add_parser("dashboard",help="Launch local synthetic Signal Lab.");d.add_argument("--port",type=int,default=8765)
     r=sub.add_parser("replay",help="Run the first task run of a local BNCI 2a MAT file; aggregate output only.")
     r.add_argument("file");add_profiles(r)
@@ -28,6 +32,16 @@ def main():
     l.add_argument("source_id");add_profiles(l)
     a=p.parse_args()
     if a.command=="doctor":doctor();return
+    if a.command=="architecture":
+        from .research_architecture import catalog
+        print(json.dumps(catalog(),indent=2));return
+    if a.command=="integration-audit":
+        from pathlib import Path
+        from .integration_audit import audit,verify_history
+        result=audit()
+        if a.historical_dir is not None:result["historical_verification"]=verify_history(a.historical_dir)
+        Path(a.output).write_text(json.dumps(result,indent=2)+"\n")
+        print(json.dumps({"paired_cases":result["paired_cases"],"operational_admission":False}));return
     import torch
     torch.set_num_threads(1)
     if a.command=="dashboard":
