@@ -1,5 +1,12 @@
 # Changelog
 
+## 10.8.0 — 2026-12-30 — Phase I research release
+
+- Close Phase I at v10.8.0 (compatible research milestone), preserving previous models, experiments and default policies.
+- Index all 107 historical version-changing commits with pinned evidence paths and explicit missing-public-metrics dispositions.
+- Add final evidence/failure synthesis, reproduction guide, blocked hardware evidence roadmap, release notes and citation metadata.
+- Add packaged evidence-register validation and opt-in closeout integration regression; previous archive comparison is explicit and fails on mismatch. No new EEG fit, hardware validation or operational admission.
+
 ## 10.7.0 — 2026-12-30
 
 - Add a lightweight model and safety-layer catalog, typed SDK evidence adapter, explicit shared label vocabulary and new offline catalog/integration CLI commands.

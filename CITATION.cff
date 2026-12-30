@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this offline research software, please cite this version and the individual data sources and experiment protocols."
+type: software
+title: "NeuroAI: Phase I offline EEG and virtual-command research"
+authors:
+  - name: "IUGEM-0511"
+version: 10.8.0
+date-released: 2026-12-30
+repository-code: "https://github.com/IUGEM-0511/NeuroAI"
+license: MIT

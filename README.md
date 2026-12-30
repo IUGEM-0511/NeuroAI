@@ -2,6 +2,18 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v10.8.0 — Phase I research release (closed)
+
+**First-phase research complete; offline research only, no operational or clinical admission.** This compatible closeout preserves historical algorithms, experiments and defaults, and indexes all 107 version-changing commits from v0.1.0 through v10.7.0. Selected reported real EEG outcomes, failed models, negative controls, virtual fault counterexamples and open hardware questions are kept distinct. No new raw EEG fit or physical experiment is claimed.
+
+- [Phase I research report](docs/PHASE1_RESEARCH_REPORT.md)
+- [Complete version and evidence register](docs/PHASE1_VERSION_INDEX.md)
+- [Reproducible research and final test guide](docs/PHASE1_REPRODUCTION.md)
+- [Blocked Phase II hardware research roadmap (H01–H10)](docs/PHASE2_HARDWARE_ROADMAP.md)
+- [Release notes](docs/PHASE1_RELEASE.md) · [Software citation](CITATION.cff)
+
+After installing the package, run `neuroai-research phase1-summary` and `neuroai-research phase1-audit --output phase1.json`. Optional private references enable exact v10.6 and v10.7 regression comparisons. The synthetic demonstrations and virtual audit **cannot** authorize actual BCI use, prove physical safety, or establish voluntary cancellation. MIT covers the code, not the data.
+
 ## v10.7.0 — Research architecture integration and independent stop-path contract
 
 Index nine existing model families and six safety/research layer groups. Normalize typed SDK decisions without granting authority; reject unsupported feet/tongue to up/select mappings. Add an opt-in one-action **virtual** integration candidate using existing continuous authorization, local envelope and stop escrow, with distinct drive denial and prepaid stop-only receipts. Compare 1,008 paired interface cases: reserve reachability in all, no post-seal drive or accounting violation; 756 faulted cases correctly remain stop-unconfirmed. Reproduce both v10.6 historical audit JSONs; no new EEG fit, default change, physical device validation or operational admission. Earlier full-stack research paths remain replayable. Use `neuroai-research architecture` and `neuroai-research integration-audit --output integration.json`. [Research protocol](docs/v10.7.0-system-integration.md).

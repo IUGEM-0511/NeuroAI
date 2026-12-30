@@ -25,6 +25,11 @@ def main():
     audit=sub.add_parser("integration-audit",help="Run the opt-in synthetic integration contract audit (no hardware).")
     audit.add_argument("--output",required=True,help="Write aggregate and paired synthetic audit results to JSON.")
     audit.add_argument("--historical-dir",help="Optional archived v10.6 experiments directory for full regression comparison.")
+    sub.add_parser("phase1-summary",help="Validate and summarize the packaged Phase I evidence register.")
+    close=sub.add_parser("phase1-audit",help="Recompute the offline closeout integration audit.")
+    close.add_argument("--output",required=True)
+    close.add_argument("--historical-dir",help="Optional archived v10.6 experiments directory.")
+    close.add_argument("--previous-integration",help="Optional exact archived v10.7 integration JSON.")
     d=sub.add_parser("dashboard",help="Launch local synthetic Signal Lab.");d.add_argument("--port",type=int,default=8765)
     r=sub.add_parser("replay",help="Run the first task run of a local BNCI 2a MAT file; aggregate output only.")
     r.add_argument("file");add_profiles(r)
@@ -42,6 +47,15 @@ def main():
         if a.historical_dir is not None:result["historical_verification"]=verify_history(a.historical_dir)
         Path(a.output).write_text(json.dumps(result,indent=2)+"\n")
         print(json.dumps({"paired_cases":result["paired_cases"],"operational_admission":False}));return
+    if a.command=="phase1-summary":
+        from .phase1_closeout import summary
+        print(json.dumps(summary(),indent=2));return
+    if a.command=="phase1-audit":
+        from pathlib import Path
+        from .phase1_closeout import audit
+        result=audit(historical_dir=a.historical_dir,previous_integration=a.previous_integration)
+        Path(a.output).write_text(json.dumps(result,indent=2)+"\n")
+        print(json.dumps({"indexed_versions":result["summary"]["indexed_versions"],"paired_cases":result["integration"]["paired_cases"],"operational_admission":False}));return
     import torch
     torch.set_num_threads(1)
     if a.command=="dashboard":
