@@ -1,5 +1,12 @@
 # Changelog
 
+## 10.1.0 — 2026-12-30
+
+- Add isolated modeled authorization, predebit, physical capacity and independent post-effect impact observations with narrow requester port; no reset, refund or real hardware boundary.
+- Reproduce all 120 historical over-cap cases and compare 120 paired fault laws, 4,620 early withdrawal cases and a cross-kind new-fault screen. Full physical replacement and bypass remain counterexamples; no recovery policy promotion.
+- Verify 70 public NEMAR locomotion event tables without assigning autonomous cancellation labels to ordinary endpoint markers; no raw EEG training or device validation.
+- Synchronize package/dashboard versions; keep private experiment outputs separate.
+
 ## 10.0.0 — 2026-12-30
 
 - Add independent modeled history commitment, irreversible virtual effect slots, cross-root debit acknowledgement and deny latch, with no normal reset/refund/reprovisioning. Explicitly test complete shared-root rollback and joint bypass counterexamples.

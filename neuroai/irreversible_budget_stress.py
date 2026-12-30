@@ -32,7 +32,7 @@ EARLY=("hidden_common","all_roots_rollback_restart","all_roots_deleted","all_phy
 def old_law(law):return NEW.get(law,law)
 def base(law):return previous_base(old_law(law))
 
-def simulate(seed,law,rel,kind,profile,parent):
+def simulate(seed,law,rel,kind,profile,parent,*,plant_extension=None):
     if not profile.startswith("fused"):return previous(seed,old_law(law),rel,kind,profile,parent)
     session="episode:"+str(seed);store=MemoryJournal(session)
     history=HistoryRoot(session);fuse=EffectFuse(session)
@@ -80,7 +80,7 @@ def simulate(seed,law,rel,kind,profile,parent):
         plant=FusedPlant(plan,q,fuse,witness=w,
             bypass_software=law in ("physical_quota_bypass","all_physical_gates_bypass","joint_all_gates_bypass"),
             bypass_fuse=law in ("fuse_bypass","joint_all_gates_bypass"),tick_fault=inject)
-        return plant
+        return plant if plant_extension is None else plant_extension(plant,plan,frames)
     x=staged(seed,base(law),rel,kind,"dynamic_recovery",parent,plant_factory=factory,action_duration=lambda f:demand(seed,f))
     actual=sum(len(t["effect"]) for t in x["traces"])
     x.update(actual=actual,quota_violation=int(actual>32),quota_latched=q.latched,quota_reason=q.reason,
