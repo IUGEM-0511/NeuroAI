@@ -95,7 +95,7 @@ class WrappedPlant:
         if not kw["actual_stopped"]:
             self.circuit.close("physical_stop_unconfirmed")
 
-def simulate(seed,law,release,kind,profile,parent):
+def simulate(seed,law,release,kind,profile,parent,*,outer_extension=None):
     proxy=NEW.get(law,law)
     if profile=="v10_padded":
         x=old(seed,proxy,release,kind,"fused_padded32",parent)
@@ -116,7 +116,8 @@ def simulate(seed,law,release,kind,profile,parent):
             if law=="all_digital_rollback":
                 retained=circuit.medium;circuit=new_circuit();circuit.medium=retained
             if law=="full_physical_rollback":circuit=new_circuit()
-        return WrappedPlant(plant,plan,circuit,world,law,release,seed,n)
+        wrapped=WrappedPlant(plant,plan,circuit,world,law,release,seed,n)
+        return wrapped if outer_extension is None else outer_extension(wrapped,plan,n)
     x=old(seed,proxy,release,kind,BASES[profile],parent,plant_extension=extend)
     # Score actual effect traces separately from independent observed World.
     assert [t for tr in x["traces"] for t in tr["effect"]]==[t for t,_ in world.events]

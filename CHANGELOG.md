@@ -1,5 +1,12 @@
 # Changelog
 
+## 10.2.0 — 2026-12-30
+
+- Add non-fungible per-effect and cumulative virtual impact envelopes, conservative predebit, modeled physical medium, bounded absolute measurement uncertainty, and an explicit dependency/coverage audit.
+- Replay 120 historical common-fault failures, compare 138 laws and 6,996 early-withdrawal cases, and expose shared physical-source faults, full reset and bypass. No risk-neutral recovery promotion.
+- Verify 128 public IACKD event and channel tables; no explicit autonomous cancellation or confirmed EMG, no new raw EEG classifier.
+- Synchronize package/dashboard versions; retain private aggregate experiment outputs separately.
+
 ## 10.1.0 — 2026-12-30
 
 - Add isolated modeled authorization, predebit, physical capacity and independent post-effect impact observations with narrow requester port; no reset, refund or real hardware boundary.
