@@ -141,10 +141,13 @@ class TerminalState:
         plant._terminal_gate=gate
         return plant
 
-def simulate(seed,law,release,kind,profile,parent):
+def simulate(seed,law,release,kind,profile,parent,*,material_extension=None):
     state=TerminalState(seed,law,profile)
     prior_profile={"vector_v102":"vector_fixed","terminal_fixed":"vector_fixed","terminal_typed":"vector_typed","terminal_exact":"vector_exact"}[profile]
-    row=old(seed,proxy(law),release,kind,prior_profile,parent,terminal_extension=state.attach)
+    def extend(plant,plan,n):
+        plant=state.attach(plant,plan,n)
+        return plant if material_extension is None else material_extension(plant,plan,n)
+    row=old(seed,proxy(law),release,kind,prior_profile,parent,terminal_extension=extend)
     row["terminal"]={**state.counts,"sealed":state.guard.sealed,"reason":state.guard.reason}
     return row
 

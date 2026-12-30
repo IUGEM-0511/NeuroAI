@@ -1,5 +1,13 @@
 # Changelog
 
+## 10.4.0 — 2026-12-30
+
+- Add retained worst-case virtual effect predebit, immutable provisioned rating, bounded local-stage renewal and deny-only execution request binding.
+- Distinguish virtual requested demand, stipulated saturated delivery and uncontained excursions; record clipped work separately from unmodified completion.
+- Replay historical fault tapes with matched prior metrics, and extend the fault screen; test full common reset, invalid rating and broken physical coupling as counterexamples.
+- Audit 112 public exoskeleton metadata blobs (42 event tables, 14 subject-sessions) and reject decoder outputs/commands/feedback as independent human decision ground truth.
+- No hardware integration, clinical or physical safety claim, new raw EEG training, or default admission.
+
 ## 10.3.0 — 2026-12-30
 
 - Add two-origin prospective bounds, separately retained virtual debit paths, origin binding, non-fungible union upper bound, cumulative consistency and post-effect uncertainty latch.

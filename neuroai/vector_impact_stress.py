@@ -68,8 +68,11 @@ class VectorPlant:
         gate=getattr(self,"_terminal_gate",None)
         return self._deliver_effect(tick) if gate is None else gate(tick,lambda:self._deliver_effect(tick))
     def _deliver_effect(self,tick):
+        gate=getattr(self,"_material_gate",None)
+        return self._commit_effect(tick,self.truth(tick)) if gate is None else gate(tick,lambda cost:self._commit_effect(tick,cost))
+    def _commit_effect(self,tick,cost):
         ok=self.inner.allow_extra_effect(tick) if self.coast else self.inner.effect(tick)
-        if ok:self.world.effect(tick,self.truth(tick))
+        if ok:self.world.effect(tick,cost)
         return ok
     def measure(self,tick):
         val=self.world.total;law=self.law

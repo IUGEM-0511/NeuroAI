@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v10.4.0 — Worst-case virtual effect preconstraint and unobservable-state isolation
+
+Add a preprovisioned, non-fungible upper effect envelope, retained predebit and bounded local authorization stages. Keep the virtual demand distinct from committed effect; only the stipulated material plant law constrains delivery, and clipped work is not a normal completion. Replay the 160 historical fault cases; explicitly test faulty rating, material coupling loss, uncontained late influence, both-root rollback and full bypass. Audit the public NEMAR on007788 longitudinal exoskeleton metadata (42 event tables, 7 participants, 14 participant-sessions); decoder-derived stop, equipment command and feedback do not establish autonomous cancellation. No new raw EEG fit, physical-device validation, or operational admission. [Research protocol](docs/v10.4.0-worst-case-envelope.md).
+
 ## v10.3.0 — Independent impact observability and common-fault containment
 
 Two stipulated independent prospective/retained impact paths with per-axis non-fungible bounds, predebit of the union upper envelope, and independent cumulative post-readback; no authorization grant or actuator integration. Replay the 120 held v10.2.0 over-limit cases, and extend with 23 new fault laws including jointly understated sources, common-root reset, full bypass and unobservable late excursions. Minimum sufficient typed allocation is experimental, not a default promotion. Audit 240 public Thapa2025 normalized event/channel tables and 240 source event tables; self-paced target selection is not voluntary cancellation. Walsh et al. literature screened, raw data unverified. No real device independence or new raw EEG fit. [Research protocol](docs/v10.3.0-independent-observability.md).
