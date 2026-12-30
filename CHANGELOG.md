@@ -1,5 +1,12 @@
 # Changelog
 
+## 10.0.0 — 2026-12-30
+
+- Add independent modeled history commitment, irreversible virtual effect slots, cross-root debit acknowledgement and deny latch, with no normal reset/refund/reprovisioning. Explicitly test complete shared-root rollback and joint bypass counterexamples.
+- Reproduce the v9.9.0 held tape exactly; extend paired fault and early withdrawal validation, without risk-neutral recovery or operational promotion.
+- Acquire six new public EEG/EMG participants held out from all fitting, assess same-cue outcomes with fixed common time cohort and exact timing-bin/side/block matching. Audit nonoverlapping cue phase in Oxford and strict physical/time proximity in historical SenseFOG; no proof of autonomous cancellation.
+- Keep private aggregate experiment results separate; synchronize package and signal lab versions.
+
 ## 9.9.0 — 2026-12-30
 
 - Add explicitly provisioned persistent write-ahead journals, retained high-water anchor, pre-effect charging, clean-restart replay rejection and ambiguous active-action denial. Test real file/process crash, missing history, torn writes and coordinated rollback limits.
