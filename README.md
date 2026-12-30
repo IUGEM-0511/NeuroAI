@@ -2,6 +2,10 @@
 
 A transparent, local-first Python project for EEG-based brain–computer interface (BCI) research. NeuroAI classifies **cued motor imagery and an idle-state proxy**, supports a virtual command playground, and generates reproducible visual reports without purchasing brain-interface hardware or using paid AI APIs.
 
+## v10.3.0 — Independent impact observability and common-fault containment
+
+Two stipulated independent prospective/retained impact paths with per-axis non-fungible bounds, predebit of the union upper envelope, and independent cumulative post-readback; no authorization grant or actuator integration. Replay the 120 held v10.2.0 over-limit cases, and extend with 23 new fault laws including jointly understated sources, common-root reset, full bypass and unobservable late excursions. Minimum sufficient typed allocation is experimental, not a default promotion. Audit 240 public Thapa2025 normalized event/channel tables and 240 source event tables; self-paced target selection is not voluntary cancellation. Walsh et al. literature screened, raw data unverified. No real device independence or new raw EEG fit. [Research protocol](docs/v10.3.0-independent-observability.md).
+
 ## v10.2.0 — Multidimensional virtual impact and protection-path verifiability
 
 Non-fungible cumulative effect, travel, effort and exposure caps; conservative per-effect upper debit; modeled independent physical coupling; interval readback with bounded absolute error; deny-only requester port. Replay all 120 historical common-fault failures with the additional containment retained, and test 138 paired fault laws, 6,996 early-withdrawal cases and explicit shared-source/complete-reset/bypass counterexamples. Recovery is not risk-neutral against the more conservative candidate. Public IACKD metadata audit (128 EEG/kinematics recordings, 15 participants) does not verify autonomous cancellation or concurrent EMG; no new raw EEG fit. No hardware or operational promotion. [Research protocol](docs/v10.2.0-vector-impact.md).

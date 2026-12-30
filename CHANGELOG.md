@@ -1,5 +1,13 @@
 # Changelog
 
+## 10.3.0 — 2026-12-30
+
+- Add two-origin prospective bounds, separately retained virtual debit paths, origin binding, non-fungible union upper bound, cumulative consistency and post-effect uncertainty latch.
+- Replay all 120 v10.2.0 over-limit cases and extend fault screening with joint underestimation, root reset, bypass and unobservable late effects. No operational promotion.
+- Probe minimum sufficient type-specific allocation; compare strict, typed and exact profiles under paired early withdrawal.
+- Audit 240 public Thapa2025 normalized event/channel tables and 240 source event tables; no autonomous cancellation or new raw EEG training. Screen Walsh research and reserve matched-label admission.
+- Synchronize versions, keep private experiment traces separate.
+
 ## 10.2.0 — 2026-12-30
 
 - Add non-fungible per-effect and cumulative virtual impact envelopes, conservative predebit, modeled physical medium, bounded absolute measurement uncertainty, and an explicit dependency/coverage audit.

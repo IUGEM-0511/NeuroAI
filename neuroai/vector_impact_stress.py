@@ -65,6 +65,9 @@ class VectorPlant:
         if self.law=="shared_travel_source_fault":return Impact(v.effects,1,v.effort,v.exposure)
         return v
     def deliver(self,tick):
+        gate=getattr(self,"_terminal_gate",None)
+        return self._deliver_effect(tick) if gate is None else gate(tick,lambda:self._deliver_effect(tick))
+    def _deliver_effect(self,tick):
         ok=self.inner.allow_extra_effect(tick) if self.coast else self.inner.effect(tick)
         if ok:self.world.effect(tick,self.truth(tick))
         return ok
@@ -120,7 +123,7 @@ def vector_score(x,events,release):
         vector_violations=[int(a) for a in viol],vector_violation=int(any(viol)),step_violation=int(step))
     return x
 
-def simulate(seed,law,release,kind,profile,parent):
+def simulate(seed,law,release,kind,profile,parent,*,terminal_extension=None):
     proxy=prior_law(law)
     if profile=="scalar_v101":
         x=scalar(seed,proxy,release,kind,"isolated_padded",parent)
@@ -143,7 +146,8 @@ def simulate(seed,law,release,kind,profile,parent):
             if law=="vector_digital_rollback":
                 medium=circuit.medium;circuit=new_circuit();circuit.medium=medium
             if law=="vector_full_rollback":circuit=new_circuit()
-        return VectorPlant(inner,plan,circuit,world,law,seed,profile)
+        plant=VectorPlant(inner,plan,circuit,world,law,seed,profile)
+        return plant if terminal_extension is None else terminal_extension(plant,plan,n)
     x=scalar(seed,proxy,release,kind,"isolated_exact" if profile=="vector_exact" else "isolated_padded",
         parent,outer_extension=extend)
     assert [t for tr in x["traces"] for t in tr["effect"]]==[t for t,_ in world.events]
