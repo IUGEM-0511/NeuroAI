@@ -1,5 +1,12 @@
 # Changelog
 
+## 10.6.0 — 2026-12-30
+
+- Add read-only research audit entry points for archived trace replay, full-factorial coupled mechanics faults, dependency-cut analysis, and cross-version contract probes.
+- Match 891 archived profile metrics; retain all 218 distinct residual cases; expose failure under complete modeled bypass and all-seven-factor mechanics faults.
+- Identify duplicate vector/work limits and a closed-outer-gate versus active brake escrow conflict; no default or execution-path changes.
+- Publish an explicit hardware/physiological evidence register, all unverified, and first-phase integration/closeout criteria. No new raw EEG fit or operational admission.
+
 ## 10.5.0 — 2026-12-30
 
 - Add an independent stipulated retained work store and predebit full stopping escrow; deny unsafe new motion without destroying the active brake allocation.
